@@ -1,0 +1,17 @@
+﻿wps.com version=12.0 name=Microsoft Word
+document=F:\project\wps2\samples\rust_features.docx
+paragraphs=39 tables=1 hyperlinks=2 words=273
+table1 rows=4 columns=3
+table1.sample=模块 | 职责 | 逆向证据 | 跨两列单元格 | 第三列
+header=Rust Writer · 功能演示页眉
+footer=由 wps-word-rs 生成 · 页脚
+p1 style=标题 text=Rust Writer 功能演示
+p2 style=副标题 text=基于 WPS Office 12.1.0.30321 逆向证据重写的核心 DOCX 引擎
+p3 style=标题 1 text=1. 字符与段落格式
+p4 style=正文 text=普通文本，加粗、斜体、红色下划线加粗、黄色底纹、x2 上标、fn main() 等宽字体。
+p5 style=正文 text=超链接：WPS 官网，内部锚点：跳到第二节。
+p6 style=正文 text=居中对齐、段前段后 6pt、1.5 倍行距的段落。
+p7 style=正文 text=右对齐的签名行：小码酱
+p8 style=Quote text=引用样式段：把逆向证据变成可测试的 Rust 代码。
+pdf=F:\project\wps2\samples\rust_features_wps.pdf bytes=135686
+status=ok

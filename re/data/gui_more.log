@@ -1,0 +1,18 @@
+PASS  style gallery applies Heading1 (DOM + model)  — {"style_id":"Heading1","outline":0,"bold":true,"size":32,"color":"2F5496","weight":"700","fontSize":"21.3333px"}
+PASS  select highlight target
+PASS  yellow highlight serialized in run format  — [{"t":"测试文本 ","h":null,"c":"000000","s":21},{"t":"高亮词","h":"FFFF00","c":"000000","s":21},{"t":" 斜体词 删除词","h":null,"c":"000000","s":21}]
+PASS  select italic target
+PASS  select strike target
+PASS  italic/strike/underline serialized  — [{"t":"测试文本 ","i":false,"u":false,"st":false,"c":"000000"},{"t":"高亮词","i":false,"u":false,"st":false,"c":"000000"},{"t":" ","i":false,"u":false,"st":false,"c":"000000"},{"t":"斜体词","i":true,"u":false,"st":false,"c":"000000"},{"t":" ","i":false,"u":false,"st":false,"c":"000000"},{"t":"删除词","i":false,"u":true,"st":true,"c":"000000"}]
+PASS  default typed text stays pure black 000000  — {"t":"测试文本 ","i":false,"u":false,"st":false,"c":"000000"}
+PASS  Chinese numbering renders 一、二、 and continues on Enter  — {"dom":[{"t":"一、第一项","m":"一、","k":"chinesecounting"},{"t":"二、第二项","m":"二、","k":"chinesecounting"}],"model":[{"text":"第一项","n":{"level":0,"kind":"chinesecounting"}},{"text":"第二项","n":{"level":0,"kind":"chinesecounting"}}]}
+PASS  table picker hover-grid click inserts 2×3 table  — {"domTables":1,"rows":2,"cols":3,"popHidden":true}
+PASS  export sidebar produces DOCX/HTML/MD/TXT/JSON downloads  — ["未命名文档.docx","未命名文档.html","未命名文档.json","未命名文档.md","未命名文档.txt"]
+PASS  downloaded HTML contains formatted content  — html bytes=4445
+PASS  downloaded DOCX is a ZIP/OPC package  — docx bytes=28121
+PASS  save extended-format document  — 28121 bytes
+PASS  open dialog lists workspace DOCX samples  — ["rust_features.docx","rich_features.docx","wps_reference.docx","edit_ops.docx","gui_formatting_demo.docx","gui_linked_demo.docx","wps_reference_rewritten.docx"]
+PASS  WPS numeric-style reference renders with Chinese markers and localized gallery  — {"markers":["•","•","一、","二、"],"tables":1,"styleCards":["正文","正文","标题","标题","副标题","标题 1","标题 1","标题 2","标题 2"],"titleWeight":"700"}
+PASS  find panel selects next match and reports count  — {"sel":"逆向概览","count":"1 / 1 处","panel":true}
+PASS  no uncaught JS exceptions in extended run
+SUMMARY: 17/17 passed

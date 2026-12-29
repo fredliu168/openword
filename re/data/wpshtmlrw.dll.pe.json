@@ -1,0 +1,4833 @@
+{
+ "path": "F:\\Program Files\\WPS Office\\12.1.0.30321\\office6\\wpshtmlrw.dll",
+ "size": 1731064,
+ "sha256": "6d68a0e7790f33a8e3dc8bc26974fcb4a13521d9f83b9cf02a5f8cf3f3008365",
+ "machine": "0x14c",
+ "magic": "0x10b",
+ "timestamp": 1796373155,
+ "image_base": "0x10000000",
+ "entry_rva": "0xe8da2",
+ "entry_va": "0x100e8da2",
+ "subsystem": 3,
+ "dll": true,
+ "sections": [
+  {
+   "name": ".text",
+   "vaddr": 4096,
+   "vsize": 1009720,
+   "rsize": 1010176,
+   "rptr": 1024,
+   "chars": 1610612768,
+   "entropy": 6.479
+  },
+  {
+   "name": ".rdata",
+   "vaddr": 1015808,
+   "vsize": 536574,
+   "rsize": 536576,
+   "rptr": 1011200,
+   "chars": 1073741888,
+   "entropy": 5.252
+  },
+  {
+   "name": ".data",
+   "vaddr": 1552384,
+   "vsize": 81548,
+   "rsize": 25600,
+   "rptr": 1547776,
+   "chars": 3221225536,
+   "entropy": 5.0
+  },
+  {
+   "name": ".rsrc",
+   "vaddr": 1634304,
+   "vsize": 1672,
+   "rsize": 2048,
+   "rptr": 1573376,
+   "chars": 1073741888,
+   "entropy": 3.874
+  },
+  {
+   "name": ".reloc",
+   "vaddr": 1638400,
+   "vsize": 134340,
+   "rsize": 134656,
+   "rptr": 1575424,
+   "chars": 1107296320,
+   "entropy": 6.744
+  }
+ ],
+ "exports": [
+  {
+   "ordinal": 0,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 1,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@$$QAV01@ABV?$allocator@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 807328
+  },
+  {
+   "ordinal": 2,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@ABV01@@Z",
+   "rva": 807408
+  },
+  {
+   "ordinal": 3,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@ABV01@ABV?$allocator@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 807520
+  },
+  {
+   "ordinal": 4,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@ABV?$allocator@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 807632
+  },
+  {
+   "ordinal": 5,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@IABUKVmlAdjustment@vml@@ABV?$allocator@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 807664
+  },
+  {
+   "ordinal": 6,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@IABV?$allocator@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 807776
+  },
+  {
+   "ordinal": 7,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@V?$initializer_list@UKVmlAdjustment@vml@@@1@ABV?$allocator@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 807936
+  },
+  {
+   "ordinal": 8,
+   "name": "??0?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 9,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 10,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@$$QAV01@ABV?$allocator@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 807328
+  },
+  {
+   "ordinal": 11,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@ABV01@@Z",
+   "rva": 808064
+  },
+  {
+   "ordinal": 12,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@ABV01@ABV?$allocator@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 808192
+  },
+  {
+   "ordinal": 13,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@ABV?$allocator@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 807632
+  },
+  {
+   "ordinal": 14,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@IABUKVmlCoordPoint@vml@@ABV?$allocator@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 808320
+  },
+  {
+   "ordinal": 15,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@IABV?$allocator@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 808448
+  },
+  {
+   "ordinal": 16,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@V?$initializer_list@UKVmlCoordPoint@vml@@@1@ABV?$allocator@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 808608
+  },
+  {
+   "ordinal": 17,
+   "name": "??0?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 18,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 19,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@$$QAV01@ABV?$allocator@UKVmlOperand@vml@@@1@@Z",
+   "rva": 807328
+  },
+  {
+   "ordinal": 20,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@ABV01@@Z",
+   "rva": 807408
+  },
+  {
+   "ordinal": 21,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@ABV01@ABV?$allocator@UKVmlOperand@vml@@@1@@Z",
+   "rva": 807520
+  },
+  {
+   "ordinal": 22,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@ABV?$allocator@UKVmlOperand@vml@@@1@@Z",
+   "rva": 807632
+  },
+  {
+   "ordinal": 23,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@IABUKVmlOperand@vml@@ABV?$allocator@UKVmlOperand@vml@@@1@@Z",
+   "rva": 807664
+  },
+  {
+   "ordinal": 24,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@IABV?$allocator@UKVmlOperand@vml@@@1@@Z",
+   "rva": 808752
+  },
+  {
+   "ordinal": 25,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@V?$initializer_list@UKVmlOperand@vml@@@1@ABV?$allocator@UKVmlOperand@vml@@@1@@Z",
+   "rva": 807936
+  },
+  {
+   "ordinal": 26,
+   "name": "??0?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 27,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 28,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@$$QAV01@ABV?$allocator@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 807328
+  },
+  {
+   "ordinal": 29,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@ABV01@@Z",
+   "rva": 808912
+  },
+  {
+   "ordinal": 30,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@ABV01@ABV?$allocator@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 809072
+  },
+  {
+   "ordinal": 31,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@ABV?$allocator@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 807632
+  },
+  {
+   "ordinal": 32,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@IABUKVmlPathCommand@vml@@ABV?$allocator@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 809232
+  },
+  {
+   "ordinal": 33,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@IABV?$allocator@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 809392
+  },
+  {
+   "ordinal": 34,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@V?$initializer_list@UKVmlPathCommand@vml@@@1@ABV?$allocator@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 809584
+  },
+  {
+   "ordinal": 35,
+   "name": "??0?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 36,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 37,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@$$QAV01@ABV?$allocator@VKVmlPoint@vml@@@1@@Z",
+   "rva": 807328
+  },
+  {
+   "ordinal": 38,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@ABV01@@Z",
+   "rva": 809760
+  },
+  {
+   "ordinal": 39,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@ABV01@ABV?$allocator@VKVmlPoint@vml@@@1@@Z",
+   "rva": 809888
+  },
+  {
+   "ordinal": 40,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@ABV?$allocator@VKVmlPoint@vml@@@1@@Z",
+   "rva": 807632
+  },
+  {
+   "ordinal": 41,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@IABV?$allocator@VKVmlPoint@vml@@@1@@Z",
+   "rva": 810016
+  },
+  {
+   "ordinal": 42,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@IABVKVmlPoint@vml@@ABV?$allocator@VKVmlPoint@vml@@@1@@Z",
+   "rva": 810176
+  },
+  {
+   "ordinal": 43,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@V?$initializer_list@VKVmlPoint@vml@@@1@ABV?$allocator@VKVmlPoint@vml@@@1@@Z",
+   "rva": 810304
+  },
+  {
+   "ordinal": 44,
+   "name": "??0?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 45,
+   "name": "??0AttrId@html2@@QAE@XZ",
+   "rva": 228688
+  },
+  {
+   "ordinal": 46,
+   "name": "??0AttrIdSet@html2@@QAE@XZ",
+   "rva": 810656
+  },
+  {
+   "ordinal": 47,
+   "name": "??0AttrPackId@html2@@QAE@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 48,
+   "name": "??0AttrPackId@html2@@QAE@XZ",
+   "rva": 228688
+  },
+  {
+   "ordinal": 49,
+   "name": "??0AttrPackIdSet@html2@@QAE@XZ",
+   "rva": 810656
+  },
+  {
+   "ordinal": 50,
+   "name": "??0AttrSlots@html2@@QAE@$$QAV01@@Z",
+   "rva": 343616
+  },
+  {
+   "ordinal": 51,
+   "name": "??0AttrSlots@html2@@QAE@ABV01@@Z",
+   "rva": 343616
+  },
+  {
+   "ordinal": 52,
+   "name": "??0AttrSlotsId@html2@@QAE@XZ",
+   "rva": 228688
+  },
+  {
+   "ordinal": 53,
+   "name": "??0AttrSlotsIdSet@html2@@QAE@XZ",
+   "rva": 810656
+  },
+  {
+   "ordinal": 54,
+   "name": "??0CSS_CONTENT@html2@@QAE@$$QAU01@@Z",
+   "rva": 810976
+  },
+  {
+   "ordinal": 55,
+   "name": "??0CSS_CONTENT@html2@@QAE@ABU01@@Z",
+   "rva": 811056
+  },
+  {
+   "ordinal": 56,
+   "name": "??0CSS_CONTENT@html2@@QAE@VAttrPackId@1@@Z",
+   "rva": 789552
+  },
+  {
+   "ordinal": 57,
+   "name": "??0CSS_SELECTOR_ITEM@html2@@QAE@VStrId@1@@Z",
+   "rva": 811184
+  },
+  {
+   "ordinal": 58,
+   "name": "??0CSS_SELECTOR_ITEM@html2@@QAE@VStrId@1@W4CSS_SELECTOR_ITEM_CATE@1@0@Z",
+   "rva": 321952
+  },
+  {
+   "ordinal": 59,
+   "name": "??0CSS_SELECTOR_ITEM@html2@@QAE@W4CSS_SELECTOR_ITEM_CATE@1@VStrId@1@@Z",
+   "rva": 321984
+  },
+  {
+   "ordinal": 60,
+   "name": "??0CSS_SELECTOR_ITEM@html2@@QAE@XZ",
+   "rva": 322016
+  },
+  {
+   "ordinal": 61,
+   "name": "??0HtmFileTrans@html2@@QAE@$$QAV01@@Z",
+   "rva": 811216
+  },
+  {
+   "ordinal": 62,
+   "name": "??0HtmFileTrans@html2@@QAE@ABV01@@Z",
+   "rva": 811248
+  },
+  {
+   "ordinal": 63,
+   "name": "??0HtmFileTrans@html2@@QAE@XZ",
+   "rva": 811296
+  },
+  {
+   "ordinal": 64,
+   "name": "??0HtmlParser@html2@@QAE@ABV01@@Z",
+   "rva": 811328
+  },
+  {
+   "ordinal": 65,
+   "name": "??0KVmlAdjustmentSet@vml@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 66,
+   "name": "??0KVmlAdjustmentSet@vml@@QAE@ABV01@@Z",
+   "rva": 811376
+  },
+  {
+   "ordinal": 67,
+   "name": "??0KVmlAdjustmentSet@vml@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 68,
+   "name": "??0KVmlAlternativeContent@vml@@QAE@ABV01@@Z",
+   "rva": 811408
+  },
+  {
+   "ordinal": 69,
+   "name": "??0KVmlClientData@vml@@QAE@ABV01@@Z",
+   "rva": 811504
+  },
+  {
+   "ordinal": 70,
+   "name": "??0KVmlConnectTangles@vml@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 71,
+   "name": "??0KVmlConnectTangles@vml@@QAE@ABV01@@Z",
+   "rva": 811376
+  },
+  {
+   "ordinal": 72,
+   "name": "??0KVmlConnectTangles@vml@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 73,
+   "name": "??0KVmlConnectorProxy@vml@@QAE@$$QAV01@@Z",
+   "rva": 812144
+  },
+  {
+   "ordinal": 74,
+   "name": "??0KVmlConnectorProxy@vml@@QAE@ABV01@@Z",
+   "rva": 812192
+  },
+  {
+   "ordinal": 75,
+   "name": "??0KVmlConnectorRule@vml@@QAE@$$QAV01@@Z",
+   "rva": 812240
+  },
+  {
+   "ordinal": 76,
+   "name": "??0KVmlConnectorRule@vml@@QAE@ABV01@@Z",
+   "rva": 812336
+  },
+  {
+   "ordinal": 77,
+   "name": "??0KVmlConnectorRule@vml@@QAE@XZ",
+   "rva": 812528
+  },
+  {
+   "ordinal": 78,
+   "name": "??0KVmlConnectorRules@vml@@QAE@$$QAV01@@Z",
+   "rva": 812592
+  },
+  {
+   "ordinal": 79,
+   "name": "??0KVmlConnectorRules@vml@@QAE@ABV01@@Z",
+   "rva": 812656
+  },
+  {
+   "ordinal": 80,
+   "name": "??0KVmlConnectorRules@vml@@QAE@XZ",
+   "rva": 812880
+  },
+  {
+   "ordinal": 81,
+   "name": "??0KVmlCoordPoint@vml@@QAE@XZ",
+   "rva": 812928
+  },
+  {
+   "ordinal": 82,
+   "name": "??0KVmlCoordPointList@vml@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 83,
+   "name": "??0KVmlCoordPointList@vml@@QAE@ABV01@@Z",
+   "rva": 812960
+  },
+  {
+   "ordinal": 84,
+   "name": "??0KVmlCoordPointList@vml@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 85,
+   "name": "??0KVmlCtrolData@vml@@QAE@$$QAV01@@Z",
+   "rva": 812992
+  },
+  {
+   "ordinal": 86,
+   "name": "??0KVmlCtrolData@vml@@QAE@ABV01@@Z",
+   "rva": 813088
+  },
+  {
+   "ordinal": 87,
+   "name": "??0KVmlDrawingShapes@vml@@QAE@ABV01@@Z",
+   "rva": 813248
+  },
+  {
+   "ordinal": 88,
+   "name": "??0KVmlExtrusion@vml@@QAE@$$QAV01@@Z",
+   "rva": 813472
+  },
+  {
+   "ordinal": 89,
+   "name": "??0KVmlExtrusion@vml@@QAE@ABV01@@Z",
+   "rva": 813472
+  },
+  {
+   "ordinal": 90,
+   "name": "??0KVmlFill@vml@@QAE@ABV01@@Z",
+   "rva": 814304
+  },
+  {
+   "ordinal": 91,
+   "name": "??0KVmlImageData@vml@@QAE@$$QAV01@@Z",
+   "rva": 814912
+  },
+  {
+   "ordinal": 92,
+   "name": "??0KVmlImageData@vml@@QAE@ABV01@@Z",
+   "rva": 815408
+  },
+  {
+   "ordinal": 93,
+   "name": "??0KVmlOleData@vml@@QAE@$$QAV01@@Z",
+   "rva": 815936
+  },
+  {
+   "ordinal": 94,
+   "name": "??0KVmlOleData@vml@@QAE@ABV01@@Z",
+   "rva": 816080
+  },
+  {
+   "ordinal": 95,
+   "name": "??0KVmlPath@vml@@QAE@$$QAV01@@Z",
+   "rva": 816320
+  },
+  {
+   "ordinal": 96,
+   "name": "??0KVmlPath@vml@@QAE@ABV01@@Z",
+   "rva": 816576
+  },
+  {
+   "ordinal": 97,
+   "name": "??0KVmlPathCommand@vml@@QAE@$$QAU01@@Z",
+   "rva": 812592
+  },
+  {
+   "ordinal": 98,
+   "name": "??0KVmlPathCommand@vml@@QAE@ABU01@@Z",
+   "rva": 816816
+  },
+  {
+   "ordinal": 99,
+   "name": "??0KVmlPathCommands@vml@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 100,
+   "name": "??0KVmlPathCommands@vml@@QAE@ABV01@@Z",
+   "rva": 816864
+  },
+  {
+   "ordinal": 101,
+   "name": "??0KVmlPathCommands@vml@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 102,
+   "name": "??0KVmlPicture@vml@@QAE@ABV01@@Z",
+   "rva": 816896
+  },
+  {
+   "ordinal": 103,
+   "name": "??0KVmlPictureData@vml@@QAE@$$QAU01@@Z",
+   "rva": 816992
+  },
+  {
+   "ordinal": 104,
+   "name": "??0KVmlPictureData@vml@@QAE@ABU01@@Z",
+   "rva": 817056
+  },
+  {
+   "ordinal": 105,
+   "name": "??0KVmlPoint3D@vml@@QAE@XZ",
+   "rva": 817120
+  },
+  {
+   "ordinal": 106,
+   "name": "??0KVmlPointList@vml@@QAE@$$QAV01@@Z",
+   "rva": 807264
+  },
+  {
+   "ordinal": 107,
+   "name": "??0KVmlPointList@vml@@QAE@ABV01@@Z",
+   "rva": 817152
+  },
+  {
+   "ordinal": 108,
+   "name": "??0KVmlPointList@vml@@QAE@XZ",
+   "rva": 751344
+  },
+  {
+   "ordinal": 109,
+   "name": "??0KVmlPosition@vml@@QAE@XZ",
+   "rva": 817184
+  },
+  {
+   "ordinal": 110,
+   "name": "??0KVmlRange@vml@@QAE@XZ",
+   "rva": 812928
+  },
+  {
+   "ordinal": 111,
+   "name": "??0KVmlRecolorInfo@vml@@QAE@$$QAV01@@Z",
+   "rva": 817216
+  },
+  {
+   "ordinal": 112,
+   "name": "??0KVmlRecolorInfo@vml@@QAE@ABV01@@Z",
+   "rva": 817328
+  },
+  {
+   "ordinal": 113,
+   "name": "??0KVmlShadow@vml@@QAE@$$QAV01@@Z",
+   "rva": 817440
+  },
+  {
+   "ordinal": 114,
+   "name": "??0KVmlShadow@vml@@QAE@ABV01@@Z",
+   "rva": 817680
+  },
+  {
+   "ordinal": 115,
+   "name": "??0KVmlShape@vml@@QAE@ABV01@@Z",
+   "rva": 817920
+  },
+  {
+   "ordinal": 116,
+   "name": "??0KVmlShapeGemo@vml@@QAE@ABU01@@Z",
+   "rva": 819488
+  },
+  {
+   "ordinal": 117,
+   "name": "??0KVmlShapeGroup@vml@@QAE@ABU01@@Z",
+   "rva": 819952
+  },
+  {
+   "ordinal": 118,
+   "name": "??0KVmlShapeIdMap@vml@@QAE@$$QAV01@@Z",
+   "rva": 820192
+  },
+  {
+   "ordinal": 119,
+   "name": "??0KVmlShapeIdMap@vml@@QAE@ABV01@@Z",
+   "rva": 820224
+  },
+  {
+   "ordinal": 120,
+   "name": "??0KVmlShapeRootStyle@vml@@QAE@ABU01@@Z",
+   "rva": 820272
+  },
+  {
+   "ordinal": 121,
+   "name": "??0KVmlShapeStyle@vml@@QAE@$$QAV01@@Z",
+   "rva": 820320
+  },
+  {
+   "ordinal": 122,
+   "name": "??0KVmlShapeStyle@vml@@QAE@ABV01@@Z",
+   "rva": 820320
+  },
+  {
+   "ordinal": 123,
+   "name": "??0KVmlStroke@vml@@QAE@$$QAV01@@Z",
+   "rva": 821040
+  },
+  {
+   "ordinal": 124,
+   "name": "??0KVmlStroke@vml@@QAE@ABV01@@Z",
+   "rva": 821664
+  },
+  {
+   "ordinal": 125,
+   "name": "??0KVmlStyle@vml@@QAE@ABV01@@Z",
+   "rva": 822352
+  },
+  {
+   "ordinal": 126,
+   "name": "??0KVmlTextBoxRect@vml@@QAE@XZ",
+   "rva": 822384
+  },
+  {
+   "ordinal": 127,
+   "name": "??0KVmlTextBoxStyle@vml@@QAE@$$QAV01@@Z",
+   "rva": 822432
+  },
+  {
+   "ordinal": 128,
+   "name": "??0KVmlTextBoxStyle@vml@@QAE@ABV01@@Z",
+   "rva": 822576
+  },
+  {
+   "ordinal": 129,
+   "name": "??0KVmlTextPara@vml@@QAE@ABV01@@Z",
+   "rva": 822768
+  },
+  {
+   "ordinal": 130,
+   "name": "??0KVmlTextPath@vml@@QAE@ABV01@@Z",
+   "rva": 822960
+  },
+  {
+   "ordinal": 131,
+   "name": "??0KVmlTextPathStyle@vml@@QAE@$$QAV01@@Z",
+   "rva": 823056
+  },
+  {
+   "ordinal": 132,
+   "name": "??0KVmlTextPathStyle@vml@@QAE@ABV01@@Z",
+   "rva": 823232
+  },
+  {
+   "ordinal": 133,
+   "name": "??0KVmlTextRun@vml@@QAE@$$QAV01@@Z",
+   "rva": 823440
+  },
+  {
+   "ordinal": 134,
+   "name": "??0KVmlTextRun@vml@@QAE@ABV01@@Z",
+   "rva": 823536
+  },
+  {
+   "ordinal": 135,
+   "name": "??0KVmlTextRun@vml@@QAE@XZ",
+   "rva": 823632
+  },
+  {
+   "ordinal": 136,
+   "name": "??0KVmlTextRunPr@vml@@QAE@$$QAV01@@Z",
+   "rva": 823712
+  },
+  {
+   "ordinal": 137,
+   "name": "??0KVmlTextRunPr@vml@@QAE@ABV01@@Z",
+   "rva": 823872
+  },
+  {
+   "ordinal": 138,
+   "name": "??0KVmlWpsAnchorInfo@vml@@QAE@ABV01@@Z",
+   "rva": 824032
+  },
+  {
+   "ordinal": 139,
+   "name": "??0KVmlWpsTextBox@vml@@QAE@AAV01@@Z",
+   "rva": 824304
+  },
+  {
+   "ordinal": 140,
+   "name": "??0StrId@html2@@QAE@XZ",
+   "rva": 228688
+  },
+  {
+   "ordinal": 141,
+   "name": "??0StrIdSet@html2@@QAE@XZ",
+   "rva": 824400
+  },
+  {
+   "ordinal": 142,
+   "name": "??0StrmUtf8Converter@html2@@QAE@$$QAV01@@Z",
+   "rva": 811216
+  },
+  {
+   "ordinal": 143,
+   "name": "??0StrmUtf8Converter@html2@@QAE@ABV01@@Z",
+   "rva": 811248
+  },
+  {
+   "ordinal": 144,
+   "name": "??0UrlStack@html2@@QAE@$$QAV01@@Z",
+   "rva": 824720
+  },
+  {
+   "ordinal": 145,
+   "name": "??0UrlStack@html2@@QAE@ABV01@@Z",
+   "rva": 824832
+  },
+  {
+   "ordinal": 146,
+   "name": "??0WoWpsConfigMgr@@QAE@ABV0@@Z",
+   "rva": 693232
+  },
+  {
+   "ordinal": 147,
+   "name": "??1?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE@XZ",
+   "rva": 199952
+  },
+  {
+   "ordinal": 148,
+   "name": "??1?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE@XZ",
+   "rva": 825840
+  },
+  {
+   "ordinal": 149,
+   "name": "??1?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE@XZ",
+   "rva": 199952
+  },
+  {
+   "ordinal": 150,
+   "name": "??1?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE@XZ",
+   "rva": 825936
+  },
+  {
+   "ordinal": 151,
+   "name": "??1?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE@XZ",
+   "rva": 232912
+  },
+  {
+   "ordinal": 152,
+   "name": "??1Attr@html2@@QAE@XZ",
+   "rva": 344464
+  },
+  {
+   "ordinal": 153,
+   "name": "??1CSS_CONTENT@html2@@QAE@XZ",
+   "rva": 790032
+  },
+  {
+   "ordinal": 154,
+   "name": "??1HtmFileTrans@html2@@QAE@XZ",
+   "rva": 233600
+  },
+  {
+   "ordinal": 155,
+   "name": "??1HtmlStylesContext@html2@@QAE@XZ",
+   "rva": 825952
+  },
+  {
+   "ordinal": 156,
+   "name": "??1KVmlAdjustmentSet@vml@@QAE@XZ",
+   "rva": 199952
+  },
+  {
+   "ordinal": 157,
+   "name": "??1KVmlConnectTangles@vml@@QAE@XZ",
+   "rva": 199952
+  },
+  {
+   "ordinal": 158,
+   "name": "??1KVmlConnectorProxy@vml@@QAE@XZ",
+   "rva": 324160
+  },
+  {
+   "ordinal": 159,
+   "name": "??1KVmlConnectorRule@vml@@QAE@XZ",
+   "rva": 826016
+  },
+  {
+   "ordinal": 160,
+   "name": "??1KVmlConnectorRules@vml@@QAE@XZ",
+   "rva": 826048
+  },
+  {
+   "ordinal": 161,
+   "name": "??1KVmlCoordPointList@vml@@QAE@XZ",
+   "rva": 825840
+  },
+  {
+   "ordinal": 162,
+   "name": "??1KVmlCtrolData@vml@@QAE@XZ",
+   "rva": 826064
+  },
+  {
+   "ordinal": 163,
+   "name": "??1KVmlImageData@vml@@QAE@XZ",
+   "rva": 826128
+  },
+  {
+   "ordinal": 164,
+   "name": "??1KVmlOleData@vml@@QAE@XZ",
+   "rva": 826224
+  },
+  {
+   "ordinal": 165,
+   "name": "??1KVmlPath@vml@@QAE@XZ",
+   "rva": 826288
+  },
+  {
+   "ordinal": 166,
+   "name": "??1KVmlPathCommand@vml@@QAE@XZ",
+   "rva": 826464
+  },
+  {
+   "ordinal": 167,
+   "name": "??1KVmlPathCommands@vml@@QAE@XZ",
+   "rva": 825936
+  },
+  {
+   "ordinal": 168,
+   "name": "??1KVmlPictureData@vml@@QAE@XZ",
+   "rva": 826560
+  },
+  {
+   "ordinal": 169,
+   "name": "??1KVmlPointList@vml@@QAE@XZ",
+   "rva": 232912
+  },
+  {
+   "ordinal": 170,
+   "name": "??1KVmlRecolorInfo@vml@@QAE@XZ",
+   "rva": 826672
+  },
+  {
+   "ordinal": 171,
+   "name": "??1KVmlShadow@vml@@QAE@XZ",
+   "rva": 324160
+  },
+  {
+   "ordinal": 172,
+   "name": "??1KVmlShapeIdMap@vml@@QAE@XZ",
+   "rva": 448736
+  },
+  {
+   "ordinal": 173,
+   "name": "??1KVmlShapeStyle@vml@@UAE@XZ",
+   "rva": 827008
+  },
+  {
+   "ordinal": 174,
+   "name": "??1KVmlStroke@vml@@QAE@XZ",
+   "rva": 827136
+  },
+  {
+   "ordinal": 175,
+   "name": "??1KVmlTextBlock@vml@@QAE@XZ",
+   "rva": 827264
+  },
+  {
+   "ordinal": 176,
+   "name": "??1KVmlTextBoxStyle@vml@@UAE@XZ",
+   "rva": 827344
+  },
+  {
+   "ordinal": 177,
+   "name": "??1KVmlTextPathStyle@vml@@UAE@XZ",
+   "rva": 827376
+  },
+  {
+   "ordinal": 178,
+   "name": "??1KVmlTextRun@vml@@QAE@XZ",
+   "rva": 827408
+  },
+  {
+   "ordinal": 179,
+   "name": "??1KVmlTextRunPr@vml@@QAE@XZ",
+   "rva": 827440
+  },
+  {
+   "ordinal": 180,
+   "name": "??1StrAttrName@html2@@QAE@XZ",
+   "rva": 827456
+  },
+  {
+   "ordinal": 181,
+   "name": "??1StrHtml@html2@@QAE@XZ",
+   "rva": 827472
+  },
+  {
+   "ordinal": 182,
+   "name": "??1StrMisc@html2@@QAE@XZ",
+   "rva": 827488
+  },
+  {
+   "ordinal": 183,
+   "name": "??1StrXml@html2@@QAE@XZ",
+   "rva": 827504
+  },
+  {
+   "ordinal": 184,
+   "name": "??1StrXmlAttr@html2@@QAE@XZ",
+   "rva": 827520
+  },
+  {
+   "ordinal": 185,
+   "name": "??1StrmUtf8Converter@html2@@QAE@XZ",
+   "rva": 233600
+  },
+  {
+   "ordinal": 186,
+   "name": "??1UrlStack@html2@@QAE@XZ",
+   "rva": 827536
+  },
+  {
+   "ordinal": 187,
+   "name": "??1VmlDrawingHandler@vml@@UAE@XZ",
+   "rva": 524064
+  },
+  {
+   "ordinal": 188,
+   "name": "??4?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAV01@$$QAV01@@Z",
+   "rva": 827696
+  },
+  {
+   "ordinal": 189,
+   "name": "??4?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAV01@ABV01@@Z",
+   "rva": 827744
+  },
+  {
+   "ordinal": 190,
+   "name": "??4?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAV01@V?$initializer_list@UKVmlAdjustment@vml@@@1@@Z",
+   "rva": 827840
+  },
+  {
+   "ordinal": 191,
+   "name": "??4?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAV01@$$QAV01@@Z",
+   "rva": 827936
+  },
+  {
+   "ordinal": 192,
+   "name": "??4?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAV01@ABV01@@Z",
+   "rva": 827984
+  },
+  {
+   "ordinal": 193,
+   "name": "??4?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAV01@V?$initializer_list@UKVmlCoordPoint@vml@@@1@@Z",
+   "rva": 828080
+  },
+  {
+   "ordinal": 194,
+   "name": "??4?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAV01@$$QAV01@@Z",
+   "rva": 827696
+  },
+  {
+   "ordinal": 195,
+   "name": "??4?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAV01@ABV01@@Z",
+   "rva": 827744
+  },
+  {
+   "ordinal": 196,
+   "name": "??4?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAV01@V?$initializer_list@UKVmlOperand@vml@@@1@@Z",
+   "rva": 827840
+  },
+  {
+   "ordinal": 197,
+   "name": "??4?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828176
+  },
+  {
+   "ordinal": 198,
+   "name": "??4?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAV01@ABV01@@Z",
+   "rva": 828240
+  },
+  {
+   "ordinal": 199,
+   "name": "??4?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAV01@V?$initializer_list@UKVmlPathCommand@vml@@@1@@Z",
+   "rva": 828288
+  },
+  {
+   "ordinal": 200,
+   "name": "??4?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828320
+  },
+  {
+   "ordinal": 201,
+   "name": "??4?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAV01@ABV01@@Z",
+   "rva": 828368
+  },
+  {
+   "ordinal": 202,
+   "name": "??4?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAV01@V?$initializer_list@VKVmlPoint@vml@@@1@@Z",
+   "rva": 828416
+  },
+  {
+   "ordinal": 203,
+   "name": "??4AttrId@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 204,
+   "name": "??4AttrId@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 205,
+   "name": "??4AttrIdEqual@AttrIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 206,
+   "name": "??4AttrIdEqual@AttrIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 207,
+   "name": "??4AttrIdHash@AttrIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 208,
+   "name": "??4AttrIdHash@AttrIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 209,
+   "name": "??4AttrPackId@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 210,
+   "name": "??4AttrPackIdEqual@AttrPackIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 211,
+   "name": "??4AttrPackIdEqual@AttrPackIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 212,
+   "name": "??4AttrPackIdHash@AttrPackIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 213,
+   "name": "??4AttrPackIdHash@AttrPackIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 214,
+   "name": "??4AttrPackPtEqual@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 215,
+   "name": "??4AttrPackPtEqual@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 216,
+   "name": "??4AttrPackPtHash@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 217,
+   "name": "??4AttrPackPtHash@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 218,
+   "name": "??4AttrSlots@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 344688
+  },
+  {
+   "ordinal": 219,
+   "name": "??4AttrSlots@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 344688
+  },
+  {
+   "ordinal": 220,
+   "name": "??4AttrSlotsId@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 221,
+   "name": "??4AttrSlotsId@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 222,
+   "name": "??4AttrSlotsIdEqual@AttrSlotsIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 223,
+   "name": "??4AttrSlotsIdEqual@AttrSlotsIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 224,
+   "name": "??4AttrSlotsIdHash@AttrSlotsIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 225,
+   "name": "??4AttrSlotsIdHash@AttrSlotsIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 226,
+   "name": "??4CSI_EQUAL@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 227,
+   "name": "??4CSI_EQUAL@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 228,
+   "name": "??4CSI_HASH@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 229,
+   "name": "??4CSI_HASH@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 230,
+   "name": "??4CSS_CONTENT@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828464
+  },
+  {
+   "ordinal": 231,
+   "name": "??4CSS_CONTENT@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828544
+  },
+  {
+   "ordinal": 232,
+   "name": "??4CSS_SELECTOR_ITEM@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 233,
+   "name": "??4CSS_SELECTOR_ITEM@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 234,
+   "name": "??4HtmBoxAltOperator@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 235,
+   "name": "??4HtmBoxAltOperator@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 236,
+   "name": "??4HtmBoxRefOperator@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 237,
+   "name": "??4HtmBoxRefOperator@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 238,
+   "name": "??4HtmCreator@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 239,
+   "name": "??4HtmCreator@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 240,
+   "name": "??4HtmFileTrans@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828720
+  },
+  {
+   "ordinal": 241,
+   "name": "??4HtmFileTrans@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 585312
+  },
+  {
+   "ordinal": 242,
+   "name": "??4HtmlParser@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 828816
+  },
+  {
+   "ordinal": 243,
+   "name": "??4KVmlAdjustment@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828864
+  },
+  {
+   "ordinal": 244,
+   "name": "??4KVmlAdjustment@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828896
+  },
+  {
+   "ordinal": 245,
+   "name": "??4KVmlAdjustmentSet@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 827696
+  },
+  {
+   "ordinal": 246,
+   "name": "??4KVmlAdjustmentSet@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 828928
+  },
+  {
+   "ordinal": 247,
+   "name": "??4KVmlAlternativeContent@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 829024
+  },
+  {
+   "ordinal": 248,
+   "name": "??4KVmlCallout@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 829072
+  },
+  {
+   "ordinal": 249,
+   "name": "??4KVmlCallout@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 829232
+  },
+  {
+   "ordinal": 250,
+   "name": "??4KVmlClientData@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 829264
+  },
+  {
+   "ordinal": 251,
+   "name": "??4KVmlConnectTangles@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 827696
+  },
+  {
+   "ordinal": 252,
+   "name": "??4KVmlConnectTangles@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 828928
+  },
+  {
+   "ordinal": 253,
+   "name": "??4KVmlConnectorProxy@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 829808
+  },
+  {
+   "ordinal": 254,
+   "name": "??4KVmlConnectorProxy@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 829856
+  },
+  {
+   "ordinal": 255,
+   "name": "??4KVmlConnectorRule@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 829904
+  },
+  {
+   "ordinal": 256,
+   "name": "??4KVmlConnectorRule@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830016
+  },
+  {
+   "ordinal": 257,
+   "name": "??4KVmlConnectorRules@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 830096
+  },
+  {
+   "ordinal": 258,
+   "name": "??4KVmlConnectorRules@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830176
+  },
+  {
+   "ordinal": 259,
+   "name": "??4KVmlCoordPoint@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 830224
+  },
+  {
+   "ordinal": 260,
+   "name": "??4KVmlCoordPoint@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 830272
+  },
+  {
+   "ordinal": 261,
+   "name": "??4KVmlCoordPointList@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 827936
+  },
+  {
+   "ordinal": 262,
+   "name": "??4KVmlCoordPointList@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830320
+  },
+  {
+   "ordinal": 263,
+   "name": "??4KVmlCoordSize@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828864
+  },
+  {
+   "ordinal": 264,
+   "name": "??4KVmlCoordSize@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828896
+  },
+  {
+   "ordinal": 265,
+   "name": "??4KVmlCtrolData@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 830416
+  },
+  {
+   "ordinal": 266,
+   "name": "??4KVmlCtrolData@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830512
+  },
+  {
+   "ordinal": 267,
+   "name": "??4KVmlCustomDashStyle@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828896
+  },
+  {
+   "ordinal": 268,
+   "name": "??4KVmlDrawingShapes@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830608
+  },
+  {
+   "ordinal": 269,
+   "name": "??4KVmlExtrusion@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 830752
+  },
+  {
+   "ordinal": 270,
+   "name": "??4KVmlExtrusion@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830752
+  },
+  {
+   "ordinal": 271,
+   "name": "??4KVmlFill@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 831584
+  },
+  {
+   "ordinal": 272,
+   "name": "??4KVmlFillExtension@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 273,
+   "name": "??4KVmlFillExtension@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 274,
+   "name": "??4KVmlFormula@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 832096
+  },
+  {
+   "ordinal": 275,
+   "name": "??4KVmlFormula@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 832160
+  },
+  {
+   "ordinal": 276,
+   "name": "??4KVmlGradStop@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828864
+  },
+  {
+   "ordinal": 277,
+   "name": "??4KVmlGradStop@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828896
+  },
+  {
+   "ordinal": 278,
+   "name": "??4KVmlHandle@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 832192
+  },
+  {
+   "ordinal": 279,
+   "name": "??4KVmlHandle@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 832368
+  },
+  {
+   "ordinal": 280,
+   "name": "??4KVmlImageData@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 832400
+  },
+  {
+   "ordinal": 281,
+   "name": "??4KVmlImageData@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 832832
+  },
+  {
+   "ordinal": 282,
+   "name": "??4KVmlObjAnchor@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 344688
+  },
+  {
+   "ordinal": 283,
+   "name": "??4KVmlObjAnchor@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 833264
+  },
+  {
+   "ordinal": 284,
+   "name": "??4KVmlOleData@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 833296
+  },
+  {
+   "ordinal": 285,
+   "name": "??4KVmlOleData@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 833440
+  },
+  {
+   "ordinal": 286,
+   "name": "??4KVmlOperand@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828864
+  },
+  {
+   "ordinal": 287,
+   "name": "??4KVmlOperand@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828896
+  },
+  {
+   "ordinal": 288,
+   "name": "??4KVmlPath@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 833584
+  },
+  {
+   "ordinal": 289,
+   "name": "??4KVmlPath@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 833824
+  },
+  {
+   "ordinal": 290,
+   "name": "??4KVmlPathCommand@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 834144
+  },
+  {
+   "ordinal": 291,
+   "name": "??4KVmlPathCommand@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 834192
+  },
+  {
+   "ordinal": 292,
+   "name": "??4KVmlPathCommands@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828176
+  },
+  {
+   "ordinal": 293,
+   "name": "??4KVmlPathCommands@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 828240
+  },
+  {
+   "ordinal": 294,
+   "name": "??4KVmlPerspectiveMatrix@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 834304
+  },
+  {
+   "ordinal": 295,
+   "name": "??4KVmlPerspectiveMatrix@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 834464
+  },
+  {
+   "ordinal": 296,
+   "name": "??4KVmlPicture@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 834496
+  },
+  {
+   "ordinal": 297,
+   "name": "??4KVmlPictureData@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 834544
+  },
+  {
+   "ordinal": 298,
+   "name": "??4KVmlPictureData@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 834720
+  },
+  {
+   "ordinal": 299,
+   "name": "??4KVmlPoint3D@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 834880
+  },
+  {
+   "ordinal": 300,
+   "name": "??4KVmlPoint3D@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 834976
+  },
+  {
+   "ordinal": 301,
+   "name": "??4KVmlPointList@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828320
+  },
+  {
+   "ordinal": 302,
+   "name": "??4KVmlPointList@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 828368
+  },
+  {
+   "ordinal": 303,
+   "name": "??4KVmlPosition@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 830224
+  },
+  {
+   "ordinal": 304,
+   "name": "??4KVmlPosition@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 830272
+  },
+  {
+   "ordinal": 305,
+   "name": "??4KVmlPositionOp@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828864
+  },
+  {
+   "ordinal": 306,
+   "name": "??4KVmlPositionOp@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828896
+  },
+  {
+   "ordinal": 307,
+   "name": "??4KVmlRange@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 830224
+  },
+  {
+   "ordinal": 308,
+   "name": "??4KVmlRange@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 830272
+  },
+  {
+   "ordinal": 309,
+   "name": "??4KVmlRecolorInfo@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 835008
+  },
+  {
+   "ordinal": 310,
+   "name": "??4KVmlRecolorInfo@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 835152
+  },
+  {
+   "ordinal": 311,
+   "name": "??4KVmlShadow@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 835232
+  },
+  {
+   "ordinal": 312,
+   "name": "??4KVmlShadow@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 835408
+  },
+  {
+   "ordinal": 313,
+   "name": "??4KVmlShape@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 835584
+  },
+  {
+   "ordinal": 314,
+   "name": "??4KVmlShapeForEt@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 315,
+   "name": "??4KVmlShapeForWps@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 830272
+  },
+  {
+   "ordinal": 316,
+   "name": "??4KVmlShapeGemo@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 837200
+  },
+  {
+   "ordinal": 317,
+   "name": "??4KVmlShapeGroup@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 837376
+  },
+  {
+   "ordinal": 318,
+   "name": "??4KVmlShapeIdMap@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 837504
+  },
+  {
+   "ordinal": 319,
+   "name": "??4KVmlShapeIdMap@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 837536
+  },
+  {
+   "ordinal": 320,
+   "name": "??4KVmlShapeLayout@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 321,
+   "name": "??4KVmlShapeProtections@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 837568
+  },
+  {
+   "ordinal": 322,
+   "name": "??4KVmlShapeProtections@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 837664
+  },
+  {
+   "ordinal": 323,
+   "name": "??4KVmlShapeRootStyle@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 837696
+  },
+  {
+   "ordinal": 324,
+   "name": "??4KVmlShapeStyle@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 837744
+  },
+  {
+   "ordinal": 325,
+   "name": "??4KVmlShapeStyle@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 837744
+  },
+  {
+   "ordinal": 326,
+   "name": "??4KVmlStroke@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 838448
+  },
+  {
+   "ordinal": 327,
+   "name": "??4KVmlStroke@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 839024
+  },
+  {
+   "ordinal": 328,
+   "name": "??4KVmlStyle@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 839744
+  },
+  {
+   "ordinal": 329,
+   "name": "??4KVmlTextBoxInset@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 839776
+  },
+  {
+   "ordinal": 330,
+   "name": "??4KVmlTextBoxInset@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 839888
+  },
+  {
+   "ordinal": 331,
+   "name": "??4KVmlTextBoxRect@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 839920
+  },
+  {
+   "ordinal": 332,
+   "name": "??4KVmlTextBoxRect@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 833264
+  },
+  {
+   "ordinal": 333,
+   "name": "??4KVmlTextBoxStyle@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 839984
+  },
+  {
+   "ordinal": 334,
+   "name": "??4KVmlTextBoxStyle@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 840112
+  },
+  {
+   "ordinal": 335,
+   "name": "??4KVmlTextPara@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 840240
+  },
+  {
+   "ordinal": 336,
+   "name": "??4KVmlTextPath@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 840624
+  },
+  {
+   "ordinal": 337,
+   "name": "??4KVmlTextPathStyle@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 840704
+  },
+  {
+   "ordinal": 338,
+   "name": "??4KVmlTextPathStyle@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 840848
+  },
+  {
+   "ordinal": 339,
+   "name": "??4KVmlTextRun@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 840992
+  },
+  {
+   "ordinal": 340,
+   "name": "??4KVmlTextRun@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 841104
+  },
+  {
+   "ordinal": 341,
+   "name": "??4KVmlTextRunPr@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 841216
+  },
+  {
+   "ordinal": 342,
+   "name": "??4KVmlTextRunPr@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 841312
+  },
+  {
+   "ordinal": 343,
+   "name": "??4KVmlWpsAnchorInfo@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 841408
+  },
+  {
+   "ordinal": 344,
+   "name": "??4KVmlWpsTextBox@vml@@QAEAAV01@AAV01@@Z",
+   "rva": 841664
+  },
+  {
+   "ordinal": 345,
+   "name": "??4LegacyDomShapeAcceptor@vml@@QAEAAV01@$$QAV01@@Z",
+   "rva": 830272
+  },
+  {
+   "ordinal": 346,
+   "name": "??4LegacyDomShapeAcceptor@vml@@QAEAAV01@ABV01@@Z",
+   "rva": 830272
+  },
+  {
+   "ordinal": 347,
+   "name": "??4SlotsPtEqual@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 348,
+   "name": "??4SlotsPtEqual@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 349,
+   "name": "??4SlotsPtHash@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 350,
+   "name": "??4SlotsPtHash@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 351,
+   "name": "??4StrId@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 352,
+   "name": "??4StrId@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 321936
+  },
+  {
+   "ordinal": 353,
+   "name": "??4StrIdEqual@StrIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 354,
+   "name": "??4StrIdEqual@StrIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 355,
+   "name": "??4StrIdHash@StrIdSet@html2@@QAEAAU012@$$QAU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 356,
+   "name": "??4StrIdHash@StrIdSet@html2@@QAEAAU012@ABU012@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 357,
+   "name": "??4StrIdPtEqual@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 358,
+   "name": "??4StrIdPtEqual@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 359,
+   "name": "??4StrIdPtHash@html2@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 360,
+   "name": "??4StrIdPtHash@html2@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 361,
+   "name": "??4StrmUtf8Converter@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828720
+  },
+  {
+   "ordinal": 362,
+   "name": "??4StrmUtf8Converter@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 585312
+  },
+  {
+   "ordinal": 363,
+   "name": "??4TFill@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 364,
+   "name": "??4TFill@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 365,
+   "name": "??4TShape@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 366,
+   "name": "??4TShape@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 367,
+   "name": "??4TShapeDefaults@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 368,
+   "name": "??4TShapeDefaults@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 369,
+   "name": "??4TShapeWithClientTrans@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 370,
+   "name": "??4TShapeWithClientTrans@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 371,
+   "name": "??4Uri_helper@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 372,
+   "name": "??4Uri_helper@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 828448
+  },
+  {
+   "ordinal": 373,
+   "name": "??4UrlStack@html2@@QAEAAV01@$$QAV01@@Z",
+   "rva": 841840
+  },
+  {
+   "ordinal": 374,
+   "name": "??4UrlStack@html2@@QAEAAV01@ABV01@@Z",
+   "rva": 842112
+  },
+  {
+   "ordinal": 375,
+   "name": "??4W10Wrap@vml@@QAEAAU01@$$QAU01@@Z",
+   "rva": 842304
+  },
+  {
+   "ordinal": 376,
+   "name": "??4W10Wrap@vml@@QAEAAU01@ABU01@@Z",
+   "rva": 842304
+  },
+  {
+   "ordinal": 377,
+   "name": "??4WoWpsConfigMgr@@QAEAAV0@ABV0@@Z",
+   "rva": 694192
+  },
+  {
+   "ordinal": 378,
+   "name": "??4XmlFxSetGlobalMapperHelper2@@QAEAAV0@ABV0@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 379,
+   "name": "??4XmlFxSetGlobalMapperRecoverHelper@@QAEAAV0@ABV0@@Z",
+   "rva": 828688
+  },
+  {
+   "ordinal": 380,
+   "name": "??8AttrId@html2@@QBE_NABV01@@Z",
+   "rva": 338064
+  },
+  {
+   "ordinal": 381,
+   "name": "??8AttrPackId@html2@@QBE_NABV01@@Z",
+   "rva": 338064
+  },
+  {
+   "ordinal": 382,
+   "name": "??8AttrSlotsId@html2@@QBE_NABV01@@Z",
+   "rva": 338064
+  },
+  {
+   "ordinal": 383,
+   "name": "??8CSS_SELECTOR_ITEM@html2@@QBE_NABU01@@Z",
+   "rva": 842352
+  },
+  {
+   "ordinal": 384,
+   "name": "??8StrId@html2@@QBE_NABV01@@Z",
+   "rva": 235168
+  },
+  {
+   "ordinal": 385,
+   "name": "??9AttrId@html2@@QBE_NABV01@@Z",
+   "rva": 338096
+  },
+  {
+   "ordinal": 386,
+   "name": "??9AttrPackId@html2@@QBE_NABV01@@Z",
+   "rva": 338096
+  },
+  {
+   "ordinal": 387,
+   "name": "??9AttrSlotsId@html2@@QBE_NABV01@@Z",
+   "rva": 338096
+  },
+  {
+   "ordinal": 388,
+   "name": "??9StrId@html2@@QBE_NABV01@@Z",
+   "rva": 235200
+  },
+  {
+   "ordinal": 389,
+   "name": "??A?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAUKVmlAdjustment@vml@@I@Z",
+   "rva": 842432
+  },
+  {
+   "ordinal": 390,
+   "name": "??A?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEABUKVmlAdjustment@vml@@I@Z",
+   "rva": 842432
+  },
+  {
+   "ordinal": 391,
+   "name": "??A?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAUKVmlCoordPoint@vml@@I@Z",
+   "rva": 842448
+  },
+  {
+   "ordinal": 392,
+   "name": "??A?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEABUKVmlCoordPoint@vml@@I@Z",
+   "rva": 842448
+  },
+  {
+   "ordinal": 393,
+   "name": "??A?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAUKVmlOperand@vml@@I@Z",
+   "rva": 842432
+  },
+  {
+   "ordinal": 394,
+   "name": "??A?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEABUKVmlOperand@vml@@I@Z",
+   "rva": 842432
+  },
+  {
+   "ordinal": 395,
+   "name": "??A?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAUKVmlPathCommand@vml@@I@Z",
+   "rva": 842448
+  },
+  {
+   "ordinal": 396,
+   "name": "??A?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEABUKVmlPathCommand@vml@@I@Z",
+   "rva": 842448
+  },
+  {
+   "ordinal": 397,
+   "name": "??A?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAVKVmlPoint@vml@@I@Z",
+   "rva": 842464
+  },
+  {
+   "ordinal": 398,
+   "name": "??A?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEABVKVmlPoint@vml@@I@Z",
+   "rva": 842464
+  },
+  {
+   "ordinal": 399,
+   "name": "??_7HtmlParser@html2@@6B@",
+   "rva": 1361100
+  },
+  {
+   "ordinal": 400,
+   "name": "??_7KVmlShapeStyle@vml@@6B@",
+   "rva": 1361136
+  },
+  {
+   "ordinal": 401,
+   "name": "??_7KVmlStyle@vml@@6B@",
+   "rva": 1361120
+  },
+  {
+   "ordinal": 402,
+   "name": "??_7KVmlTextBoxStyle@vml@@6B@",
+   "rva": 1361152
+  },
+  {
+   "ordinal": 403,
+   "name": "??_7KVmlTextPathStyle@vml@@6B@",
+   "rva": 1361168
+  },
+  {
+   "ordinal": 404,
+   "name": "??_7KVmlWpsAnchorInfo@vml@@6B@",
+   "rva": 1361112
+  },
+  {
+   "ordinal": 405,
+   "name": "??_FKVmlCoordSize@vml@@QAEXXZ",
+   "rva": 843536
+  },
+  {
+   "ordinal": 406,
+   "name": "??_FKVmlCustomDashStyle@vml@@QAEXXZ",
+   "rva": 843552
+  },
+  {
+   "ordinal": 407,
+   "name": "??_FKVmlShape@vml@@QAEXXZ",
+   "rva": 843568
+  },
+  {
+   "ordinal": 408,
+   "name": "??_FKVmlSize@vml@@QAEXXZ",
+   "rva": 843584
+  },
+  {
+   "ordinal": 409,
+   "name": "?Compare@AttrPack@html2@@SAHVAttrId@2@0@Z",
+   "rva": 843600
+  },
+  {
+   "ordinal": 410,
+   "name": "?Compare@AttrPack@html2@@SAHVStrId@2@K0K@Z",
+   "rva": 843648
+  },
+  {
+   "ordinal": 411,
+   "name": "?Dispose@VmlDrawingHandler@vml@@UAGXXZ",
+   "rva": 249280
+  },
+  {
+   "ordinal": 412,
+   "name": "?_Buy_nonzero@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 843696
+  },
+  {
+   "ordinal": 413,
+   "name": "?_Buy_nonzero@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 843744
+  },
+  {
+   "ordinal": 414,
+   "name": "?_Buy_nonzero@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 843696
+  },
+  {
+   "ordinal": 415,
+   "name": "?_Buy_nonzero@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 843744
+  },
+  {
+   "ordinal": 416,
+   "name": "?_Buy_nonzero@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 843808
+  },
+  {
+   "ordinal": 417,
+   "name": "?_Buy_raw@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 844016
+  },
+  {
+   "ordinal": 418,
+   "name": "?_Buy_raw@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 844064
+  },
+  {
+   "ordinal": 419,
+   "name": "?_Buy_raw@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 844016
+  },
+  {
+   "ordinal": 420,
+   "name": "?_Buy_raw@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 844064
+  },
+  {
+   "ordinal": 421,
+   "name": "?_Buy_raw@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 844688
+  },
+  {
+   "ordinal": 422,
+   "name": "?_Calculate_growth@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@ABEII@Z",
+   "rva": 844880
+  },
+  {
+   "ordinal": 423,
+   "name": "?_Calculate_growth@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@ABEII@Z",
+   "rva": 844944
+  },
+  {
+   "ordinal": 424,
+   "name": "?_Calculate_growth@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@ABEII@Z",
+   "rva": 844880
+  },
+  {
+   "ordinal": 425,
+   "name": "?_Calculate_growth@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@ABEII@Z",
+   "rva": 844944
+  },
+  {
+   "ordinal": 426,
+   "name": "?_Calculate_growth@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@ABEII@Z",
+   "rva": 845008
+  },
+  {
+   "ordinal": 427,
+   "name": "?_Change_array@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXQAUKVmlAdjustment@vml@@II@Z",
+   "rva": 845072
+  },
+  {
+   "ordinal": 428,
+   "name": "?_Change_array@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXQAUKVmlCoordPoint@vml@@II@Z",
+   "rva": 845168
+  },
+  {
+   "ordinal": 429,
+   "name": "?_Change_array@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXQAUKVmlOperand@vml@@II@Z",
+   "rva": 845072
+  },
+  {
+   "ordinal": 430,
+   "name": "?_Change_array@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXQAUKVmlPathCommand@vml@@II@Z",
+   "rva": 845264
+  },
+  {
+   "ordinal": 431,
+   "name": "?_Change_array@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXQAVKVmlPoint@vml@@II@Z",
+   "rva": 845392
+  },
+  {
+   "ordinal": 432,
+   "name": "?_Clear_and_reserve_geometric@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 845488
+  },
+  {
+   "ordinal": 433,
+   "name": "?_Clear_and_reserve_geometric@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 845664
+  },
+  {
+   "ordinal": 434,
+   "name": "?_Clear_and_reserve_geometric@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 845488
+  },
+  {
+   "ordinal": 435,
+   "name": "?_Clear_and_reserve_geometric@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 846000
+  },
+  {
+   "ordinal": 436,
+   "name": "?_Clear_and_reserve_geometric@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 846384
+  },
+  {
+   "ordinal": 437,
+   "name": "?_Copy_assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 846896
+  },
+  {
+   "ordinal": 438,
+   "name": "?_Copy_assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 846976
+  },
+  {
+   "ordinal": 439,
+   "name": "?_Copy_assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 847056
+  },
+  {
+   "ordinal": 440,
+   "name": "?_Copy_assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 847136
+  },
+  {
+   "ordinal": 441,
+   "name": "?_Copy_assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 846896
+  },
+  {
+   "ordinal": 442,
+   "name": "?_Copy_assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 846976
+  },
+  {
+   "ordinal": 443,
+   "name": "?_Copy_assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 847216
+  },
+  {
+   "ordinal": 444,
+   "name": "?_Copy_assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 847248
+  },
+  {
+   "ordinal": 445,
+   "name": "?_Copy_assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 847728
+  },
+  {
+   "ordinal": 446,
+   "name": "?_Copy_assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXABV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 847760
+  },
+  {
+   "ordinal": 447,
+   "name": "?_Destroy@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXPAUKVmlAdjustment@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 448,
+   "name": "?_Destroy@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXPAUKVmlCoordPoint@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 449,
+   "name": "?_Destroy@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXPAUKVmlOperand@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 450,
+   "name": "?_Destroy@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXPAUKVmlPathCommand@vml@@0@Z",
+   "rva": 847968
+  },
+  {
+   "ordinal": 451,
+   "name": "?_Destroy@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXPAVKVmlPoint@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 452,
+   "name": "?_Getal@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEAAV?$allocator@UKVmlAdjustment@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 453,
+   "name": "?_Getal@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@ABEABV?$allocator@UKVmlAdjustment@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 454,
+   "name": "?_Getal@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEAAV?$allocator@UKVmlCoordPoint@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 455,
+   "name": "?_Getal@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@ABEABV?$allocator@UKVmlCoordPoint@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 456,
+   "name": "?_Getal@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEAAV?$allocator@UKVmlOperand@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 457,
+   "name": "?_Getal@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@ABEABV?$allocator@UKVmlOperand@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 458,
+   "name": "?_Getal@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEAAV?$allocator@UKVmlPathCommand@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 459,
+   "name": "?_Getal@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@ABEABV?$allocator@UKVmlPathCommand@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 460,
+   "name": "?_Getal@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEAAV?$allocator@VKVmlPoint@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 461,
+   "name": "?_Getal@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@ABEABV?$allocator@VKVmlPoint@vml@@@2@XZ",
+   "rva": 214896
+  },
+  {
+   "ordinal": 462,
+   "name": "?_Make_iterator@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@QAUKVmlAdjustment@vml@@@Z",
+   "rva": 848496
+  },
+  {
+   "ordinal": 463,
+   "name": "?_Make_iterator@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@QAUKVmlCoordPoint@vml@@@Z",
+   "rva": 848496
+  },
+  {
+   "ordinal": 464,
+   "name": "?_Make_iterator@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@QAUKVmlOperand@vml@@@Z",
+   "rva": 848496
+  },
+  {
+   "ordinal": 465,
+   "name": "?_Make_iterator@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@QAUKVmlPathCommand@vml@@@Z",
+   "rva": 848496
+  },
+  {
+   "ordinal": 466,
+   "name": "?_Make_iterator@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@QAVKVmlPoint@vml@@@Z",
+   "rva": 848496
+  },
+  {
+   "ordinal": 467,
+   "name": "?_Make_iterator_offset@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@I@Z",
+   "rva": 848512
+  },
+  {
+   "ordinal": 468,
+   "name": "?_Make_iterator_offset@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@I@Z",
+   "rva": 848544
+  },
+  {
+   "ordinal": 469,
+   "name": "?_Make_iterator_offset@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@I@Z",
+   "rva": 848512
+  },
+  {
+   "ordinal": 470,
+   "name": "?_Make_iterator_offset@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@I@Z",
+   "rva": 848544
+  },
+  {
+   "ordinal": 471,
+   "name": "?_Make_iterator_offset@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@I@Z",
+   "rva": 848576
+  },
+  {
+   "ordinal": 472,
+   "name": "?_Move_assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 848640
+  },
+  {
+   "ordinal": 473,
+   "name": "?_Move_assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 848768
+  },
+  {
+   "ordinal": 474,
+   "name": "?_Move_assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXAAV12@U_Equal_allocators@2@@Z",
+   "rva": 848640
+  },
+  {
+   "ordinal": 475,
+   "name": "?_Move_assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 848800
+  },
+  {
+   "ordinal": 476,
+   "name": "?_Move_assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 848928
+  },
+  {
+   "ordinal": 477,
+   "name": "?_Move_assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXAAV12@U_Equal_allocators@2@@Z",
+   "rva": 848800
+  },
+  {
+   "ordinal": 478,
+   "name": "?_Move_assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 848640
+  },
+  {
+   "ordinal": 479,
+   "name": "?_Move_assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 848768
+  },
+  {
+   "ordinal": 480,
+   "name": "?_Move_assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXAAV12@U_Equal_allocators@2@@Z",
+   "rva": 848640
+  },
+  {
+   "ordinal": 481,
+   "name": "?_Move_assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 848960
+  },
+  {
+   "ordinal": 482,
+   "name": "?_Move_assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 848960
+  },
+  {
+   "ordinal": 483,
+   "name": "?_Move_assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXAAV12@U_Equal_allocators@2@@Z",
+   "rva": 848960
+  },
+  {
+   "ordinal": 484,
+   "name": "?_Move_assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 849024
+  },
+  {
+   "ordinal": 485,
+   "name": "?_Move_assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 849152
+  },
+  {
+   "ordinal": 486,
+   "name": "?_Move_assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXAAV12@U_Equal_allocators@2@@Z",
+   "rva": 849024
+  },
+  {
+   "ordinal": 487,
+   "name": "?_Move_construct@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 488,
+   "name": "?_Move_construct@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 489,
+   "name": "?_Move_construct@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 490,
+   "name": "?_Move_construct@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 491,
+   "name": "?_Move_construct@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 492,
+   "name": "?_Move_construct@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 493,
+   "name": "?_Move_construct@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 494,
+   "name": "?_Move_construct@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 495,
+   "name": "?_Move_construct@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$00@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 496,
+   "name": "?_Move_construct@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXAAV12@U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 849184
+  },
+  {
+   "ordinal": 497,
+   "name": "?_Orphan_range@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@ABEXPAUKVmlAdjustment@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 498,
+   "name": "?_Orphan_range@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@ABEXPAUKVmlCoordPoint@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 499,
+   "name": "?_Orphan_range@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@ABEXPAUKVmlOperand@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 500,
+   "name": "?_Orphan_range@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@ABEXPAUKVmlPathCommand@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 501,
+   "name": "?_Orphan_range@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@ABEXPAVKVmlPoint@vml@@0@Z",
+   "rva": 526800
+  },
+  {
+   "ordinal": 502,
+   "name": "?_Reallocate_exactly@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 849232
+  },
+  {
+   "ordinal": 503,
+   "name": "?_Reallocate_exactly@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 849392
+  },
+  {
+   "ordinal": 504,
+   "name": "?_Reallocate_exactly@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 849232
+  },
+  {
+   "ordinal": 505,
+   "name": "?_Reallocate_exactly@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 849504
+  },
+  {
+   "ordinal": 506,
+   "name": "?_Reallocate_exactly@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXI@Z",
+   "rva": 849584
+  },
+  {
+   "ordinal": 507,
+   "name": "?_Tidy@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXXZ",
+   "rva": 199952
+  },
+  {
+   "ordinal": 508,
+   "name": "?_Tidy@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXXZ",
+   "rva": 825840
+  },
+  {
+   "ordinal": 509,
+   "name": "?_Tidy@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXXZ",
+   "rva": 199952
+  },
+  {
+   "ordinal": 510,
+   "name": "?_Tidy@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXXZ",
+   "rva": 849952
+  },
+  {
+   "ordinal": 511,
+   "name": "?_Tidy@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXXZ",
+   "rva": 232912
+  },
+  {
+   "ordinal": 512,
+   "name": "?_Ufill@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEPAUKVmlAdjustment@vml@@PAU34@IABU34@@Z",
+   "rva": 850336
+  },
+  {
+   "ordinal": 513,
+   "name": "?_Ufill@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEPAUKVmlAdjustment@vml@@PAU34@IU_Value_init_tag@2@@Z",
+   "rva": 850384
+  },
+  {
+   "ordinal": 514,
+   "name": "?_Ufill@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEPAUKVmlCoordPoint@vml@@PAU34@IABU34@@Z",
+   "rva": 850432
+  },
+  {
+   "ordinal": 515,
+   "name": "?_Ufill@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEPAUKVmlCoordPoint@vml@@PAU34@IU_Value_init_tag@2@@Z",
+   "rva": 850496
+  },
+  {
+   "ordinal": 516,
+   "name": "?_Ufill@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEPAUKVmlOperand@vml@@PAU34@IABU34@@Z",
+   "rva": 850336
+  },
+  {
+   "ordinal": 517,
+   "name": "?_Ufill@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEPAUKVmlOperand@vml@@PAU34@IU_Value_init_tag@2@@Z",
+   "rva": 850560
+  },
+  {
+   "ordinal": 518,
+   "name": "?_Ufill@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEPAUKVmlPathCommand@vml@@PAU34@IABU34@@Z",
+   "rva": 850608
+  },
+  {
+   "ordinal": 519,
+   "name": "?_Ufill@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEPAUKVmlPathCommand@vml@@PAU34@IU_Value_init_tag@2@@Z",
+   "rva": 850736
+  },
+  {
+   "ordinal": 520,
+   "name": "?_Ufill@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEPAVKVmlPoint@vml@@PAV34@IABV34@@Z",
+   "rva": 850848
+  },
+  {
+   "ordinal": 521,
+   "name": "?_Ufill@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEPAVKVmlPoint@vml@@PAV34@IU_Value_init_tag@2@@Z",
+   "rva": 850896
+  },
+  {
+   "ordinal": 522,
+   "name": "?_Umove@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEPAUKVmlAdjustment@vml@@PAU34@00@Z",
+   "rva": 850944
+  },
+  {
+   "ordinal": 523,
+   "name": "?_Umove@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEPAUKVmlCoordPoint@vml@@PAU34@00@Z",
+   "rva": 805520
+  },
+  {
+   "ordinal": 524,
+   "name": "?_Umove@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEPAUKVmlOperand@vml@@PAU34@00@Z",
+   "rva": 850944
+  },
+  {
+   "ordinal": 525,
+   "name": "?_Umove@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEPAUKVmlPathCommand@vml@@PAU34@00@Z",
+   "rva": 850992
+  },
+  {
+   "ordinal": 526,
+   "name": "?_Umove@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEPAVKVmlPoint@vml@@PAV34@00@Z",
+   "rva": 805712
+  },
+  {
+   "ordinal": 527,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXPAUKVmlAdjustment@vml@@00U?$integral_constant@_N$00@2@@Z",
+   "rva": 851024
+  },
+  {
+   "ordinal": 528,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXPAUKVmlAdjustment@vml@@00U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 851024
+  },
+  {
+   "ordinal": 529,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXPAUKVmlCoordPoint@vml@@00U?$integral_constant@_N$00@2@@Z",
+   "rva": 851072
+  },
+  {
+   "ordinal": 530,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXPAUKVmlCoordPoint@vml@@00U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 851072
+  },
+  {
+   "ordinal": 531,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXPAUKVmlOperand@vml@@00U?$integral_constant@_N$00@2@@Z",
+   "rva": 851024
+  },
+  {
+   "ordinal": 532,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXPAUKVmlOperand@vml@@00U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 851024
+  },
+  {
+   "ordinal": 533,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXPAUKVmlPathCommand@vml@@00U?$integral_constant@_N$00@2@@Z",
+   "rva": 851136
+  },
+  {
+   "ordinal": 534,
+   "name": "?_Umove_if_noexcept1@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXPAUKVmlPathCommand@vml@@00U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 851168
+  },
+  {
+   "ordinal": 535,
+   "name": "?_Umove_if_noexcept1@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXPAVKVmlPoint@vml@@00U?$integral_constant@_N$00@2@@Z",
+   "rva": 851200
+  },
+  {
+   "ordinal": 536,
+   "name": "?_Umove_if_noexcept1@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXPAVKVmlPoint@vml@@00U?$integral_constant@_N$0A@@2@@Z",
+   "rva": 851200
+  },
+  {
+   "ordinal": 537,
+   "name": "?_Umove_if_noexcept@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@AAEXPAUKVmlAdjustment@vml@@00@Z",
+   "rva": 851248
+  },
+  {
+   "ordinal": 538,
+   "name": "?_Umove_if_noexcept@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@AAEXPAUKVmlCoordPoint@vml@@00@Z",
+   "rva": 851296
+  },
+  {
+   "ordinal": 539,
+   "name": "?_Umove_if_noexcept@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@AAEXPAUKVmlOperand@vml@@00@Z",
+   "rva": 851248
+  },
+  {
+   "ordinal": 540,
+   "name": "?_Umove_if_noexcept@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@AAEXPAUKVmlPathCommand@vml@@00@Z",
+   "rva": 850992
+  },
+  {
+   "ordinal": 541,
+   "name": "?_Umove_if_noexcept@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@AAEXPAVKVmlPoint@vml@@00@Z",
+   "rva": 851360
+  },
+  {
+   "ordinal": 542,
+   "name": "?_Unchecked_begin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEPAUKVmlAdjustment@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 543,
+   "name": "?_Unchecked_begin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEPBUKVmlAdjustment@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 544,
+   "name": "?_Unchecked_begin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEPAUKVmlCoordPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 545,
+   "name": "?_Unchecked_begin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEPBUKVmlCoordPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 546,
+   "name": "?_Unchecked_begin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEPAUKVmlOperand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 547,
+   "name": "?_Unchecked_begin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEPBUKVmlOperand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 548,
+   "name": "?_Unchecked_begin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEPAUKVmlPathCommand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 549,
+   "name": "?_Unchecked_begin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEPBUKVmlPathCommand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 550,
+   "name": "?_Unchecked_begin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEPAVKVmlPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 551,
+   "name": "?_Unchecked_begin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEPBVKVmlPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 552,
+   "name": "?_Unchecked_end@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEPAUKVmlAdjustment@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 553,
+   "name": "?_Unchecked_end@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEPBUKVmlAdjustment@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 554,
+   "name": "?_Unchecked_end@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEPAUKVmlCoordPoint@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 555,
+   "name": "?_Unchecked_end@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEPBUKVmlCoordPoint@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 556,
+   "name": "?_Unchecked_end@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEPAUKVmlOperand@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 557,
+   "name": "?_Unchecked_end@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEPBUKVmlOperand@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 558,
+   "name": "?_Unchecked_end@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEPAUKVmlPathCommand@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 559,
+   "name": "?_Unchecked_end@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEPBUKVmlPathCommand@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 560,
+   "name": "?_Unchecked_end@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEPAVKVmlPoint@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 561,
+   "name": "?_Unchecked_end@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEPBVKVmlPoint@vml@@XZ",
+   "rva": 333072
+  },
+  {
+   "ordinal": 562,
+   "name": "?_Xlength@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@CAXXZ",
+   "rva": 215648
+  },
+  {
+   "ordinal": 563,
+   "name": "?_Xlength@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@CAXXZ",
+   "rva": 215648
+  },
+  {
+   "ordinal": 564,
+   "name": "?_Xlength@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@CAXXZ",
+   "rva": 215648
+  },
+  {
+   "ordinal": 565,
+   "name": "?_Xlength@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@CAXXZ",
+   "rva": 215648
+  },
+  {
+   "ordinal": 566,
+   "name": "?_Xlength@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@CAXXZ",
+   "rva": 215648
+  },
+  {
+   "ordinal": 567,
+   "name": "?_Xrange@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@CAXXZ",
+   "rva": 271344
+  },
+  {
+   "ordinal": 568,
+   "name": "?_Xrange@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@CAXXZ",
+   "rva": 271344
+  },
+  {
+   "ordinal": 569,
+   "name": "?_Xrange@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@CAXXZ",
+   "rva": 271344
+  },
+  {
+   "ordinal": 570,
+   "name": "?_Xrange@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@CAXXZ",
+   "rva": 271344
+  },
+  {
+   "ordinal": 571,
+   "name": "?_Xrange@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@CAXXZ",
+   "rva": 271344
+  },
+  {
+   "ordinal": 572,
+   "name": "?assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXIABUKVmlAdjustment@vml@@@Z",
+   "rva": 851600
+  },
+  {
+   "ordinal": 573,
+   "name": "?assign@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXV?$initializer_list@UKVmlAdjustment@vml@@@2@@Z",
+   "rva": 851776
+  },
+  {
+   "ordinal": 574,
+   "name": "?assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXIABUKVmlCoordPoint@vml@@@Z",
+   "rva": 851856
+  },
+  {
+   "ordinal": 575,
+   "name": "?assign@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXV?$initializer_list@UKVmlCoordPoint@vml@@@2@@Z",
+   "rva": 852032
+  },
+  {
+   "ordinal": 576,
+   "name": "?assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXIABUKVmlOperand@vml@@@Z",
+   "rva": 851600
+  },
+  {
+   "ordinal": 577,
+   "name": "?assign@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXV?$initializer_list@UKVmlOperand@vml@@@2@@Z",
+   "rva": 851776
+  },
+  {
+   "ordinal": 578,
+   "name": "?assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXIABUKVmlPathCommand@vml@@@Z",
+   "rva": 852112
+  },
+  {
+   "ordinal": 579,
+   "name": "?assign@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXV?$initializer_list@UKVmlPathCommand@vml@@@2@@Z",
+   "rva": 852272
+  },
+  {
+   "ordinal": 580,
+   "name": "?assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXIABVKVmlPoint@vml@@@Z",
+   "rva": 852304
+  },
+  {
+   "ordinal": 581,
+   "name": "?assign@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXV?$initializer_list@VKVmlPoint@vml@@@2@@Z",
+   "rva": 852496
+  },
+  {
+   "ordinal": 582,
+   "name": "?at@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAUKVmlAdjustment@vml@@I@Z",
+   "rva": 852528
+  },
+  {
+   "ordinal": 583,
+   "name": "?at@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEABUKVmlAdjustment@vml@@I@Z",
+   "rva": 852528
+  },
+  {
+   "ordinal": 584,
+   "name": "?at@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAUKVmlCoordPoint@vml@@I@Z",
+   "rva": 852576
+  },
+  {
+   "ordinal": 585,
+   "name": "?at@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEABUKVmlCoordPoint@vml@@I@Z",
+   "rva": 852576
+  },
+  {
+   "ordinal": 586,
+   "name": "?at@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAUKVmlOperand@vml@@I@Z",
+   "rva": 852528
+  },
+  {
+   "ordinal": 587,
+   "name": "?at@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEABUKVmlOperand@vml@@I@Z",
+   "rva": 852528
+  },
+  {
+   "ordinal": 588,
+   "name": "?at@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAUKVmlPathCommand@vml@@I@Z",
+   "rva": 852576
+  },
+  {
+   "ordinal": 589,
+   "name": "?at@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEABUKVmlPathCommand@vml@@I@Z",
+   "rva": 852576
+  },
+  {
+   "ordinal": 590,
+   "name": "?at@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAVKVmlPoint@vml@@I@Z",
+   "rva": 508832
+  },
+  {
+   "ordinal": 591,
+   "name": "?at@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEABVKVmlPoint@vml@@I@Z",
+   "rva": 508832
+  },
+  {
+   "ordinal": 592,
+   "name": "?back@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAUKVmlAdjustment@vml@@XZ",
+   "rva": 852624
+  },
+  {
+   "ordinal": 593,
+   "name": "?back@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEABUKVmlAdjustment@vml@@XZ",
+   "rva": 852624
+  },
+  {
+   "ordinal": 594,
+   "name": "?back@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAUKVmlCoordPoint@vml@@XZ",
+   "rva": 852640
+  },
+  {
+   "ordinal": 595,
+   "name": "?back@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEABUKVmlCoordPoint@vml@@XZ",
+   "rva": 852640
+  },
+  {
+   "ordinal": 596,
+   "name": "?back@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAUKVmlOperand@vml@@XZ",
+   "rva": 852624
+  },
+  {
+   "ordinal": 597,
+   "name": "?back@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEABUKVmlOperand@vml@@XZ",
+   "rva": 852624
+  },
+  {
+   "ordinal": 598,
+   "name": "?back@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAUKVmlPathCommand@vml@@XZ",
+   "rva": 852640
+  },
+  {
+   "ordinal": 599,
+   "name": "?back@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEABUKVmlPathCommand@vml@@XZ",
+   "rva": 852640
+  },
+  {
+   "ordinal": 600,
+   "name": "?back@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAVKVmlPoint@vml@@XZ",
+   "rva": 852656
+  },
+  {
+   "ordinal": 601,
+   "name": "?back@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEABVKVmlPoint@vml@@XZ",
+   "rva": 852656
+  },
+  {
+   "ordinal": 602,
+   "name": "?begin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 603,
+   "name": "?begin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 604,
+   "name": "?begin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 605,
+   "name": "?begin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 606,
+   "name": "?begin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 607,
+   "name": "?begin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 608,
+   "name": "?begin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 609,
+   "name": "?begin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 610,
+   "name": "?begin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 611,
+   "name": "?begin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 612,
+   "name": "?capacity@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEIXZ",
+   "rva": 852672
+  },
+  {
+   "ordinal": 613,
+   "name": "?capacity@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEIXZ",
+   "rva": 852688
+  },
+  {
+   "ordinal": 614,
+   "name": "?capacity@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEIXZ",
+   "rva": 852672
+  },
+  {
+   "ordinal": 615,
+   "name": "?capacity@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEIXZ",
+   "rva": 852688
+  },
+  {
+   "ordinal": 616,
+   "name": "?capacity@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEIXZ",
+   "rva": 852704
+  },
+  {
+   "ordinal": 617,
+   "name": "?cbegin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 618,
+   "name": "?cbegin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 619,
+   "name": "?cbegin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 620,
+   "name": "?cbegin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 621,
+   "name": "?cbegin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 622,
+   "name": "?cend@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 623,
+   "name": "?cend@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 624,
+   "name": "?cend@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 625,
+   "name": "?cend@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 626,
+   "name": "?cend@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 627,
+   "name": "?clear@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXXZ",
+   "rva": 852736
+  },
+  {
+   "ordinal": 628,
+   "name": "?clear@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXXZ",
+   "rva": 852736
+  },
+  {
+   "ordinal": 629,
+   "name": "?clear@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXXZ",
+   "rva": 852736
+  },
+  {
+   "ordinal": 630,
+   "name": "?clear@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXXZ",
+   "rva": 852752
+  },
+  {
+   "ordinal": 631,
+   "name": "?clear@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXXZ",
+   "rva": 852736
+  },
+  {
+   "ordinal": 632,
+   "name": "?crbegin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 633,
+   "name": "?crbegin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 634,
+   "name": "?crbegin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 635,
+   "name": "?crbegin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 636,
+   "name": "?crbegin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 637,
+   "name": "?crend@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 638,
+   "name": "?crend@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 639,
+   "name": "?crend@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 640,
+   "name": "?crend@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 641,
+   "name": "?crend@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 642,
+   "name": "?data@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEPAUKVmlAdjustment@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 643,
+   "name": "?data@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEPBUKVmlAdjustment@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 644,
+   "name": "?data@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEPAUKVmlCoordPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 645,
+   "name": "?data@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEPBUKVmlCoordPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 646,
+   "name": "?data@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEPAUKVmlOperand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 647,
+   "name": "?data@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEPBUKVmlOperand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 648,
+   "name": "?data@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEPAUKVmlPathCommand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 649,
+   "name": "?data@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEPBUKVmlPathCommand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 650,
+   "name": "?data@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEPAVKVmlPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 651,
+   "name": "?data@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEPBVKVmlPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 652,
+   "name": "?empty@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE_NXZ",
+   "rva": 509392
+  },
+  {
+   "ordinal": 653,
+   "name": "?empty@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE_NXZ",
+   "rva": 509392
+  },
+  {
+   "ordinal": 654,
+   "name": "?empty@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE_NXZ",
+   "rva": 509392
+  },
+  {
+   "ordinal": 655,
+   "name": "?empty@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE_NXZ",
+   "rva": 509392
+  },
+  {
+   "ordinal": 656,
+   "name": "?empty@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE_NXZ",
+   "rva": 509392
+  },
+  {
+   "ordinal": 657,
+   "name": "?end@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 658,
+   "name": "?end@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 659,
+   "name": "?end@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 660,
+   "name": "?end@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 661,
+   "name": "?end@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 662,
+   "name": "?end@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 663,
+   "name": "?end@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 664,
+   "name": "?end@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 665,
+   "name": "?end@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 666,
+   "name": "?end@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 667,
+   "name": "?erase@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@0@Z",
+   "rva": 852864
+  },
+  {
+   "ordinal": 668,
+   "name": "?erase@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@@Z",
+   "rva": 852928
+  },
+  {
+   "ordinal": 669,
+   "name": "?erase@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@0@Z",
+   "rva": 852864
+  },
+  {
+   "ordinal": 670,
+   "name": "?erase@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@@Z",
+   "rva": 852976
+  },
+  {
+   "ordinal": 671,
+   "name": "?erase@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@0@Z",
+   "rva": 852864
+  },
+  {
+   "ordinal": 672,
+   "name": "?erase@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@@Z",
+   "rva": 852928
+  },
+  {
+   "ordinal": 673,
+   "name": "?erase@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@0@Z",
+   "rva": 853024
+  },
+  {
+   "ordinal": 674,
+   "name": "?erase@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@@Z",
+   "rva": 853120
+  },
+  {
+   "ordinal": 675,
+   "name": "?erase@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@0@Z",
+   "rva": 853184
+  },
+  {
+   "ordinal": 676,
+   "name": "?erase@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@@Z",
+   "rva": 853264
+  },
+  {
+   "ordinal": 677,
+   "name": "?front@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEAAUKVmlAdjustment@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 678,
+   "name": "?front@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEABUKVmlAdjustment@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 679,
+   "name": "?front@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEAAUKVmlCoordPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 680,
+   "name": "?front@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEABUKVmlCoordPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 681,
+   "name": "?front@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEAAUKVmlOperand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 682,
+   "name": "?front@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEABUKVmlOperand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 683,
+   "name": "?front@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEAAUKVmlPathCommand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 684,
+   "name": "?front@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEABUKVmlPathCommand@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 685,
+   "name": "?front@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAVKVmlPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 686,
+   "name": "?front@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEABVKVmlPoint@vml@@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 687,
+   "name": "?getFlag@Attr@html2@@QBEKXZ",
+   "rva": 196560
+  },
+  {
+   "ordinal": 688,
+   "name": "?get_allocator@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$allocator@UKVmlAdjustment@vml@@@2@XZ",
+   "rva": 853360
+  },
+  {
+   "ordinal": 689,
+   "name": "?get_allocator@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$allocator@UKVmlCoordPoint@vml@@@2@XZ",
+   "rva": 853360
+  },
+  {
+   "ordinal": 690,
+   "name": "?get_allocator@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$allocator@UKVmlOperand@vml@@@2@XZ",
+   "rva": 853360
+  },
+  {
+   "ordinal": 691,
+   "name": "?get_allocator@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$allocator@UKVmlPathCommand@vml@@@2@XZ",
+   "rva": 853360
+  },
+  {
+   "ordinal": 692,
+   "name": "?get_allocator@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$allocator@VKVmlPoint@vml@@@2@XZ",
+   "rva": 853360
+  },
+  {
+   "ordinal": 693,
+   "name": "?insert@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@$$QAUKVmlAdjustment@vml@@@Z",
+   "rva": 853376
+  },
+  {
+   "ordinal": 694,
+   "name": "?insert@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@ABUKVmlAdjustment@vml@@@Z",
+   "rva": 853376
+  },
+  {
+   "ordinal": 695,
+   "name": "?insert@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@IABUKVmlAdjustment@vml@@@Z",
+   "rva": 853520
+  },
+  {
+   "ordinal": 696,
+   "name": "?insert@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@2@V?$initializer_list@UKVmlAdjustment@vml@@@2@@Z",
+   "rva": 854032
+  },
+  {
+   "ordinal": 697,
+   "name": "?insert@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@$$QAUKVmlCoordPoint@vml@@@Z",
+   "rva": 854080
+  },
+  {
+   "ordinal": 698,
+   "name": "?insert@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@ABUKVmlCoordPoint@vml@@@Z",
+   "rva": 854080
+  },
+  {
+   "ordinal": 699,
+   "name": "?insert@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@IABUKVmlCoordPoint@vml@@@Z",
+   "rva": 854288
+  },
+  {
+   "ordinal": 700,
+   "name": "?insert@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@2@V?$initializer_list@UKVmlCoordPoint@vml@@@2@@Z",
+   "rva": 854816
+  },
+  {
+   "ordinal": 701,
+   "name": "?insert@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@$$QAUKVmlOperand@vml@@@Z",
+   "rva": 853376
+  },
+  {
+   "ordinal": 702,
+   "name": "?insert@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@ABUKVmlOperand@vml@@@Z",
+   "rva": 853376
+  },
+  {
+   "ordinal": 703,
+   "name": "?insert@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@IABUKVmlOperand@vml@@@Z",
+   "rva": 853520
+  },
+  {
+   "ordinal": 704,
+   "name": "?insert@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@2@V?$initializer_list@UKVmlOperand@vml@@@2@@Z",
+   "rva": 854032
+  },
+  {
+   "ordinal": 705,
+   "name": "?insert@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@$$QAUKVmlPathCommand@vml@@@Z",
+   "rva": 854864
+  },
+  {
+   "ordinal": 706,
+   "name": "?insert@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@ABUKVmlPathCommand@vml@@@Z",
+   "rva": 855152
+  },
+  {
+   "ordinal": 707,
+   "name": "?insert@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@IABUKVmlPathCommand@vml@@@Z",
+   "rva": 855376
+  },
+  {
+   "ordinal": 708,
+   "name": "?insert@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@2@V?$initializer_list@UKVmlPathCommand@vml@@@2@@Z",
+   "rva": 855952
+  },
+  {
+   "ordinal": 709,
+   "name": "?insert@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@$$QAVKVmlPoint@vml@@@Z",
+   "rva": 856000
+  },
+  {
+   "ordinal": 710,
+   "name": "?insert@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@ABVKVmlPoint@vml@@@Z",
+   "rva": 856000
+  },
+  {
+   "ordinal": 711,
+   "name": "?insert@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@IABVKVmlPoint@vml@@@Z",
+   "rva": 856160
+  },
+  {
+   "ordinal": 712,
+   "name": "?insert@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@2@V?$initializer_list@VKVmlPoint@vml@@@2@@Z",
+   "rva": 856624
+  },
+  {
+   "ordinal": 713,
+   "name": "?max_size@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEIXZ",
+   "rva": 856672
+  },
+  {
+   "ordinal": 714,
+   "name": "?max_size@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEIXZ",
+   "rva": 856688
+  },
+  {
+   "ordinal": 715,
+   "name": "?max_size@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEIXZ",
+   "rva": 856672
+  },
+  {
+   "ordinal": 716,
+   "name": "?max_size@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEIXZ",
+   "rva": 856688
+  },
+  {
+   "ordinal": 717,
+   "name": "?max_size@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEIXZ",
+   "rva": 856704
+  },
+  {
+   "ordinal": 718,
+   "name": "?name@Attr@html2@@QBE?AVStrId@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 719,
+   "name": "?pop_back@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXXZ",
+   "rva": 856720
+  },
+  {
+   "ordinal": 720,
+   "name": "?pop_back@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXXZ",
+   "rva": 856736
+  },
+  {
+   "ordinal": 721,
+   "name": "?pop_back@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXXZ",
+   "rva": 856720
+  },
+  {
+   "ordinal": 722,
+   "name": "?pop_back@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXXZ",
+   "rva": 856752
+  },
+  {
+   "ordinal": 723,
+   "name": "?pop_back@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXXZ",
+   "rva": 856784
+  },
+  {
+   "ordinal": 724,
+   "name": "?push_back@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEX$$QAUKVmlAdjustment@vml@@@Z",
+   "rva": 856800
+  },
+  {
+   "ordinal": 725,
+   "name": "?push_back@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXABUKVmlAdjustment@vml@@@Z",
+   "rva": 856800
+  },
+  {
+   "ordinal": 726,
+   "name": "?push_back@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEX$$QAUKVmlCoordPoint@vml@@@Z",
+   "rva": 856848
+  },
+  {
+   "ordinal": 727,
+   "name": "?push_back@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXABUKVmlCoordPoint@vml@@@Z",
+   "rva": 856848
+  },
+  {
+   "ordinal": 728,
+   "name": "?push_back@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEX$$QAUKVmlOperand@vml@@@Z",
+   "rva": 856800
+  },
+  {
+   "ordinal": 729,
+   "name": "?push_back@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXABUKVmlOperand@vml@@@Z",
+   "rva": 856800
+  },
+  {
+   "ordinal": 730,
+   "name": "?push_back@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEX$$QAUKVmlPathCommand@vml@@@Z",
+   "rva": 856912
+  },
+  {
+   "ordinal": 731,
+   "name": "?push_back@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXABUKVmlPathCommand@vml@@@Z",
+   "rva": 857008
+  },
+  {
+   "ordinal": 732,
+   "name": "?push_back@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEX$$QAVKVmlPoint@vml@@@Z",
+   "rva": 857072
+  },
+  {
+   "ordinal": 733,
+   "name": "?push_back@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXABVKVmlPoint@vml@@@Z",
+   "rva": 857072
+  },
+  {
+   "ordinal": 734,
+   "name": "?rbegin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 735,
+   "name": "?rbegin@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 736,
+   "name": "?rbegin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 737,
+   "name": "?rbegin@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 738,
+   "name": "?rbegin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 739,
+   "name": "?rbegin@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 740,
+   "name": "?rbegin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 741,
+   "name": "?rbegin@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 742,
+   "name": "?rbegin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 743,
+   "name": "?rbegin@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 852720
+  },
+  {
+   "ordinal": 744,
+   "name": "?rend@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 745,
+   "name": "?rend@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlAdjustment@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 746,
+   "name": "?rend@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 747,
+   "name": "?rend@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlCoordPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 748,
+   "name": "?rend@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 749,
+   "name": "?rend@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlOperand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 750,
+   "name": "?rend@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 751,
+   "name": "?rend@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UKVmlPathCommand@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 752,
+   "name": "?rend@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAE?AV?$reverse_iterator@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 753,
+   "name": "?rend@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE?AV?$reverse_iterator@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@VKVmlPoint@vml@@@std@@@std@@@std@@@2@XZ",
+   "rva": 337456
+  },
+  {
+   "ordinal": 754,
+   "name": "?reserve@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857136
+  },
+  {
+   "ordinal": 755,
+   "name": "?reserve@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857184
+  },
+  {
+   "ordinal": 756,
+   "name": "?reserve@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857136
+  },
+  {
+   "ordinal": 757,
+   "name": "?reserve@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857232
+  },
+  {
+   "ordinal": 758,
+   "name": "?reserve@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857280
+  },
+  {
+   "ordinal": 759,
+   "name": "?resize@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857328
+  },
+  {
+   "ordinal": 760,
+   "name": "?resize@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXIABUKVmlAdjustment@vml@@@Z",
+   "rva": 857440
+  },
+  {
+   "ordinal": 761,
+   "name": "?resize@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857552
+  },
+  {
+   "ordinal": 762,
+   "name": "?resize@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXIABUKVmlCoordPoint@vml@@@Z",
+   "rva": 857648
+  },
+  {
+   "ordinal": 763,
+   "name": "?resize@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857744
+  },
+  {
+   "ordinal": 764,
+   "name": "?resize@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXIABUKVmlOperand@vml@@@Z",
+   "rva": 857440
+  },
+  {
+   "ordinal": 765,
+   "name": "?resize@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 857856
+  },
+  {
+   "ordinal": 766,
+   "name": "?resize@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXIABUKVmlPathCommand@vml@@@Z",
+   "rva": 858000
+  },
+  {
+   "ordinal": 767,
+   "name": "?resize@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXI@Z",
+   "rva": 858144
+  },
+  {
+   "ordinal": 768,
+   "name": "?resize@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXIABVKVmlPoint@vml@@@Z",
+   "rva": 858256
+  },
+  {
+   "ordinal": 769,
+   "name": "?sc_threshold@AttrPack@html2@@2IB",
+   "rva": 1361092
+  },
+  {
+   "ordinal": 770,
+   "name": "?shrink_to_fit@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXXZ",
+   "rva": 858352
+  },
+  {
+   "ordinal": 771,
+   "name": "?shrink_to_fit@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXXZ",
+   "rva": 858384
+  },
+  {
+   "ordinal": 772,
+   "name": "?shrink_to_fit@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXXZ",
+   "rva": 858352
+  },
+  {
+   "ordinal": 773,
+   "name": "?shrink_to_fit@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXXZ",
+   "rva": 858416
+  },
+  {
+   "ordinal": 774,
+   "name": "?shrink_to_fit@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXXZ",
+   "rva": 858448
+  },
+  {
+   "ordinal": 775,
+   "name": "?size@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QBEIXZ",
+   "rva": 858480
+  },
+  {
+   "ordinal": 776,
+   "name": "?size@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QBEIXZ",
+   "rva": 858496
+  },
+  {
+   "ordinal": 777,
+   "name": "?size@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QBEIXZ",
+   "rva": 858480
+  },
+  {
+   "ordinal": 778,
+   "name": "?size@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QBEIXZ",
+   "rva": 858496
+  },
+  {
+   "ordinal": 779,
+   "name": "?size@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEIXZ",
+   "rva": 510992
+  },
+  {
+   "ordinal": 780,
+   "name": "?swap@?$vector@UKVmlAdjustment@vml@@V?$allocator@UKVmlAdjustment@vml@@@std@@@std@@QAEXAAV12@@Z",
+   "rva": 858512
+  },
+  {
+   "ordinal": 781,
+   "name": "?swap@?$vector@UKVmlCoordPoint@vml@@V?$allocator@UKVmlCoordPoint@vml@@@std@@@std@@QAEXAAV12@@Z",
+   "rva": 858512
+  },
+  {
+   "ordinal": 782,
+   "name": "?swap@?$vector@UKVmlOperand@vml@@V?$allocator@UKVmlOperand@vml@@@std@@@std@@QAEXAAV12@@Z",
+   "rva": 858512
+  },
+  {
+   "ordinal": 783,
+   "name": "?swap@?$vector@UKVmlPathCommand@vml@@V?$allocator@UKVmlPathCommand@vml@@@std@@@std@@QAEXAAV12@@Z",
+   "rva": 858512
+  },
+  {
+   "ordinal": 784,
+   "name": "?swap@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEXAAV12@@Z",
+   "rva": 858512
+  },
+  {
+   "ordinal": 785,
+   "name": "?v@AttrId@html2@@QBEPBVAttr@2@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 786,
+   "name": "?v@AttrPackId@html2@@QBEPBVAttrPack@2@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 787,
+   "name": "?v@AttrSlotsId@html2@@QBEPBVAttrSlots@2@XZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 788,
+   "name": "?v@StrId@html2@@QBEPB_WXZ",
+   "rva": 223360
+  },
+  {
+   "ordinal": 789,
+   "name": "?values@Attr@html2@@QBEABV?$small_array@VStrId@html2@@$0A@@alg@@XZ",
+   "rva": 249296
+  },
+  {
+   "ordinal": 790,
+   "name": "filterpluginBuiltinImport",
+   "rva": 221488
+  },
+  {
+   "ordinal": 791,
+   "name": "filterpluginFormatCorrect",
+   "rva": 221648
+  },
+  {
+   "ordinal": 792,
+   "name": "filterpluginInitialize",
+   "rva": 221776
+  },
+  {
+   "ordinal": 793,
+   "name": "filterpluginPropImport",
+   "rva": 221792
+  },
+  {
+   "ordinal": 794,
+   "name": "filterpluginTerminate",
+   "rva": 221904
+  }
+ ],
+ "imports": [
+  {
+   "dll": "Qt5GuiKso.dll",
+   "symbols": [
+    "?cacheKey@QImage@kso_qt@@QBE_JXZ",
+    "?fromData@QImage@kso_qt@@SA?AV12@ABVQByteArray@2@PBD@Z",
+    "??1QImage@kso_qt@@UAE@XZ"
+   ]
+  },
+  {
+   "dll": "kbase.dll",
+   "symbols": [
+    "_XFastAllocate",
+    "_XFastDeallocate",
+    "_Xu2_vxprintf",
+    "mfxGlobalFree2",
+    "_XIsFileExist",
+    "??0ks_raw_result@__ks_async_raw@@QAE@ABV01@@Z",
+    "?reset@ks_raw_result@__ks_async_raw@@QAEXXZ",
+    "?default_mta@ks_apartment@@SAPAV1@XZ",
+    "?post@ks_raw_future@__ks_async_raw@@SA?AUks_raw_future_ptr@2@$$QAV?$function@$$A6A?AVks_raw_result@__ks_async_raw@@XZ@std@@ABVks_async_context@@PAVks_apartment@@@Z",
+    "_Xaccess"
+   ]
+  },
+  {
+   "dll": "kso.dll",
+   "symbols": [
+    "?TestMasker@KVmlStyle@vml@@QBEHW4ShapeStyleMasker@2@@Z",
+    "?IsChild@KVmlShape@vml@@QBEHXZ",
+    "?GetWpsInvalid@KVmlShape@vml@@QAEHXZ",
+    "?SetWpsInvalid@KVmlShape@vml@@QAEXXZ",
+    "?WpsAnchorInfo@KVmlShape@vml@@QBEPBVKVmlWpsAnchorInfo@2@XZ",
+    "?EditAs@KVmlShape@vml@@QBE?AW4ShapeGroupType@2@XZ",
+    "?SetSpt@KVmlShape@vml@@QAEXW4VmlShapeType@2@@Z",
+    "?Spt@KVmlShape@vml@@QBE?AW4VmlShapeType@2@XZ",
+    "?WrapCoordinates@KVmlShape@vml@@QBEPAVKVmlPointList@2@XZ",
+    "?Style@KVmlShape@vml@@QBEPAVKVmlShapeStyle@2@XZ",
+    "?MakeShapeStyle@KVmlShape@vml@@QAEPAVKVmlShapeStyle@2@XZ",
+    "?AllowOverlap@KVmlShape@vml@@QBEHXZ",
+    "?AllowInCell@KVmlShape@vml@@QBEHXZ",
+    "?SetId@KVmlShape@vml@@QAEXABVWStr@@@Z",
+    "?TestMasker@KVmlShape@vml@@QBEHW4ShapeMasker@2@@Z",
+    "??1KVmlShape@vml@@QAE@XZ",
+    "??0KVmlShape@vml@@QAE@W4VmlShapeCatalog@1@@Z",
+    "?Locked@KVmlWpsAnchorInfo@vml@@QBEHXZ",
+    "?WrapSide@KVmlWpsAnchorInfo@vml@@QBE?AW4MsoWrapSide@2@XZ",
+    "?WrapMode@KVmlWpsAnchorInfo@vml@@QBE?AW4MsoWrapMode@2@XZ",
+    "?TestMasker@KVmlWpsAnchorInfo@vml@@QBEHW4WpsAnchorInfoMasker@2@@Z",
+    "?Y@KVmlPoint@vml@@QBEPBVMUnit@@XZ",
+    "?orgWidth@VariantImage@kpt@@QBEHXZ",
+    "??H@YA?AVWStr@@PB_WABV0@@Z",
+    "??H@YA?AVWStr@@ABV0@0@Z",
+    "??9WStr@@QBE_NPB_W@Z",
+    "??AWStr@@QAE?AViochar@@H@Z",
+    "?erase@WStr@@QAEAAV1@II@Z",
+    "_XZlibInflate",
+    "_XPathType",
+    "_XCreateILockBytesOnHGBL",
+    "_XGblFree",
+    "_XGblUnlock",
+    "_XGblLock",
+    "_XGblAlloc",
+    "?FileId@KVmlShape@vml@@QAEIXZ",
+    "?SetFileId@KVmlShape@vml@@QAEXI@Z",
+    "?ShapeCatalog@KVmlShape@vml@@QBE?AW4VmlShapeCatalog@2@XZ",
+    "?Id@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?SpId@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?find@WStr@@QBEI_W@Z",
+    "?orgHeight@VariantImage@kpt@@QBEHXZ",
+    "_XGetCurrentTime",
+    "?front@WStr@@QBEAB_WXZ",
+    "?HookIdModifier@KVmlShape@vml@@SAP6AXIAAVWStr@@@ZP6AXI0@Z@Z",
+    "?HookTextboxMaking@KVmlShape@vml@@SAP6AXABVWStr@@0I@ZP6AX00I@Z@Z",
+    "?find@WStr@@QBEIPB_WI@Z",
+    "?length@WStr@@QBEIXZ",
+    "?Format@WStr@@QAAAAV1@PB_WZZ",
+    "?clear@WStr@@QAEXXZ",
+    "_kso_WriteLockAtom",
+    "_kso_Get_KIncRecordStateInstance",
+    "_kso_GetDataLayer",
+    "_kso_RefreshMainContainer",
+    "_kso_ResetAtomModifyState",
+    "_kso_DecrementAtomRef",
+    "_kso_IncrementAtomRef",
+    "_kso_FreeAtom",
+    "_kso_AllocAtom2",
+    "_kso_AllocAtom",
+    "_kso_QueryFeatureState",
+    "??H@YA?AVWStr@@ABV0@PB_W@Z",
+    "?find_last_of@WStr@@QBEIPB_WI@Z",
+    "??8WStr@@QBE_NPB_W@Z",
+    "??BWStr@@QBEPB_WXZ",
+    "??4WStr@@QAEAAV0@$$QAV0@@Z",
+    "??4WStr@@QAEAAV0@ABV0@@Z",
+    "??4WStr@@QAEAAV0@PB_W@Z",
+    "?empty@WStr@@QBE_NXZ",
+    "?IOTerminate@@YAXXZ",
+    "?IOInitialize@@YAXXZ",
+    "_XNewStreamSeqCacheReader",
+    "_XCreateFastStreamSpecial",
+    "_XGuessEncoding",
+    "??1XmlFxSetGlobalMapperRecoverHelper@@QAE@XZ",
+    "??0XmlFxSetGlobalMapperRecoverHelper@@QAE@P6AIPB_W0II@ZP6APAX0I@ZP6AIPAX0I@Z@Z",
+    "_kso_RegQueryValueI",
+    "_XMLTerminate",
+    "_XMLInitialize",
+    "KWideCharToMultiByte",
+    "KMultiByteToWideChar",
+    "_XCreateStreamOnFile",
+    "?find_first_of@WStr@@QBEI_W@Z",
+    "??YWStr@@QAEAAV0@ABV0@@Z",
+    "??0WStr@@QAE@ABV0@@Z",
+    "?npos@WStr@@2IB",
+    "?find_last_of@WStr@@QBEI_WI@Z",
+    "??8WStr@@QBE_NABV0@@Z",
+    "??MWStr@@QBE_NABV0@@Z",
+    "?substr@WStr@@QBE?AV1@II@Z",
+    "?size@WStr@@QBEIXZ",
+    "?c_str@WStr@@QBEPB_WXZ",
+    "?isNull@VariantImage@kpt@@QBE_NXZ",
+    "?GetLeft@KVmlPointList@vml@@QBEJXZ",
+    "?GetRight@KVmlPointList@vml@@QBEJXZ",
+    "?GetTop@KVmlPointList@vml@@QBEJXZ",
+    "?GetBottom@KVmlPointList@vml@@QBEJXZ",
+    "?IndexId@KVmlShape@vml@@QBEIXZ",
+    "?Horizontal@KVmlShape@vml@@QBEHXZ",
+    "?HorPercentage@KVmlShape@vml@@QBEHXZ",
+    "?HorAlign@KVmlShape@vml@@QBE?AW4HorizontalRuleAlignment@2@XZ",
+    "?CoordOrigin@KVmlShape@vml@@QBEPBVKVmlPoint@2@XZ",
+    "?CoordSize@KVmlShape@vml@@QBEPBUKVmlCoordSize@2@XZ",
+    "?From@KVmlShape@vml@@QBEPBVKVmlPoint@2@XZ",
+    "?To@KVmlShape@vml@@QBEPBVKVmlPoint@2@XZ",
+    "?Points@KVmlShape@vml@@QBEPBVKVmlPointList@2@XZ",
+    "?GetGfxData@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?SetFromGvml@KVmlShape@vml@@QAEX_N@Z",
+    "?IsFromGvml@KVmlShape@vml@@QBE_NXZ",
+    "?Top@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?Left@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?Width@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?Height@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?MarginTop@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?SetMasker@KVmlStyle@vml@@QAEXW4ShapeStyleMasker@2@H@Z",
+    "?extentsValue@AbstractShape@drawing@@QBEABVQSizeF@kso_qt@@XZ",
+    "?assign@WStr@@QAEAAV1@PB_WI@Z",
+    "?append@WStr@@QAEAAV1@PB_WI@Z",
+    "?append@WStr@@QAEAAV1@PB_W@Z",
+    "??AWStr@@QBEAB_WH@Z",
+    "??AWStr@@QBEAB_WI@Z",
+    "?find_first_of@WStr@@QBEIPB_WI@Z",
+    "_XSAXCreateParser",
+    "_XSAXDeleteParser",
+    "_XSAXParse",
+    "?Map@XmlMapper@@SGIQB_W0II@Z",
+    "?Map@XmlMapper@@SA?AV?$OwnerPtr@VXmlRoAttr@@@@PBVAttributes@@QB_W1I@Z",
+    "?Type@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?ShapeType@KVmlShape@vml@@QBEPBV12@XZ",
+    "?SetShapeType@KVmlShape@vml@@QAEXPAV12@@Z",
+    "??0VmlDrawingHandler@vml@@QAE@PAXPAUILegacyDgCallback@1@@Z",
+    "?InstallShapeCallBack@VmlDrawingHandler@vml@@QAEXP6GXAAV?$QSharedPointer@VKVmlShape@vml@@@kso_qt@@@Z@Z",
+    "?InstallOLECallBack@VmlDrawingHandler@vml@@QAEXP6GXIPB_W@Z@Z",
+    "?InstallDefaultCallBack@VmlDrawingHandler@vml@@QAEXP6GXAAV?$QSharedPointer@VKVmlShape@vml@@@kso_qt@@@Z@Z",
+    "?Href@KVmlImageData@vml@@QBE?AVWStr@@XZ",
+    "?HrefExternal@KVmlShape@vml@@QBEHXZ",
+    "?Href@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?Button@KVmlShape@vml@@QBEHXZ",
+    "?TextBox@KVmlShape@vml@@QBEPBVKVmlTextbox@2@XZ",
+    "?ImageData@KVmlShape@vml@@QBEPBVKVmlImageData@2@XZ",
+    "?addChild@AbstractObject@@IAEXPAV1@@Z",
+    "_kso_LoadBuildinDocumentproperties",
+    "_kso_LoadCustomDocumentproperties",
+    "_XCreateLBFromStream",
+    "?data@WStr@@QBEPB_WXZ",
+    "_XBase64ToCacheFile",
+    "?append@WStr@@QAEAAV1@ABV1@@Z",
+    "?append@WStr@@QAEAAV1@I_W@Z",
+    "_XDateFromTm",
+    "_XCreateStreamFromWmz",
+    "?insert@WStr@@QAEAAV1@IPB_W@Z",
+    "_XDllMainInit",
+    "??0KVmlColor@vml@@QAE@ABU01@@Z",
+    "??4KVmlColor@vml@@QAEAAU01@ABU01@@Z",
+    "??0KVmlOperand@vml@@QAE@XZ",
+    "??0KVmlPoint@vml@@QAE@XZ",
+    "??4KVmlPoint@vml@@QAEAAV01@ABV01@@Z",
+    "??0KVmlCoordSize@vml@@QAE@HH@Z",
+    "??0KVmlSize@vml@@QAE@HH@Z",
+    "??4KVmlSize@vml@@QAEAAU01@ABU01@@Z",
+    "??0KVmlPathCommand@vml@@QAE@XZ",
+    "??0KVmlPositionOp@vml@@QAE@XZ",
+    "??0KVmlAdjustment@vml@@QAE@XZ",
+    "??1KVmlWpsAnchorInfo@vml@@UAE@XZ",
+    "??1KVmlShapeRootStyle@vml@@QAE@XZ",
+    "??1KVmlShapeGemo@vml@@QAE@XZ",
+    "??1KVmlShapeGroup@vml@@QAE@XZ",
+    "??1KVmlShapeForEt@vml@@QAE@XZ",
+    "??1KVmlShapeForWps@vml@@QAE@XZ",
+    "??0KVmlCustomDashStyle@vml@@QAE@II@Z",
+    "??0KVmlCustomDashStyle@vml@@QAE@ABU01@@Z",
+    "??1KVmlStyle@vml@@MAE@XZ",
+    "?ToString@KVmlShapeStyle@vml@@UBE?AVWStr@@_N@Z",
+    "?ParseStyleValue@KVmlShapeStyle@vml@@EAEXABW4ShapeStyleMasker@2@PB_W1@Z",
+    "?ToString@KVmlTextBoxStyle@vml@@UBE?AVWStr@@_N@Z",
+    "?ParseStyleValue@KVmlTextBoxStyle@vml@@EAEXABW4ShapeStyleMasker@2@PB_W1@Z",
+    "?ToString@KVmlTextPathStyle@vml@@UBE?AVWStr@@_N@Z",
+    "?ParseStyleValue@KVmlTextPathStyle@vml@@EAEXABW4ShapeStyleMasker@2@PB_W1@Z",
+    "??0KVmlTextRunPr@vml@@QAE@XZ",
+    "??1KVmlTextPara@vml@@QAE@XZ",
+    "?DistLeft@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistTop@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistRight@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistBottom@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?ZIndex@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoPosHor@KVmlShapeStyle@vml@@QBE?AW4MsoPositionHor@2@XZ",
+    "?MsoPosVer@KVmlShapeStyle@vml@@QBE?AW4MsoPositionVer@2@XZ",
+    "?MsoPosHorRel@KVmlShapeStyle@vml@@QBE?AW4MsoPositionHorRel@2@XZ",
+    "?MsoPosVerRel@KVmlShapeStyle@vml@@QBE?AW4MsoPositionVerRel@2@XZ",
+    "?serialColor@KDrawingSerializer@wo@@SAHPBDPB_WABVColor@drawing@@PAUISerialAcceptor@@PBUInterpretingDelegation@34@@Z",
+    "?serialOutline@KDrawingSerializer@wo@@SAHPBDABVOutline@drawing@@PAUISerialAcceptor@@PBVAbstractShape@4@@Z",
+    "?serialFill@KDrawingSerializer@wo@@SAHPBDABVFill@drawing@@PAUISerialAcceptor@@PBVAbstractShape@4@@Z",
+    "?serialShape3D@KDrawingSerializer@wo@@SAHPBDABVShape3D@drawing@@PAUISerialAcceptor@@PBVAbstractShape@4@@Z",
+    "?serialScene3D@KDrawingSerializer@wo@@SAHPBDABVScene3D@drawing@@PAUISerialAcceptor@@@Z",
+    "?acquire@KsoAtomData@@QAEHXZ",
+    "?release@KsoAtomData@@QAEHXZ",
+    "??1Fill@drawing@@QAE@XZ",
+    "?hasInner@DlFill@drawing@@QBE_NXZ",
+    "?inner@DlFill@drawing@@QBE?AVFill@2@XZ",
+    "??1Scene3D@drawing@@QAE@XZ",
+    "?hasInner@DlScene3D@drawing@@QBE_NXZ",
+    "?inner@DlScene3D@drawing@@QBE?AVScene3D@2@XZ",
+    "??1Shape3D@drawing@@QAE@XZ",
+    "?hasInner@DlShape3D@drawing@@QBE_NXZ",
+    "?inner@DlShape3D@drawing@@QBE?AVShape3D@2@XZ",
+    "??1Outline@drawing@@QAE@XZ",
+    "?hasInner@DlOutline@drawing@@QBE_NXZ",
+    "?inner@DlOutline@drawing@@QBE?AVOutline@2@XZ",
+    "?serialFontName@wo@@YAHPBDHPAUISerialAcceptor@@@Z",
+    "?serialLanguage@wo@@YAHPBDIPAUISerialAcceptor@@@Z",
+    "?serialDate@wo@@YAHPBDABNPAUISerialAcceptor@@@Z",
+    "?serialStyleRefChpxFixed@wo@@YAHPBDPAUKStyle@kso@@PAUISerialAcceptor@@@Z",
+    "?serialLineSpacing@wo@@YAHPBDABUtagLineSpacing@@PAUISerialAcceptor@@@Z",
+    "?serialTabStops@wo@@YAHPBDABUTxTabStops@@PAUISerialAcceptor@@@Z",
+    "?serialStyleRef@wo@@YAHPBDPAUKStyle@kso@@PAUISerialAcceptor@@@Z",
+    "?MsoWidthRel@KVmlShapeStyle@vml@@QBE?AW4MsoWidthRelative@2@XZ",
+    "??0WStr@@QAE@$$QAV0@@Z",
+    "??0WStr@@QAE@XZ",
+    "??Biochar@@QBE_WXZ",
+    "_XURLPathDecode",
+    "??1WStr@@QAE@XZ",
+    "??0WStr@@QAE@PB_W@Z",
+    "??0WStr@@QAE@PB_WI@Z",
+    "?MsoHeightRel@KVmlShapeStyle@vml@@QBE?AW4MsoHeightRelative@2@XZ",
+    "?MsoWidthPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoHeightPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoLeftPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoTopPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?SetWidth@KVmlShapeStyle@vml@@QAEXNW4MeasureUnitType@@@Z",
+    "?SetHeight@KVmlShapeStyle@vml@@QAEXNW4MeasureUnitType@@@Z",
+    "?Position@KVmlShapeStyle@vml@@QBE?AW4MsoPositionStyle@2@XZ",
+    "?_domdgio_CreateLegacyDgDomAcceptor@@YAJPAUIKMediaManage@@PAUIKDgDomAdaptor@@PAPAUILegacyDgCallback@vml@@@Z",
+    "?_domgdio_CreateLegacyDefSpDomAcceptor@@YAJPAUIKDrawingDataMgr@@PAUIKMediaManage@@PAUIKDgDomAdaptor@@PAPAUILegacyDgCallback@vml@@@Z",
+    "?rotation@AbstractShape@drawing@@QBEABVAngle@2@XZ",
+    "?MarginLeft@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "??1VariantImage@kpt@@QAE@XZ",
+    "?X@KVmlPoint@vml@@QBEPBVMUnit@@XZ"
+   ]
+  },
+  {
+   "dll": "krt.dll",
+   "symbols": [
+    "?_MHT_ExtInFilterList@krt@@YA_NABVQString@kso_qt@@_N1@Z",
+    "?value@kcmc@krt@@YA?AVQString@kso_qt@@PBD0PA_N@Z",
+    "?value@kcc@krt@@YA?AVQVariant@kso_qt@@ABVQString@4@ABV34@ABUReadOptions@12@@Z",
+    "?isMobileMode@krt@@YA_NXZ",
+    "?kCachedTr@krt@@YAPB_WPBD00H@Z",
+    "?support@kcmc@krt@@YA_NPBD@Z",
+    "?logicalDpiY@krt@@YANXZ",
+    "?logicalDpiX@krt@@YANXZ",
+    "?isThaiFeatureOpen@product@krt@@YA_NXZ"
+   ]
+  },
+  {
+   "dll": "html2.dll",
+   "symbols": [
+    "?context@HtmDocument@html2@@QAEPAVContext@2@XZ",
+    "?gainPackFromSlots@Context@html2@@SA?AVAttrPackId@2@VAttrSlotsId@2@@Z",
+    "?strXmlAttr@Context@html2@@SAAAUStrXmlAttr@2@XZ",
+    "?strXml@Context@html2@@SAAAUStrXml@2@XZ",
+    "?strMisc@Context@html2@@SAAAUStrMisc@2@XZ",
+    "?ins@Context@html2@@SAPAV12@XZ",
+    "?gain@StrIdSet@html2@@QAE?AVStrId@2@PB_W@Z",
+    "?gain@AttrIdSet@html2@@QAE?AVAttrId@2@PBVAttr@2@@Z",
+    "?gain@AttrPackIdSet@html2@@QAE?AVAttrPackId@2@PBVAttrPack@2@@Z",
+    "??0AttrSlots@html2@@QAE@W4CATE@01@@Z",
+    "??0HtmlParser@html2@@QAE@W4Mso_Product@1@HHPAVHtmReaderEnv@1@@Z",
+    "??1HtmlParser@html2@@UAE@XZ",
+    "?strHtml@Context@html2@@SAAAUStrHtml@2@XZ",
+    "??1HtmDocument@html2@@QAE@XZ",
+    "?firstValue@Attr@html2@@QBE?AVStrId@2@XZ",
+    "?firstInteger@Attr@html2@@QBEHH@Z",
+    "?attrIdSet@Context@html2@@SAAAVAttrIdSet@2@XZ",
+    "??RStrIdPtEqual@html2@@QBE_NVStrId@1@0@Z",
+    "?topBoxs@HtmDocument@html2@@QBEABV?$AltContainer@UHtmBox@html2@@@2@XZ",
+    "?attrPackIdSet@Context@html2@@SAAAVAttrPackIdSet@2@XZ",
+    "??0Attr@html2@@QAE@VStrId@1@K@Z",
+    "??0Attr@html2@@QAE@ABV01@@Z",
+    "?addValue@Attr@html2@@QAEXVStrId@2@@Z",
+    "?setPack@AttrSlots@html2@@QAEXIVAttrPackId@2@@Z",
+    "?removeAttr@AttrPack@html2@@QAE_NVStrId@2@K@Z",
+    "?makePptLinkFiles@HtmlParser@html2@@MAE_NAAVParserContext@2@PAVHtmDocument@2@@Z",
+    "??1AttrPack@html2@@QAE@XZ",
+    "??RCSI_EQUAL@html2@@QBE_NUCSS_SELECTOR_ITEM@1@0@Z",
+    "??RCSI_HASH@html2@@QBEIUCSS_SELECTOR_ITEM@1@@Z",
+    "??RAttrPackPtEqual@html2@@QBE_NVAttrPackId@1@0@Z",
+    "??RAttrPackPtHash@html2@@QBEIVAttrPackId@1@@Z",
+    "?getAttrs@AttrPack@html2@@QBEXAAV?$vector@VAttrId@html2@@V?$allocator@VAttrId@html2@@@std@@@std@@@Z",
+    "?extDatas@HtmDocument@html2@@QBEABV?$vector@UBodyExtData@html2@@V?$allocator@UBodyExtData@html2@@@std@@@std@@XZ",
+    "??4AttrPack@html2@@QAEAAV01@ABV01@@Z",
+    "?sourceUrl@Context@html2@@SAAAVStrId@2@XZ",
+    "?getMhtUrlEntityMap@Context@html2@@SAAAV?$map@VQString@kso_qt@@V12@U?$less@VQString@kso_qt@@@std@@V?$allocator@U?$pair@$$CBVQString@kso_qt@@V12@@std@@@4@@std@@XZ",
+    "??1StrIdSet@html2@@QAE@XZ",
+    "?parseInline@HtmlStyles@html2@@QAE?AVAttrPackId@2@PB_W@Z",
+    "?getAttr@AttrPack@html2@@QBEPBVAttr@2@VStrId@2@K@Z",
+    "?addAttr@AttrPack@html2@@QAE_NVAttrId@2@_NPAI@Z",
+    "??0AttrPack@html2@@QAE@XZ",
+    "?getAtPack@HtmlStyles@html2@@QBEABV?$unordered_map@VStrId@html2@@VAttrPackId@2@UStrIdPtHash@2@UStrIdPtEqual@2@V?$allocator@U?$pair@$$CBVStrId@html2@@VAttrPackId@2@@std@@@std@@@std@@XZ",
+    "?getAllPack@HtmlStyles@html2@@QBE?AV?$unordered_multimap@UCSS_SELECTOR_ITEM@html2@@UCSS_CONTENT@2@UCSI_HASH@2@UCSI_EQUAL@2@V?$allocator@U?$pair@$$CBUCSS_SELECTOR_ITEM@html2@@UCSS_CONTENT@2@@std@@@std@@@std@@XZ",
+    "?parse@HtmlStyles@html2@@QAEXPB_W@Z",
+    "??1HtmlStyles@html2@@QAE@XZ",
+    "??0HtmlStyles@html2@@QAE@XZ",
+    "?urlStack@ParserContext@html2@@SAAAVUrlStack@2@XZ",
+    "?merge@AttrPack@html2@@QAEXPBV12@_N@Z",
+    "?pack@AttrSlots@html2@@QBE?AVAttrPackId@2@I@Z",
+    "??RStrIdPtHash@html2@@QBEIVStrId@1@@Z",
+    "?extNodes@HtmDocument@html2@@QBEABV?$AltContainer@UXmlNode@html2@@@2@XZ",
+    "?getTempPasteMhtPath@Context@html2@@SA?AVStrId@2@XZ",
+    "?strAttrValue@Context@html2@@SAAAUStrAttrValue@2@XZ",
+    "?strAttrName@Context@html2@@SAAAUStrAttrName@2@XZ",
+    "?parse@HtmlParser@html2@@QAEJPBUtagFILTERMEDIUM@@_NPAPAVHtmDocument@2@PAVIKMHT2HTM@@IHPAUIKHtmlGvmlShapeCollector@@@Z",
+    "??1ParserContext@html2@@QAE@XZ",
+    "??0ParserContext@html2@@QAE@XZ",
+    "??1Context@html2@@QAE@XZ",
+    "??0Context@html2@@QAE@W4Mso_Product@1@HH@Z",
+    "?strIdSet@Context@html2@@SAAAVStrIdSet@2@XZ",
+    "??1Scope_StackUrl@html2@@QAE@XZ",
+    "??0Scope_StackUrl@html2@@QAE@PB_WAAVUrlStack@1@@Z",
+    "?CreateStreamOnFileExt@html2@@YAJPB_WKPAPAUIStream@@@Z",
+    "?isFirstInteger@Attr@html2@@QBE_NXZ",
+    "?size@AttrPack@html2@@QBEIXZ",
+    "?getGlobleDirRTL@StrHtml@html2@@QAE_NXZ",
+    "?getGeneratorIsExcel@Context@html2@@SA_NXZ",
+    "?getOleDataMso@Context@html2@@SA?AVStrId@2@XZ",
+    "?firstDouble@Attr@html2@@QBENN@Z",
+    "?getHasAtList@Context@html2@@SA_NXZ",
+    "?getGeneratorIsMso@Context@html2@@SA_NXZ",
+    "?parseHtmlFragment@HtmlParser@html2@@QAEJPB_WPAPAUHtmBox@2@@Z",
+    "?setValue@HtmBoxAltOperator@html2@@QAEXVStrId@2@@Z",
+    "?gainLower@StrIdSet@html2@@QAE?AVStrId@2@PB_W@Z",
+    "?getCodePage@Context@html2@@SAIXZ",
+    "?getImpMode@Context@html2@@SAIXZ",
+    "?attrSlotsIdSet@Context@html2@@SAAAVAttrSlotsIdSet@2@XZ",
+    "?setAttrSlots@HtmBoxAltOperator@html2@@QAEXVAttrSlotsId@2@@Z",
+    "??0HtmBoxAltOperator@html2@@QAE@PAUHtmBox@1@@Z",
+    "?isTdTh@StrHtml@html2@@QBE_NVStrId@2@@Z",
+    "?gain@AttrSlotsIdSet@html2@@QAE?AVAttrSlotsId@2@PBVAttrSlots@2@@Z",
+    "??0AttrPack@html2@@QAE@ABV01@@Z"
+   ]
+  },
+  {
+   "dll": "Qt5CoreKso.dll",
+   "symbols": [
+    "?shared_null@QMapDataBase@kso_qt@@2U12@B",
+    "?toNativeSeparators@QDir@kso_qt@@SA?AVQString@2@ABV32@@Z",
+    "?absolutePath@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "?path@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "?fileName@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "?absoluteFilePath@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "?hash@QCryptographicHash@kso_qt@@SA?AVQByteArray@2@ABV32@W4Algorithm@12@@Z",
+    "?isValid@QUrl@kso_qt@@QBE_NXZ",
+    "?toString@QUrl@kso_qt@@QBE?AVQString@2@V?$QUrlTwoFlags@W4UrlFormattingOption@QUrl@kso_qt@@W4ComponentFormattingOption@23@@2@@Z",
+    "?createData@QMapDataBase@kso_qt@@SAPAU12@XZ",
+    "?createNode@QMapDataBase@kso_qt@@QAEPAUQMapNodeBase@2@HHPAU32@_N@Z",
+    "?recalcMostLeftNode@QMapDataBase@kso_qt@@QAEXXZ",
+    "?pos@QRegExp@kso_qt@@QAEHH@Z",
+    "?cap@QRegExp@kso_qt@@QAE?AVQString@2@H@Z",
+    "?matchedLength@QRegExp@kso_qt@@QBEHXZ",
+    "?indexIn@QRegExp@kso_qt@@QBEHABVQString@2@HW4CaretMode@12@@Z",
+    "?isValid@QRegExp@kso_qt@@QBE_NXZ",
+    "??1QStringRef@kso_qt@@QAE@XZ",
+    "?compare@QString@kso_qt@@QBEHABVQStringRef@2@W4CaseSensitivity@Qt@2@@Z",
+    "?fromLocal8Bit@QString@kso_qt@@SA?AV12@PBDH@Z",
+    "?toLocal8Bit@QString@kso_qt@@QHAE?AVQByteArray@2@XZ",
+    "?trimmed@QString@kso_qt@@QGBE?AV12@XZ",
+    "?leftRef@QString@kso_qt@@QBE?AVQStringRef@2@H@Z",
+    "?toHex@QByteArray@kso_qt@@QBE?AV12@XZ",
+    "?append@QByteArray@kso_qt@@QAEAAV12@PBD@Z",
+    "??0QByteArray@kso_qt@@QAE@PBDH@Z",
+    "?fromLatin1@QChar@kso_qt@@SA?AV12@D@Z",
+    "??0QByteArray@kso_qt@@QAE@ABV01@@Z",
+    "?deallocate@QArrayData@kso_qt@@SAXPAU12@II@Z",
+    "?allocate@QArrayData@kso_qt@@SAPAU12@IIIV?$QFlags@W4AllocationOption@QArrayData@kso_qt@@@2@@Z",
+    "?qBadAlloc@kso_qt@@YAXXZ",
+    "?shared_null@QListData@kso_qt@@2UData@12@B",
+    "?separator@QDir@kso_qt@@SA?AVQChar@2@XZ",
+    "?setFile@QFileInfo@kso_qt@@QAEXABVQString@2@@Z",
+    "?createUuid@QUuid@kso_qt@@SA?AV12@XZ",
+    "?toString@QUuid@kso_qt@@QBE?AVQString@2@XZ",
+    "?fromString@QDateTime@kso_qt@@SA?AV12@ABVQString@2@0@Z",
+    "?toLocalTime@QDateTime@kso_qt@@QBE?AV12@XZ",
+    "?setTimeSpec@QDateTime@kso_qt@@QAEXW4TimeSpec@Qt@2@@Z",
+    "?time@QDateTime@kso_qt@@QBE?AVQTime@2@XZ",
+    "?date@QDateTime@kso_qt@@QBE?AVQDate@2@XZ",
+    "?isValid@QDateTime@kso_qt@@QBE_NXZ",
+    "??4QDateTime@kso_qt@@QAEAAV01@ABV01@@Z",
+    "??4QDateTime@kso_qt@@QAEAAV01@$$QAV01@@Z",
+    "??1QDateTime@kso_qt@@QAE@XZ",
+    "??0QDateTime@kso_qt@@QAE@XZ",
+    "?second@QTime@kso_qt@@QBEHXZ",
+    "?minute@QTime@kso_qt@@QBEHXZ",
+    "?hour@QTime@kso_qt@@QBEHXZ",
+    "?day@QDate@kso_qt@@QBEHXZ",
+    "?month@QDate@kso_qt@@QBEHXZ",
+    "?year@QDate@kso_qt@@QBEHXZ",
+    "?end@QListData@kso_qt@@QBEPAPAXXZ",
+    "?begin@QListData@kso_qt@@QBEPAPAXXZ",
+    "?isEmpty@QListData@kso_qt@@QBE_NXZ",
+    "?append@QListData@kso_qt@@QAEPAPAXXZ",
+    "?dispose@QListData@kso_qt@@QAEXXZ",
+    "?detach_grow@QListData@kso_qt@@QAEPAUData@12@PAHH@Z",
+    "?detach@QListData@kso_qt@@QAEPAUData@12@H@Z",
+    "?toUtf8@QString@kso_qt@@QHAE?AVQByteArray@2@XZ",
+    "?remove@QString@kso_qt@@QAEAAV12@ABVQRegExp@2@@Z",
+    "??YQString@kso_qt@@QAEAAV01@VQChar@1@@Z",
+    "?right@QString@kso_qt@@QBE?AV12@H@Z",
+    "?count@QString@kso_qt@@QBEHVQChar@2@W4CaseSensitivity@Qt@2@@Z",
+    "??0QChar@kso_qt@@QAE@W4SpecialCharacter@01@@Z",
+    "?hasQuery@QUrl@kso_qt@@QBE_NXZ",
+    "??1QUrl@kso_qt@@QAE@XZ",
+    "??0QUrl@kso_qt@@QAE@ABVQString@1@W4ParsingMode@01@@Z",
+    "??1QRegExp@kso_qt@@QAE@XZ",
+    "??0QRegExp@kso_qt@@QAE@ABVQString@1@W4CaseSensitivity@Qt@1@W4PatternSyntax@01@@Z",
+    "?toUtf8@QString@kso_qt@@QGBE?AVQByteArray@2@XZ",
+    "?replace@QString@kso_qt@@QAEAAV12@VQChar@2@ABV12@W4CaseSensitivity@Qt@2@@Z",
+    "?endsWith@QString@kso_qt@@QBE_NABV12@W4CaseSensitivity@Qt@2@@Z",
+    "?indexOf@QString@kso_qt@@QBEHABVQRegExp@2@H@Z",
+    "??0QChar@kso_qt@@QAE@D@Z",
+    "?toUInt@QString@kso_qt@@QBEIPA_NH@Z",
+    "?setBottom@QRect@kso_qt@@QAEXH@Z",
+    "?setRight@QRect@kso_qt@@QAEXH@Z",
+    "?setTop@QRect@kso_qt@@QAEXH@Z",
+    "?setLeft@QRect@kso_qt@@QAEXH@Z",
+    "?height@QSizeF@kso_qt@@QBENXZ",
+    "?width@QSizeF@kso_qt@@QBENXZ",
+    "?toMap@QVariant@kso_qt@@QBE?AV?$QMap@VQString@kso_qt@@VQVariant@2@@2@XZ",
+    "??0QVariant@kso_qt@@QAE@ABV01@@Z",
+    "??0QVariant@kso_qt@@QAE@XZ",
+    "?freeData@QMapDataBase@kso_qt@@SAXPAU12@@Z",
+    "?freeTree@QMapDataBase@kso_qt@@QAEXPAUQMapNodeBase@2@H@Z",
+    "??Mkso_qt@@YA_NABVQString@0@0@Z",
+    "?toLatin1@QString@kso_qt@@QHAE?AVQByteArray@2@XZ",
+    "?fromBase64@QByteArray@kso_qt@@SA?AV12@ABV12@@Z",
+    "?constData@QByteArray@kso_qt@@QBEPBDXZ",
+    "??4QByteArray@kso_qt@@QAEAAV01@$$QAV01@@Z",
+    "?setHeight@QRectF@kso_qt@@QAEXN@Z",
+    "?setWidth@QRectF@kso_qt@@QAEXN@Z",
+    "?height@QRectF@kso_qt@@QBENXZ",
+    "?width@QRectF@kso_qt@@QBENXZ",
+    "?moveTo@QRectF@kso_qt@@QAEXNN@Z",
+    "?bottom@QRectF@kso_qt@@QBENXZ",
+    "?right@QRectF@kso_qt@@QBENXZ",
+    "?top@QRectF@kso_qt@@QBENXZ",
+    "?left@QRectF@kso_qt@@QBENXZ",
+    "??0QRectF@kso_qt@@QAE@ABVQPointF@1@ABVQSizeF@1@@Z",
+    "?setHeight@QRect@kso_qt@@QAEXH@Z",
+    "?setWidth@QRect@kso_qt@@QAEXH@Z",
+    "?height@QRect@kso_qt@@QBEHXZ",
+    "?width@QRect@kso_qt@@QBEHXZ",
+    "?y@QRect@kso_qt@@QBEHXZ",
+    "?x@QRect@kso_qt@@QBEHXZ",
+    "?top@QRect@kso_qt@@QBEHXZ",
+    "?left@QRect@kso_qt@@QBEHXZ",
+    "??0QRect@kso_qt@@QAE@HHHH@Z",
+    "??0QRect@kso_qt@@QAE@XZ",
+    "??0QSizeF@kso_qt@@QAE@ABVQSize@1@@Z",
+    "??0QSize@kso_qt@@QAE@HH@Z",
+    "?isRelativePath@QDir@kso_qt@@SA_NABVQString@2@@Z",
+    "?exists@QDir@kso_qt@@QBE_NXZ",
+    "??0QDir@kso_qt@@QAE@ABVQString@1@@Z",
+    "?isRelative@QFileInfo@kso_qt@@QBE_NXZ",
+    "?exists@QFileInfo@kso_qt@@QBE_NXZ",
+    "?size@QFile@kso_qt@@UBE_JXZ",
+    "?open@QFile@kso_qt@@UAE_NV?$QFlags@W4OpenModeFlag@QIODevice@kso_qt@@@2@@Z",
+    "?exists@QFile@kso_qt@@QBE_NXZ",
+    "?setFileName@QFile@kso_qt@@QAEXABVQString@2@@Z",
+    "??1QFile@kso_qt@@UAE@XZ",
+    "??0QFile@kso_qt@@QAE@ABVQString@1@@Z",
+    "?readAll@QIODevice@kso_qt@@QAE?AVQByteArray@2@XZ",
+    "?read@QIODevice@kso_qt@@QAE?AVQByteArray@2@_J@Z",
+    "?toBool@QVariant@kso_qt@@QBE_NXZ",
+    "??0QVariant@kso_qt@@QAE@_N@Z",
+    "??1QVariant@kso_qt@@QAE@XZ",
+    "??8QString@kso_qt@@QBE_NPBD@Z",
+    "?left@QString@kso_qt@@QBE?AV12@H@Z",
+    "?indexOf@QString@kso_qt@@QBEHVQChar@2@HW4CaseSensitivity@Qt@2@@Z",
+    "?arg@QString@kso_qt@@QBE?AV12@IHHVQChar@2@@Z",
+    "?arg@QString@kso_qt@@QBE?AV12@HHHVQChar@2@@Z",
+    "?arg@QString@kso_qt@@QBE?AV12@_JHHVQChar@2@@Z",
+    "??0QString@kso_qt@@QAE@VQLatin1String@1@@Z",
+    "??0QChar@kso_qt@@QAE@UQLatin1Char@1@@Z",
+    "?at@QByteArray@kso_qt@@QBEDH@Z",
+    "?data@QByteArray@kso_qt@@QAEPADXZ",
+    "?resize@QByteArray@kso_qt@@QAEXH@Z",
+    "??0QByteArray@kso_qt@@QAE@XZ",
+    "?isNull@QString@kso_qt@@QBE_NXZ",
+    "?data@QString@kso_qt@@QBEPBVQChar@2@XZ",
+    "??0QString@kso_qt@@QAE@$$QAV01@@Z",
+    "?compareStrings@QtPrivate@kso_qt@@YAHVQStringView@2@0W4CaseSensitivity@Qt@2@@Z",
+    "?qustrlen@QtPrivate@kso_qt@@YAHPBG@Z",
+    "??YQString@kso_qt@@QAEAAV01@D@Z",
+    "?chop@QString@kso_qt@@QAEXH@Z",
+    "??YQString@kso_qt@@QAEAAV01@PBD@Z",
+    "?at@QListData@kso_qt@@QBEPAPAXH@Z",
+    "?size@QListData@kso_qt@@QBEHXZ",
+    "?dispose@QListData@kso_qt@@SAXPAUData@12@@Z",
+    "?number@QString@kso_qt@@SA?AV12@IH@Z",
+    "?split@QString@kso_qt@@QBE?AVQStringList@2@VQChar@2@W4SplitBehavior@12@W4CaseSensitivity@Qt@2@@Z",
+    "?replace@QString@kso_qt@@QAEAAV12@ABV12@0W4CaseSensitivity@Qt@2@@Z",
+    "?replace@QString@kso_qt@@QAEAAV12@VQChar@2@0W4CaseSensitivity@Qt@2@@Z",
+    "?remove@QString@kso_qt@@QAEAAV12@VQChar@2@W4CaseSensitivity@Qt@2@@Z",
+    "?append@QString@kso_qt@@QAEAAV12@VQChar@2@@Z",
+    "?endsWith@QString@kso_qt@@QBE_NVQChar@2@W4CaseSensitivity@Qt@2@@Z",
+    "?startsWith@QString@kso_qt@@QBE_NVQChar@2@W4CaseSensitivity@Qt@2@@Z",
+    "?at@QString@kso_qt@@QBE?BVQChar@2@H@Z",
+    "??0QString@kso_qt@@QAE@VQChar@1@@Z",
+    "?setNum@QString@kso_qt@@QAEAAV12@_JH@Z",
+    "?isDir@QFileInfo@kso_qt@@QBE_NXZ",
+    "?mid@QString@kso_qt@@QBE?AV12@HH@Z",
+    "?lastIndexOf@QString@kso_qt@@QBEHABV12@HW4CaseSensitivity@Qt@2@@Z",
+    "?shared_null@QHashData@kso_qt@@2U12@B",
+    "?fileName@QTemporaryFile@kso_qt@@UBE?AVQString@2@XZ",
+    "?open@QTemporaryFile@kso_qt@@QAE_NXZ",
+    "??1QTemporaryFile@kso_qt@@UAE@XZ",
+    "??0QTemporaryFile@kso_qt@@QAE@ABVQString@1@@Z",
+    "?temp@QDir@kso_qt@@SA?AV12@XZ",
+    "?absolutePath@QDir@kso_qt@@QBE?AVQString@2@XZ",
+    "??1QDir@kso_qt@@QAE@XZ",
+    "?size@QFileInfo@kso_qt@@QBE_JXZ",
+    "?suffix@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "??1QFileInfo@kso_qt@@QAE@XZ",
+    "??0QFileInfo@kso_qt@@QAE@ABVQString@1@@Z",
+    "?close@QFileDevice@kso_qt@@UAEXXZ",
+    "?elapsed@QTime@kso_qt@@QBEHXZ",
+    "?start@QTime@kso_qt@@QAEXXZ",
+    "??0QTime@kso_qt@@QAE@XZ",
+    "?free_helper@QHashData@kso_qt@@QAEXP6AXPAUNode@12@@Z@Z",
+    "?rehash@QHashData@kso_qt@@QAEXH@Z",
+    "?detach_helper@QHashData@kso_qt@@QAEPAU12@P6AXPAUNode@12@PAX@ZP6AX0@ZHH@Z",
+    "?allocateNode@QHashData@kso_qt@@QAEPAXH@Z",
+    "?qHash@kso_qt@@YAIABVQString@1@I@Z",
+    "??4QString@kso_qt@@QAEAAV01@PBD@Z",
+    "??8kso_qt@@YA_NABVQString@0@0@Z",
+    "?number@QString@kso_qt@@SA?AV12@_JH@Z",
+    "?number@QString@kso_qt@@SA?AV12@HH@Z",
+    "?toInt@QString@kso_qt@@QBEHPA_NH@Z",
+    "?toLocal8Bit@QString@kso_qt@@QGBE?AVQByteArray@2@XZ",
+    "??4QString@kso_qt@@QAEAAV01@$$QAV01@@Z",
+    "??0QString@kso_qt@@QAE@ABV01@@Z",
+    "??0QString@kso_qt@@QAE@XZ",
+    "??BQByteArray@kso_qt@@QBEPBDXZ",
+    "??1QByteArray@kso_qt@@QAE@XZ",
+    "?toLower@QString@kso_qt@@QHAE?AV12@XZ",
+    "?indexOf@QString@kso_qt@@QBEHABV12@HW4CaseSensitivity@Qt@2@@Z",
+    "?isSpace@QChar@kso_qt@@QBE_NXZ",
+    "??0QChar@kso_qt@@QAE@_W@Z",
+    "??BQCharRef@kso_qt@@QBE?AVQChar@1@XZ",
+    "?fromAscii_helper@QString@kso_qt@@CAPAU?$QTypedArrayData@G@2@PBDH@Z",
+    "?fromUtf16@QString@kso_qt@@SA?AV12@PBGH@Z",
+    "?fromUtf8@QString@kso_qt@@SA?AV12@PBDH@Z",
+    "?utf16@QString@kso_qt@@QBEPBGXZ",
+    "?remove@QString@kso_qt@@QAEAAV12@HH@Z",
+    "?append@QString@kso_qt@@QAEAAV12@ABV12@@Z",
+    "?startsWith@QString@kso_qt@@QBE_NABV12@W4CaseSensitivity@Qt@2@@Z",
+    "??4QString@kso_qt@@QAEAAV01@ABV01@@Z",
+    "??1QString@kso_qt@@QAE@XZ",
+    "??0QChar@kso_qt@@QAE@H@Z"
+   ]
+  },
+  {
+   "dll": "KERNEL32.dll",
+   "symbols": [
+    "InitializeSListHead",
+    "GetSystemTimeAsFileTime",
+    "GetCurrentProcessId",
+    "IsDebuggerPresent",
+    "IsProcessorFeaturePresent",
+    "TerminateProcess",
+    "GetCurrentProcess",
+    "SetUnhandledExceptionFilter",
+    "UnhandledExceptionFilter",
+    "CreateEventW",
+    "WaitForSingleObjectEx",
+    "DeleteCriticalSection",
+    "InitializeCriticalSectionAndSpinCount",
+    "LeaveCriticalSection",
+    "EnterCriticalSection",
+    "LoadLibraryExA",
+    "FreeLibrary",
+    "VirtualQuery",
+    "VirtualProtect",
+    "GetSystemInfo",
+    "RaiseException",
+    "RemoveDirectoryW",
+    "GetLastError",
+    "CloseHandle",
+    "QueryPerformanceCounter",
+    "SetEvent",
+    "ResetEvent",
+    "WaitForSingleObject",
+    "CreateEventA",
+    "WaitForMultipleObjects",
+    "GetCurrentThreadId",
+    "GetModuleHandleW",
+    "GetProcAddress",
+    "LoadLibraryW",
+    "GetTempPathW",
+    "SetFileAttributesW",
+    "MultiByteToWideChar",
+    "WideCharToMultiByte",
+    "DeleteFileW"
+   ]
+  },
+  {
+   "dll": "MSVCP140.dll",
+   "symbols": [
+    "?_Xout_of_range@std@@YAXPBD@Z",
+    "?_Xlength_error@std@@YAXPBD@Z",
+    "_Query_perf_counter",
+    "_Query_perf_frequency",
+    "_Mtx_init_in_situ",
+    "_Mtx_destroy_in_situ",
+    "_Mtx_lock",
+    "_Mtx_trylock",
+    "_Mtx_unlock",
+    "_Cnd_signal",
+    "?_Throw_C_error@std@@YAXH@Z",
+    "?_Xbad_function_call@std@@YAXXZ"
+   ]
+  },
+  {
+   "dll": "VCRUNTIME140.dll",
+   "symbols": [
+    "__CxxFrameHandler3",
+    "memset",
+    "__std_exception_copy",
+    "__std_exception_destroy",
+    "_CxxThrowException",
+    "memcpy",
+    "_purecall",
+    "__std_terminate",
+    "strchr",
+    "strstr",
+    "memchr",
+    "memmove",
+    "__RTDynamicCast",
+    "wcschr",
+    "__current_exception",
+    "__current_exception_context",
+    "_except_handler4_common",
+    "__std_type_info_destroy_list"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "symbols": [
+    "_configure_narrow_argv",
+    "_register_onexit_function",
+    "_execute_onexit_table",
+    "_crt_atexit",
+    "_seh_filter_dll",
+    "_initterm",
+    "terminate",
+    "_initterm_e",
+    "_invalid_parameter_noinfo",
+    "_invalid_parameter_noinfo_noreturn",
+    "_initialize_narrow_environment",
+    "_errno",
+    "_initialize_onexit_table",
+    "_cexit"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "symbols": [
+    "iswspace",
+    "towlower",
+    "isalpha",
+    "isspace",
+    "tolower",
+    "wcsncmp",
+    "_wcsdup",
+    "_wcsicmp",
+    "_wcsnicmp",
+    "wcsncpy_s",
+    "wcsnlen",
+    "iswdigit",
+    "wcscpy_s",
+    "isupper",
+    "islower",
+    "isdigit",
+    "wcscat_s",
+    "towupper",
+    "iswalpha",
+    "wcsncpy",
+    "_stricmp",
+    "strncat",
+    "strncmp",
+    "_strnicmp",
+    "strncpy"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "symbols": [
+    "wcstol",
+    "_wtof",
+    "wcstod",
+    "atoi",
+    "wcstoul"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "symbols": [
+    "ceil",
+    "floor"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "symbols": [
+    "fclose",
+    "fopen",
+    "fread",
+    "__stdio_common_vsscanf",
+    "__stdio_common_vswscanf",
+    "__acrt_iob_func",
+    "_fcloseall",
+    "feof",
+    "fflush",
+    "fgets",
+    "fseek",
+    "ftell",
+    "fwrite",
+    "__stdio_common_vfprintf",
+    "__stdio_common_vsprintf",
+    "_wfopen"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "symbols": [
+    "rename",
+    "_wrename",
+    "remove",
+    "_access",
+    "_waccess",
+    "_wmkdir",
+    "_wsplitpath_s",
+    "_wmakepath",
+    "_wremove",
+    "_splitpath",
+    "_wsplitpath"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "symbols": [
+    "_callnewh",
+    "realloc",
+    "malloc",
+    "free"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-time-l1-1-0.dll",
+   "symbols": [
+    "_time64",
+    "clock"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+   "symbols": [
+    "setlocale"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+﻿wps.com version=12.0 name=Microsoft Word
+document=F:\project\wps2\samples\rich_features.docx
+paragraphs=16 tables=0 hyperlinks=0 words=249
+header=高级富对象演示 · 页眉
+footer=wps-word-rs · 富对象模型演示
+p1 style=标题 text=高级富对象演示
+p2 style=副标题 text=图片、图表、OLE、批注、修订、脚注正文、水印与分栏现已全部进入 Rust 文档模型与 OPC 读写链路。
+p3 style=标题 1 text=1. 图片与 OLE 嵌入对象
+p4 style=正文 text=由 Rust 引擎写入 word/media 的示例图片：/
+p5 style=正文 text=OLE 预览与嵌入二进制：
+p6 style=标题 1 text=2. 结构化图表
+p7 style=正文 text=柱形图：/
+p8 style=正文 text=折线图与饼图：/
+pdf=F:\project\wps2\samples\rich_features_wps.pdf bytes=674040
+status=ok

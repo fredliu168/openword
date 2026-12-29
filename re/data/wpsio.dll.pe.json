@@ -1,0 +1,5484 @@
+{
+ "path": "F:\\Program Files\\WPS Office\\12.1.0.30321\\office6\\wpsio.dll",
+ "size": 3922424,
+ "sha256": "7598bfb54b367e77fd628290bd1f7981dd1cb48283110a69df615c838584a63e",
+ "machine": "0x14c",
+ "magic": "0x10b",
+ "timestamp": 1796373181,
+ "image_base": "0x10000000",
+ "entry_rva": "0x1bd49f",
+ "entry_va": "0x101bd49f",
+ "subsystem": 3,
+ "dll": true,
+ "sections": [
+  {
+   "name": ".text",
+   "vaddr": 4096,
+   "vsize": 2827816,
+   "rsize": 2828288,
+   "rptr": 1024,
+   "chars": 1610612768,
+   "entropy": 6.489
+  },
+  {
+   "name": ".rdata",
+   "vaddr": 2834432,
+   "vsize": 842924,
+   "rsize": 843264,
+   "rptr": 2829312,
+   "chars": 1073741888,
+   "entropy": 5.012
+  },
+  {
+   "name": ".data",
+   "vaddr": 3678208,
+   "vsize": 167208,
+   "rsize": 61440,
+   "rptr": 3672576,
+   "chars": 3221225536,
+   "entropy": 4.811
+  },
+  {
+   "name": ".rsrc",
+   "vaddr": 3846144,
+   "vsize": 1640,
+   "rsize": 2048,
+   "rptr": 3734016,
+   "chars": 1073741888,
+   "entropy": 3.827
+  },
+  {
+   "name": ".reloc",
+   "vaddr": 3850240,
+   "vsize": 165368,
+   "rsize": 165376,
+   "rptr": 3736064,
+   "chars": 1107296320,
+   "entropy": 6.592
+  }
+ ],
+ "exports": [
+  {
+   "ordinal": 0,
+   "name": "??0KTxCommandBar@@QAE@ABV0@@Z",
+   "rva": 1525024
+  },
+  {
+   "ordinal": 1,
+   "name": "??0KTxCommandBar@@QAE@XZ",
+   "rva": 1525152
+  },
+  {
+   "ordinal": 2,
+   "name": "??0KTxCommentInfo@@QAE@$$QAU0@@Z",
+   "rva": 1447888
+  },
+  {
+   "ordinal": 3,
+   "name": "??0KTxCommentInfo@@QAE@ABU0@@Z",
+   "rva": 1447968
+  },
+  {
+   "ordinal": 4,
+   "name": "??0KTxCommentInfo@@QAE@XZ",
+   "rva": 1635504
+  },
+  {
+   "ordinal": 5,
+   "name": "??0KTxDocLockStart@@QAE@$$QAU0@@Z",
+   "rva": 1297280
+  },
+  {
+   "ordinal": 6,
+   "name": "??0KTxDocLockStart@@QAE@ABU0@@Z",
+   "rva": 1297312
+  },
+  {
+   "ordinal": 7,
+   "name": "??0KTxDocLockStart@@QAE@XZ",
+   "rva": 1425312
+  },
+  {
+   "ordinal": 8,
+   "name": "??0KTxDocfieldStart@@QAE@ABU0@@Z",
+   "rva": 1297360
+  },
+  {
+   "ordinal": 9,
+   "name": "??0KTxDocfieldStart@@QAE@XZ",
+   "rva": 1422528
+  },
+  {
+   "ordinal": 10,
+   "name": "??0KTxDocumentImporter@@QAE@PAUIKTxImportDocument@@JPAUIKFilterEventNotify@@@Z",
+   "rva": 1297504
+  },
+  {
+   "ordinal": 11,
+   "name": "??0KTxDocxExceptionEnd@@QAE@$$QAU0@@Z",
+   "rva": 1298192
+  },
+  {
+   "ordinal": 12,
+   "name": "??0KTxDocxExceptionEnd@@QAE@ABU0@@Z",
+   "rva": 1298240
+  },
+  {
+   "ordinal": 13,
+   "name": "??0KTxDocxExceptionEnd@@QAE@XZ",
+   "rva": 1298336
+  },
+  {
+   "ordinal": 14,
+   "name": "??0KTxDocxExceptionStart@@QAE@$$QAU0@@Z",
+   "rva": 1298368
+  },
+  {
+   "ordinal": 15,
+   "name": "??0KTxDocxExceptionStart@@QAE@ABU0@@Z",
+   "rva": 1298448
+  },
+  {
+   "ordinal": 16,
+   "name": "??0KTxDocxExceptionStart@@QAE@XZ",
+   "rva": 1298576
+  },
+  {
+   "ordinal": 17,
+   "name": "??0KTxExceptionEnd@@QAE@ABU0@@Z",
+   "rva": 1298624
+  },
+  {
+   "ordinal": 18,
+   "name": "??0KTxExceptionEnd@@QAE@XZ",
+   "rva": 1298640
+  },
+  {
+   "ordinal": 19,
+   "name": "??0KTxExceptionStart@@QAE@ABU0@@Z",
+   "rva": 1298656
+  },
+  {
+   "ordinal": 20,
+   "name": "??0KTxExceptionStart@@QAE@XZ",
+   "rva": 1505408
+  },
+  {
+   "ordinal": 21,
+   "name": "??0KTxFonts@@QAE@ABV0@@Z",
+   "rva": 1281376
+  },
+  {
+   "ordinal": 22,
+   "name": "??0KTxFonts@@QAE@XZ",
+   "rva": 1281680
+  },
+  {
+   "ordinal": 23,
+   "name": "??0KTxFootEndnote@@QAE@ABU0@@Z",
+   "rva": 1298704
+  },
+  {
+   "ordinal": 24,
+   "name": "??0KTxFootEndnote@@QAE@ABVWStr@@H@Z",
+   "rva": 1435248
+  },
+  {
+   "ordinal": 25,
+   "name": "??0KTxFootEndnote@@QAE@XZ",
+   "rva": 1435360
+  },
+  {
+   "ordinal": 26,
+   "name": "??0KTxMathAcc@@QAE@$$QAU0@@Z",
+   "rva": 1298768
+  },
+  {
+   "ordinal": 27,
+   "name": "??0KTxMathAcc@@QAE@ABU0@@Z",
+   "rva": 1298768
+  },
+  {
+   "ordinal": 28,
+   "name": "??0KTxMathAcc@@QAE@XZ",
+   "rva": 1560304
+  },
+  {
+   "ordinal": 29,
+   "name": "??0KTxMathBar@@QAE@$$QAU0@@Z",
+   "rva": 1298896
+  },
+  {
+   "ordinal": 30,
+   "name": "??0KTxMathBar@@QAE@ABU0@@Z",
+   "rva": 1298896
+  },
+  {
+   "ordinal": 31,
+   "name": "??0KTxMathBar@@QAE@XZ",
+   "rva": 1560368
+  },
+  {
+   "ordinal": 32,
+   "name": "??0KTxMathContents@@QAE@ABV0@@Z",
+   "rva": 1299024
+  },
+  {
+   "ordinal": 33,
+   "name": "??0KTxMathContents@@QAE@XZ",
+   "rva": 1299184
+  },
+  {
+   "ordinal": 34,
+   "name": "??0KTxMathPara@@QAE@$$QAV0@@Z",
+   "rva": 1299216
+  },
+  {
+   "ordinal": 35,
+   "name": "??0KTxMathPara@@QAE@ABV0@@Z",
+   "rva": 1299216
+  },
+  {
+   "ordinal": 36,
+   "name": "??0KTxMathPara@@QAE@XZ",
+   "rva": 1562560
+  },
+  {
+   "ordinal": 37,
+   "name": "??0KTxNumbering@@QAE@ABV0@@Z",
+   "rva": 1377488
+  },
+  {
+   "ordinal": 38,
+   "name": "??0KTxNumbering@@QAE@XZ",
+   "rva": 1377744
+  },
+  {
+   "ordinal": 39,
+   "name": "??0KTxParaStyle@@QAE@ABV0@@Z",
+   "rva": 1281872
+  },
+  {
+   "ordinal": 40,
+   "name": "??0KTxParaStyle@@QAE@XZ",
+   "rva": 1342096
+  },
+  {
+   "ordinal": 41,
+   "name": "??0KTxParagraph@@QAE@ABV0@@Z",
+   "rva": 1299264
+  },
+  {
+   "ordinal": 42,
+   "name": "??0KTxParagraph@@QAE@XZ",
+   "rva": 1404864
+  },
+  {
+   "ordinal": 43,
+   "name": "??0KTxPeripheral@@QAE@ABU0@@Z",
+   "rva": 1299488
+  },
+  {
+   "ordinal": 44,
+   "name": "??0KTxPeripheral@@QAE@XZ",
+   "rva": 1299504
+  },
+  {
+   "ordinal": 45,
+   "name": "??0KTxProtectedInfo@@QAE@$$QAU0@@Z",
+   "rva": 1299520
+  },
+  {
+   "ordinal": 46,
+   "name": "??0KTxProtectedInfo@@QAE@ABU0@@Z",
+   "rva": 1299632
+  },
+  {
+   "ordinal": 47,
+   "name": "??0KTxProtectedInfo@@QAE@XZ",
+   "rva": 1415600
+  },
+  {
+   "ordinal": 48,
+   "name": "??0KTxRun@@QAE@ABV0@@Z",
+   "rva": 1299808
+  },
+  {
+   "ordinal": 49,
+   "name": "??0KTxRun@@QAE@XZ",
+   "rva": 1544592
+  },
+  {
+   "ordinal": 50,
+   "name": "??0KTxSection@@QAE@$$QAV0@@Z",
+   "rva": 1300016
+  },
+  {
+   "ordinal": 51,
+   "name": "??0KTxSection@@QAE@ABV0@@Z",
+   "rva": 1300016
+  },
+  {
+   "ordinal": 52,
+   "name": "??0KTxSection@@QAE@XZ",
+   "rva": 1414432
+  },
+  {
+   "ordinal": 53,
+   "name": "??0KTxSmartTagStart@@QAE@$$QAU0@@Z",
+   "rva": 1446656
+  },
+  {
+   "ordinal": 54,
+   "name": "??0KTxSmartTagStart@@QAE@ABU0@@Z",
+   "rva": 1446816
+  },
+  {
+   "ordinal": 55,
+   "name": "??0KTxSmartTagStart@@QAE@XZ",
+   "rva": 1446992
+  },
+  {
+   "ordinal": 56,
+   "name": "??0KTxStyles@@QAE@ABV0@@Z",
+   "rva": 1282144
+  },
+  {
+   "ordinal": 57,
+   "name": "??0KTxStyles@@QAE@XZ",
+   "rva": 1342208
+  },
+  {
+   "ordinal": 58,
+   "name": "??0KTxToggleHandle@@QAE@ABV0@@Z",
+   "rva": 1278032
+  },
+  {
+   "ordinal": 59,
+   "name": "??0KTxToggleHandle@@QAE@XZ",
+   "rva": 1278176
+  },
+  {
+   "ordinal": 60,
+   "name": "??0KTxUofFootEndnote@@QAE@ABU0@@Z",
+   "rva": 1300208
+  },
+  {
+   "ordinal": 61,
+   "name": "??0KTxUofFootEndnote@@QAE@PAUIKRange@@H@Z",
+   "rva": 1435568
+  },
+  {
+   "ordinal": 62,
+   "name": "??0KTxUofFootEndnote@@QAE@XZ",
+   "rva": 1435632
+  },
+  {
+   "ordinal": 63,
+   "name": "??0KTxWriteProtectedInfo@@QAE@$$QAU0@@Z",
+   "rva": 1300272
+  },
+  {
+   "ordinal": 64,
+   "name": "??0KTxWriteProtectedInfo@@QAE@ABU0@@Z",
+   "rva": 1300336
+  },
+  {
+   "ordinal": 65,
+   "name": "??0KTxWriteProtectedInfo@@QAE@XZ",
+   "rva": 1416320
+  },
+  {
+   "ordinal": 66,
+   "name": "??0TabStops@wpsimporter@@QAE@XZ",
+   "rva": 1019040
+  },
+  {
+   "ordinal": 67,
+   "name": "??0TxKeyBinding@@QAE@$$QAU0@@Z",
+   "rva": 1525200
+  },
+  {
+   "ordinal": 68,
+   "name": "??0TxKeyBinding@@QAE@ABU0@@Z",
+   "rva": 1525280
+  },
+  {
+   "ordinal": 69,
+   "name": "??0TxKeyBinding@@QAE@XZ",
+   "rva": 1525408
+  },
+  {
+   "ordinal": 70,
+   "name": "??0TxPTab@@QAE@III@Z",
+   "rva": 1456864
+  },
+  {
+   "ordinal": 71,
+   "name": "??0TxSdt@@QAE@ABU0@@Z",
+   "rva": 1300720
+  },
+  {
+   "ordinal": 72,
+   "name": "??0TxSdt@@QAE@W4TxSdtType@@@Z",
+   "rva": 1535376
+  },
+  {
+   "ordinal": 73,
+   "name": "??0TxSdtCheckBox@@QAE@XZ",
+   "rva": 409680
+  },
+  {
+   "ordinal": 74,
+   "name": "??0TxSdtCheckBoxSymbol@@QAE@$$QAU0@@Z",
+   "rva": 1300976
+  },
+  {
+   "ordinal": 75,
+   "name": "??0TxSdtCheckBoxSymbol@@QAE@ABU0@@Z",
+   "rva": 1301024
+  },
+  {
+   "ordinal": 76,
+   "name": "??0TxSdtCheckBoxSymbol@@QAE@XZ",
+   "rva": 1301072
+  },
+  {
+   "ordinal": 77,
+   "name": "??0TxSdtDate@@QAE@$$QAU0@@Z",
+   "rva": 1301104
+  },
+  {
+   "ordinal": 78,
+   "name": "??0TxSdtDate@@QAE@ABU0@@Z",
+   "rva": 1301168
+  },
+  {
+   "ordinal": 79,
+   "name": "??0TxSdtDate@@QAE@XZ",
+   "rva": 1535776
+  },
+  {
+   "ordinal": 80,
+   "name": "??0TxSdtDocPart@@QAE@$$QAU0@@Z",
+   "rva": 1301280
+  },
+  {
+   "ordinal": 81,
+   "name": "??0TxSdtDocPart@@QAE@ABU0@@Z",
+   "rva": 1301328
+  },
+  {
+   "ordinal": 82,
+   "name": "??0TxSdtDocPart@@QAE@XZ",
+   "rva": 1535840
+  },
+  {
+   "ordinal": 83,
+   "name": "??0TxSdtDropDownList@@QAE@ABU0@@Z",
+   "rva": 1301376
+  },
+  {
+   "ordinal": 84,
+   "name": "??0TxSdtDropDownList@@QAE@XZ",
+   "rva": 409680
+  },
+  {
+   "ordinal": 85,
+   "name": "??0TxSdtRepeatedSection@@QAE@$$QAU0@@Z",
+   "rva": 1301280
+  },
+  {
+   "ordinal": 86,
+   "name": "??0TxSdtRepeatedSection@@QAE@ABU0@@Z",
+   "rva": 1301328
+  },
+  {
+   "ordinal": 87,
+   "name": "??0TxSdtRepeatedSection@@QAE@XZ",
+   "rva": 1535840
+  },
+  {
+   "ordinal": 88,
+   "name": "??0TxSdtText@@QAE@XZ",
+   "rva": 392928
+  },
+  {
+   "ordinal": 89,
+   "name": "??0TxSymbol@@QAE@HI@Z",
+   "rva": 1544992
+  },
+  {
+   "ordinal": 90,
+   "name": "??1KTxCommandBar@@QAE@XZ",
+   "rva": 1525440
+  },
+  {
+   "ordinal": 91,
+   "name": "??1KTxCommentInfo@@QAE@XZ",
+   "rva": 1448112
+  },
+  {
+   "ordinal": 92,
+   "name": "??1KTxDocLockStart@@QAE@XZ",
+   "rva": 1301984
+  },
+  {
+   "ordinal": 93,
+   "name": "??1KTxDocfieldStart@@QAE@XZ",
+   "rva": 1305152
+  },
+  {
+   "ordinal": 94,
+   "name": "??1KTxDocumentImporter@@UAE@XZ",
+   "rva": 1302000
+  },
+  {
+   "ordinal": 95,
+   "name": "??1KTxDocxExceptionEnd@@UAE@XZ",
+   "rva": 1303216
+  },
+  {
+   "ordinal": 96,
+   "name": "??1KTxDocxExceptionStart@@UAE@XZ",
+   "rva": 1303248
+  },
+  {
+   "ordinal": 97,
+   "name": "??1KTxExceptionEnd@@UAE@XZ",
+   "rva": 1505456
+  },
+  {
+   "ordinal": 98,
+   "name": "??1KTxExceptionStart@@UAE@XZ",
+   "rva": 1505472
+  },
+  {
+   "ordinal": 99,
+   "name": "??1KTxFonts@@QAE@XZ",
+   "rva": 1400688
+  },
+  {
+   "ordinal": 100,
+   "name": "??1KTxFootEndnote@@UAE@XZ",
+   "rva": 1435728
+  },
+  {
+   "ordinal": 101,
+   "name": "??1KTxMathAcc@@UAE@XZ",
+   "rva": 1303280
+  },
+  {
+   "ordinal": 102,
+   "name": "??1KTxMathBar@@UAE@XZ",
+   "rva": 1303280
+  },
+  {
+   "ordinal": 103,
+   "name": "??1KTxMathContents@@UAE@XZ",
+   "rva": 1563280
+  },
+  {
+   "ordinal": 104,
+   "name": "??1KTxMathPara@@UAE@XZ",
+   "rva": 1303376
+  },
+  {
+   "ordinal": 105,
+   "name": "??1KTxNumbering@@QAE@XZ",
+   "rva": 1378224
+  },
+  {
+   "ordinal": 106,
+   "name": "??1KTxParaStyle@@UAE@XZ",
+   "rva": 1344912
+  },
+  {
+   "ordinal": 107,
+   "name": "??1KTxParagraph@@UAE@XZ",
+   "rva": 1404992
+  },
+  {
+   "ordinal": 108,
+   "name": "??1KTxPeripheral@@UAE@XZ",
+   "rva": 1303392
+  },
+  {
+   "ordinal": 109,
+   "name": "??1KTxProtectedInfo@@QAE@XZ",
+   "rva": 1303408
+  },
+  {
+   "ordinal": 110,
+   "name": "??1KTxRun@@UAE@XZ",
+   "rva": 1545024
+  },
+  {
+   "ordinal": 111,
+   "name": "??1KTxSection@@QAE@XZ",
+   "rva": 1304112
+  },
+  {
+   "ordinal": 112,
+   "name": "??1KTxSmartTagStart@@QAE@XZ",
+   "rva": 1447184
+  },
+  {
+   "ordinal": 113,
+   "name": "??1KTxStyles@@QAE@XZ",
+   "rva": 1345136
+  },
+  {
+   "ordinal": 114,
+   "name": "??1KTxToggleHandle@@UAE@XZ",
+   "rva": 1278336
+  },
+  {
+   "ordinal": 115,
+   "name": "??1KTxUofFootEndnote@@UAE@XZ",
+   "rva": 1435728
+  },
+  {
+   "ordinal": 116,
+   "name": "??1KTxWriteProtectedInfo@@QAE@XZ",
+   "rva": 1305152
+  },
+  {
+   "ordinal": 117,
+   "name": "??1TabStops@wpsimporter@@QAE@XZ",
+   "rva": 1426160
+  },
+  {
+   "ordinal": 118,
+   "name": "??1TxKeyBinding@@QAE@XZ",
+   "rva": 1525712
+  },
+  {
+   "ordinal": 119,
+   "name": "??1TxSdt@@QAE@XZ",
+   "rva": 1536560
+  },
+  {
+   "ordinal": 120,
+   "name": "??1TxSdtCheckBox@@QAE@XZ",
+   "rva": 1536832
+  },
+  {
+   "ordinal": 121,
+   "name": "??1TxSdtCheckBoxSymbol@@QAE@XZ",
+   "rva": 1305328
+  },
+  {
+   "ordinal": 122,
+   "name": "??1TxSdtDate@@QAE@XZ",
+   "rva": 1305344
+  },
+  {
+   "ordinal": 123,
+   "name": "??1TxSdtDocPart@@QAE@XZ",
+   "rva": 1305328
+  },
+  {
+   "ordinal": 124,
+   "name": "??1TxSdtDropDownList@@QAE@XZ",
+   "rva": 1536896
+  },
+  {
+   "ordinal": 125,
+   "name": "??1TxSdtRepeatedSection@@QAE@XZ",
+   "rva": 1305328
+  },
+  {
+   "ordinal": 126,
+   "name": "??4KTxCommandBar@@QAEAAV0@ABV0@@Z",
+   "rva": 1525744
+  },
+  {
+   "ordinal": 127,
+   "name": "??4KTxCommentInfo@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1448144
+  },
+  {
+   "ordinal": 128,
+   "name": "??4KTxCommentInfo@@QAEAAU0@ABU0@@Z",
+   "rva": 1448224
+  },
+  {
+   "ordinal": 129,
+   "name": "??4KTxDocLockStart@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1305424
+  },
+  {
+   "ordinal": 130,
+   "name": "??4KTxDocLockStart@@QAEAAU0@ABU0@@Z",
+   "rva": 1305456
+  },
+  {
+   "ordinal": 131,
+   "name": "??4KTxDocfieldStart@@QAEAAU0@ABU0@@Z",
+   "rva": 1305488
+  },
+  {
+   "ordinal": 132,
+   "name": "??4KTxDocxExceptionEnd@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1305568
+  },
+  {
+   "ordinal": 133,
+   "name": "??4KTxDocxExceptionEnd@@QAEAAU0@ABU0@@Z",
+   "rva": 1305600
+  },
+  {
+   "ordinal": 134,
+   "name": "??4KTxDocxExceptionStart@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1305632
+  },
+  {
+   "ordinal": 135,
+   "name": "??4KTxDocxExceptionStart@@QAEAAU0@ABU0@@Z",
+   "rva": 1305696
+  },
+  {
+   "ordinal": 136,
+   "name": "??4KTxExceptionEnd@@QAEAAU0@ABU0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 137,
+   "name": "??4KTxExceptionStart@@QAEAAU0@ABU0@@Z",
+   "rva": 1305760
+  },
+  {
+   "ordinal": 138,
+   "name": "??4KTxFonts@@QAEAAV0@ABV0@@Z",
+   "rva": 1282512
+  },
+  {
+   "ordinal": 139,
+   "name": "??4KTxFootEndnote@@QAEAAU0@ABU0@@Z",
+   "rva": 1305808
+  },
+  {
+   "ordinal": 140,
+   "name": "??4KTxHasher@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 141,
+   "name": "??4KTxHasher@@QAEAAU0@ABU0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 142,
+   "name": "??4KTxMathAcc@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1305856
+  },
+  {
+   "ordinal": 143,
+   "name": "??4KTxMathAcc@@QAEAAU0@ABU0@@Z",
+   "rva": 1305856
+  },
+  {
+   "ordinal": 144,
+   "name": "??4KTxMathBar@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1305936
+  },
+  {
+   "ordinal": 145,
+   "name": "??4KTxMathBar@@QAEAAU0@ABU0@@Z",
+   "rva": 1305936
+  },
+  {
+   "ordinal": 146,
+   "name": "??4KTxMathContents@@QAEAAV0@ABV0@@Z",
+   "rva": 1306016
+  },
+  {
+   "ordinal": 147,
+   "name": "??4KTxMathPara@@QAEAAV0@$$QAV0@@Z",
+   "rva": 1306128
+  },
+  {
+   "ordinal": 148,
+   "name": "??4KTxMathPara@@QAEAAV0@ABV0@@Z",
+   "rva": 1306128
+  },
+  {
+   "ordinal": 149,
+   "name": "??4KTxNumbering@@QAEAAV0@ABV0@@Z",
+   "rva": 1378336
+  },
+  {
+   "ordinal": 150,
+   "name": "??4KTxParaStyle@@QAEAAV0@ABV0@@Z",
+   "rva": 1282752
+  },
+  {
+   "ordinal": 151,
+   "name": "??4KTxParagraph@@QAEAAV0@ABV0@@Z",
+   "rva": 1306160
+  },
+  {
+   "ordinal": 152,
+   "name": "??4KTxPeripheral@@QAEAAU0@ABU0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 153,
+   "name": "??4KTxPropertyHelper@@QAEAAV0@$$QAV0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 154,
+   "name": "??4KTxPropertyHelper@@QAEAAV0@ABV0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 155,
+   "name": "??4KTxProtectedInfo@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1306336
+  },
+  {
+   "ordinal": 156,
+   "name": "??4KTxProtectedInfo@@QAEAAU0@ABU0@@Z",
+   "rva": 1306448
+  },
+  {
+   "ordinal": 157,
+   "name": "??4KTxRun@@QAEAAV0@ABV0@@Z",
+   "rva": 1306160
+  },
+  {
+   "ordinal": 158,
+   "name": "??4KTxSection@@QAEAAV0@$$QAV0@@Z",
+   "rva": 1306560
+  },
+  {
+   "ordinal": 159,
+   "name": "??4KTxSection@@QAEAAV0@ABV0@@Z",
+   "rva": 1306560
+  },
+  {
+   "ordinal": 160,
+   "name": "??4KTxSmartTagStart@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1447248
+  },
+  {
+   "ordinal": 161,
+   "name": "??4KTxSmartTagStart@@QAEAAU0@ABU0@@Z",
+   "rva": 1447360
+  },
+  {
+   "ordinal": 162,
+   "name": "??4KTxStyles@@QAEAAV0@ABV0@@Z",
+   "rva": 1282960
+  },
+  {
+   "ordinal": 163,
+   "name": "??4KTxTabStopsHelper@@QAEAAV0@$$QAV0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 164,
+   "name": "??4KTxTabStopsHelper@@QAEAAV0@ABV0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 165,
+   "name": "??4KTxToggleHandle@@QAEAAV0@ABV0@@Z",
+   "rva": 1278384
+  },
+  {
+   "ordinal": 166,
+   "name": "??4KTxUofFootEndnote@@QAEAAU0@ABU0@@Z",
+   "rva": 1306704
+  },
+  {
+   "ordinal": 167,
+   "name": "??4KTxWriteProtectedInfo@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1306752
+  },
+  {
+   "ordinal": 168,
+   "name": "??4KTxWriteProtectedInfo@@QAEAAU0@ABU0@@Z",
+   "rva": 1306816
+  },
+  {
+   "ordinal": 169,
+   "name": "??4KValueConvert@@QAEAAV0@$$QAV0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 170,
+   "name": "??4KValueConvert@@QAEAAV0@ABV0@@Z",
+   "rva": 1265872
+  },
+  {
+   "ordinal": 171,
+   "name": "??4TabStops@wpsimporter@@QAEAAU01@ABU01@@Z",
+   "rva": 1283216
+  },
+  {
+   "ordinal": 172,
+   "name": "??4TxKeyBinding@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1525856
+  },
+  {
+   "ordinal": 173,
+   "name": "??4TxKeyBinding@@QAEAAU0@ABU0@@Z",
+   "rva": 1525936
+  },
+  {
+   "ordinal": 174,
+   "name": "??4TxPTab@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1261632
+  },
+  {
+   "ordinal": 175,
+   "name": "??4TxPTab@@QAEAAU0@ABU0@@Z",
+   "rva": 1261632
+  },
+  {
+   "ordinal": 176,
+   "name": "??4TxSdt@@QAEAAU0@ABU0@@Z",
+   "rva": 1306880
+  },
+  {
+   "ordinal": 177,
+   "name": "??4TxSdtCheckBox@@QAEAAU0@ABU0@@Z",
+   "rva": 1261632
+  },
+  {
+   "ordinal": 178,
+   "name": "??4TxSdtCheckBoxSymbol@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1307056
+  },
+  {
+   "ordinal": 179,
+   "name": "??4TxSdtCheckBoxSymbol@@QAEAAU0@ABU0@@Z",
+   "rva": 1307104
+  },
+  {
+   "ordinal": 180,
+   "name": "??4TxSdtDate@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1307152
+  },
+  {
+   "ordinal": 181,
+   "name": "??4TxSdtDate@@QAEAAU0@ABU0@@Z",
+   "rva": 1307216
+  },
+  {
+   "ordinal": 182,
+   "name": "??4TxSdtDocPart@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1307280
+  },
+  {
+   "ordinal": 183,
+   "name": "??4TxSdtDocPart@@QAEAAU0@ABU0@@Z",
+   "rva": 1307328
+  },
+  {
+   "ordinal": 184,
+   "name": "??4TxSdtDropDownList@@QAEAAU0@ABU0@@Z",
+   "rva": 1307376
+  },
+  {
+   "ordinal": 185,
+   "name": "??4TxSdtRepeatedSection@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1307280
+  },
+  {
+   "ordinal": 186,
+   "name": "??4TxSdtRepeatedSection@@QAEAAU0@ABU0@@Z",
+   "rva": 1307328
+  },
+  {
+   "ordinal": 187,
+   "name": "??4TxSdtText@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1307472
+  },
+  {
+   "ordinal": 188,
+   "name": "??4TxSdtText@@QAEAAU0@ABU0@@Z",
+   "rva": 1307472
+  },
+  {
+   "ordinal": 189,
+   "name": "??4TxSymbol@@QAEAAU0@$$QAU0@@Z",
+   "rva": 1307488
+  },
+  {
+   "ordinal": 190,
+   "name": "??4TxSymbol@@QAEAAU0@ABU0@@Z",
+   "rva": 1283216
+  },
+  {
+   "ordinal": 191,
+   "name": "??4XmlFxSetGlobalMapperHelper2@@QAEAAV0@ABV0@@Z",
+   "rva": 1261632
+  },
+  {
+   "ordinal": 192,
+   "name": "??4XmlFxSetGlobalMapperRecoverHelper@@QAEAAV0@ABV0@@Z",
+   "rva": 1261632
+  },
+  {
+   "ordinal": 193,
+   "name": "??RKTxHasher@@QBEIABVWStr@@@Z",
+   "rva": 1635408
+  },
+  {
+   "ordinal": 194,
+   "name": "??_7KTxDocumentImporter@@6B@",
+   "rva": 2965612
+  },
+  {
+   "ordinal": 195,
+   "name": "??_7KTxDocxExceptionEnd@@6B@",
+   "rva": 2965860
+  },
+  {
+   "ordinal": 196,
+   "name": "??_7KTxDocxExceptionStart@@6B@",
+   "rva": 2965852
+  },
+  {
+   "ordinal": 197,
+   "name": "??_7KTxExceptionEnd@@6B@",
+   "rva": 2965844
+  },
+  {
+   "ordinal": 198,
+   "name": "??_7KTxExceptionStart@@6B@",
+   "rva": 2965836
+  },
+  {
+   "ordinal": 199,
+   "name": "??_7KTxFootEndnote@@6B@",
+   "rva": 2965820
+  },
+  {
+   "ordinal": 200,
+   "name": "??_7KTxMathAcc@@6B@",
+   "rva": 2966060
+  },
+  {
+   "ordinal": 201,
+   "name": "??_7KTxMathBar@@6B@",
+   "rva": 2966124
+  },
+  {
+   "ordinal": 202,
+   "name": "??_7KTxMathContents@@6B@",
+   "rva": 2965932
+  },
+  {
+   "ordinal": 203,
+   "name": "??_7KTxMathPara@@6B@",
+   "rva": 2966188
+  },
+  {
+   "ordinal": 204,
+   "name": "??_7KTxParaStyle@@6B@",
+   "rva": 2965604
+  },
+  {
+   "ordinal": 205,
+   "name": "??_7KTxParagraph@@6B@",
+   "rva": 2965740
+  },
+  {
+   "ordinal": 206,
+   "name": "??_7KTxPeripheral@@6B@",
+   "rva": 2965676
+  },
+  {
+   "ordinal": 207,
+   "name": "??_7KTxRun@@6B@",
+   "rva": 2965916
+  },
+  {
+   "ordinal": 208,
+   "name": "??_7KTxToggleHandle@@6B@",
+   "rva": 2965580
+  },
+  {
+   "ordinal": 209,
+   "name": "??_7KTxUofFootEndnote@@6B@",
+   "rva": 2965828
+  },
+  {
+   "ordinal": 210,
+   "name": "?Add@KTxFonts@@QAEPAUTxFontFamilyName@@XZ",
+   "rva": 1401248
+  },
+  {
+   "ordinal": 211,
+   "name": "?AddAltChunk@KTxParagraph@@QAEXPAUIStream@@@Z",
+   "rva": 1406464
+  },
+  {
+   "ordinal": 212,
+   "name": "?AddAltChunk@KTxRun@@QAEXPAUIStream@@@Z",
+   "rva": 1545776
+  },
+  {
+   "ordinal": 213,
+   "name": "?AddBookmarkEnd@KTxDocumentImporter@@QAEXPAUKTxBookmarkEnd@@@Z",
+   "rva": 1310592
+  },
+  {
+   "ordinal": 214,
+   "name": "?AddBookmarkEnd@KTxMathContents@@UAEPAUKTxBookmarkEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1564480
+  },
+  {
+   "ordinal": 215,
+   "name": "?AddBookmarkEnd@KTxParagraph@@UAEPAUKTxBookmarkEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1406624
+  },
+  {
+   "ordinal": 216,
+   "name": "?AddBookmarkEnd@KTxRun@@QAEPAUKTxBookmarkEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1545872
+  },
+  {
+   "ordinal": 217,
+   "name": "?AddBookmarkEnd@KTxRun@@QAEXPAUKTxBookmarkEnd@@@Z",
+   "rva": 1546048
+  },
+  {
+   "ordinal": 218,
+   "name": "?AddBookmarkStart@KTxDocumentImporter@@QAEXPAUKTxBookmarkStart@@@Z",
+   "rva": 1310688
+  },
+  {
+   "ordinal": 219,
+   "name": "?AddBookmarkStart@KTxMathContents@@UAEPAUKTxBookmarkStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1564624
+  },
+  {
+   "ordinal": 220,
+   "name": "?AddBookmarkStart@KTxParagraph@@UAEPAUKTxBookmarkStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1406800
+  },
+  {
+   "ordinal": 221,
+   "name": "?AddBookmarkStart@KTxRun@@QAEPAUKTxBookmarkStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1546144
+  },
+  {
+   "ordinal": 222,
+   "name": "?AddBookmarkStart@KTxRun@@QAEXPAUKTxBookmarkStart@@@Z",
+   "rva": 1546320
+  },
+  {
+   "ordinal": 223,
+   "name": "?AddCheckedState@TxSdtCheckBox@@QAEPAUTxSdtCheckBoxSymbol@@XZ",
+   "rva": 1537456
+  },
+  {
+   "ordinal": 224,
+   "name": "?AddCommentRangeEnd@KTxDocumentImporter@@QAEXPAUKTxCommentRangeEnd@@@Z",
+   "rva": 1310784
+  },
+  {
+   "ordinal": 225,
+   "name": "?AddCommentRangeEnd@KTxMathContents@@UAEPAUKTxCommentRangeEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1564768
+  },
+  {
+   "ordinal": 226,
+   "name": "?AddCommentRangeEnd@KTxParagraph@@UAEPAUKTxCommentRangeEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1406976
+  },
+  {
+   "ordinal": 227,
+   "name": "?AddCommentRangeEnd@KTxRun@@QAEXPAUKTxCommentRangeEnd@@@Z",
+   "rva": 1546416
+  },
+  {
+   "ordinal": 228,
+   "name": "?AddCommentRangeStart@KTxDocumentImporter@@QAEXPAUKTxCommentRangeStart@@@Z",
+   "rva": 1310848
+  },
+  {
+   "ordinal": 229,
+   "name": "?AddCommentRangeStart@KTxMathContents@@UAEPAUKTxCommentRangeStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1564912
+  },
+  {
+   "ordinal": 230,
+   "name": "?AddCommentRangeStart@KTxParagraph@@UAEPAUKTxCommentRangeStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1407152
+  },
+  {
+   "ordinal": 231,
+   "name": "?AddCommentRangeStart@KTxRun@@QAEXPAUKTxCommentRangeStart@@@Z",
+   "rva": 1546512
+  },
+  {
+   "ordinal": 232,
+   "name": "?AddCommentReference@KTxDocumentImporter@@QAEXPAUKTxCommentInfo@@PAUKPropertyBag@kso@@@Z",
+   "rva": 1310912
+  },
+  {
+   "ordinal": 233,
+   "name": "?AddCommentReference@KTxRun@@QAEXPAUKTxCommentInfo@@@Z",
+   "rva": 1546608
+  },
+  {
+   "ordinal": 234,
+   "name": "?AddCommonText@KTxRun@@UAEXPA_W@Z",
+   "rva": 1546704
+  },
+  {
+   "ordinal": 235,
+   "name": "?AddCr@KTxRun@@QAEXXZ",
+   "rva": 1546800
+  },
+  {
+   "ordinal": 236,
+   "name": "?AddCustomXmlBegin@KTxRun@@QAEXXZ",
+   "rva": 1546944
+  },
+  {
+   "ordinal": 237,
+   "name": "?AddCustomXmlEnd@KTxRun@@QAEPAUTxCustomXml@@XZ",
+   "rva": 1547088
+  },
+  {
+   "ordinal": 238,
+   "name": "?AddDmlShape@KTxRun@@QAEXPAUWmlDrawing@@@Z",
+   "rva": 1547296
+  },
+  {
+   "ordinal": 239,
+   "name": "?AddDocLockEnd@KTxDocumentImporter@@QAEXPAUKTxDocLockEnd@@@Z",
+   "rva": 1310992
+  },
+  {
+   "ordinal": 240,
+   "name": "?AddDocLockEnd@KTxMathContents@@UAEPAUKTxDocLockEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 38912
+  },
+  {
+   "ordinal": 241,
+   "name": "?AddDocLockEnd@KTxParagraph@@UAEPAUKTxDocLockEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1407328
+  },
+  {
+   "ordinal": 242,
+   "name": "?AddDocLockStart@KTxDocumentImporter@@QAEXPAUKTxDocLockStart@@@Z",
+   "rva": 1311056
+  },
+  {
+   "ordinal": 243,
+   "name": "?AddDocLockStart@KTxMathContents@@UAEPAUKTxDocLockStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 38912
+  },
+  {
+   "ordinal": 244,
+   "name": "?AddDocLockStart@KTxParagraph@@UAEPAUKTxDocLockStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1407504
+  },
+  {
+   "ordinal": 245,
+   "name": "?AddDocShape@KTxRun@@QAEPAVKTxDocShape@@I@Z",
+   "rva": 1547392
+  },
+  {
+   "ordinal": 246,
+   "name": "?AddDocfieldEnd@KTxDocumentImporter@@QAEXPAUKTxDocfieldEnd@@@Z",
+   "rva": 1311120
+  },
+  {
+   "ordinal": 247,
+   "name": "?AddDocfieldEnd@KTxMathContents@@UAEPAUKTxDocfieldEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1565216
+  },
+  {
+   "ordinal": 248,
+   "name": "?AddDocfieldEnd@KTxParagraph@@UAEPAUKTxDocfieldEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1407680
+  },
+  {
+   "ordinal": 249,
+   "name": "?AddDocfieldEnd@KTxRun@@QAEXPAUKTxDocfieldEnd@@@Z",
+   "rva": 1547616
+  },
+  {
+   "ordinal": 250,
+   "name": "?AddDocfieldStart@KTxDocumentImporter@@QAEXPAUKTxDocfieldStart@@@Z",
+   "rva": 1311216
+  },
+  {
+   "ordinal": 251,
+   "name": "?AddDocfieldStart@KTxMathContents@@UAEPAUKTxDocfieldStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1565360
+  },
+  {
+   "ordinal": 252,
+   "name": "?AddDocfieldStart@KTxParagraph@@UAEPAUKTxDocfieldStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1407856
+  },
+  {
+   "ordinal": 253,
+   "name": "?AddDocfieldStart@KTxRun@@QAEXPAUKTxDocfieldStart@@@Z",
+   "rva": 1547712
+  },
+  {
+   "ordinal": 254,
+   "name": "?AddEndColumn@KTxRun@@QAEXXZ",
+   "rva": 1547808
+  },
+  {
+   "ordinal": 255,
+   "name": "?AddEndLine@KTxRun@@QAEXXZ",
+   "rva": 1547952
+  },
+  {
+   "ordinal": 256,
+   "name": "?AddEndPage@KTxRun@@QAEXXZ",
+   "rva": 1548096
+  },
+  {
+   "ordinal": 257,
+   "name": "?AddEndnoteRef@KTxRun@@QAEXXZ",
+   "rva": 1548240
+  },
+  {
+   "ordinal": 258,
+   "name": "?AddEndnoteReference@KTxRun@@QAEXPAUKTxFootEndnote@@@Z",
+   "rva": 1548384
+  },
+  {
+   "ordinal": 259,
+   "name": "?AddExceptionEnd@KTxDocumentImporter@@QAEXPAUKTxExceptionEnd@@@Z",
+   "rva": 1311312
+  },
+  {
+   "ordinal": 260,
+   "name": "?AddExceptionEnd@KTxMathContents@@UAEPAUKTxExceptionEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1565504
+  },
+  {
+   "ordinal": 261,
+   "name": "?AddExceptionEnd@KTxParagraph@@UAEPAUKTxExceptionEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1408032
+  },
+  {
+   "ordinal": 262,
+   "name": "?AddExceptionEnd@KTxRun@@QAEXPAUKTxExceptionEnd@@@Z",
+   "rva": 1548544
+  },
+  {
+   "ordinal": 263,
+   "name": "?AddExceptionStart@KTxDocumentImporter@@QAEXPAUKTxExceptionStart@@@Z",
+   "rva": 1311376
+  },
+  {
+   "ordinal": 264,
+   "name": "?AddExceptionStart@KTxMathContents@@UAEPAUKTxExceptionStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1565648
+  },
+  {
+   "ordinal": 265,
+   "name": "?AddExceptionStart@KTxParagraph@@UAEPAUKTxExceptionStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1408208
+  },
+  {
+   "ordinal": 266,
+   "name": "?AddExceptionStart@KTxRun@@QAEXPAUKTxExceptionStart@@@Z",
+   "rva": 1548640
+  },
+  {
+   "ordinal": 267,
+   "name": "?AddField@KTxDocumentImporter@@QAEIHW4FLT@mso_word@@H@Z",
+   "rva": 1311440
+  },
+  {
+   "ordinal": 268,
+   "name": "?AddFieldBegin@KTxRun@@QAEXXZ",
+   "rva": 1548736
+  },
+  {
+   "ordinal": 269,
+   "name": "?AddFieldEnd@KTxRun@@QAEXXZ",
+   "rva": 1548880
+  },
+  {
+   "ordinal": 270,
+   "name": "?AddFieldSep@KTxRun@@QAEXXZ",
+   "rva": 1549024
+  },
+  {
+   "ordinal": 271,
+   "name": "?AddFootnoteRef@KTxRun@@QAEXXZ",
+   "rva": 1549168
+  },
+  {
+   "ordinal": 272,
+   "name": "?AddFootnoteReference@KTxRun@@QAEXPAUKTxFootEndnote@@@Z",
+   "rva": 1549312
+  },
+  {
+   "ordinal": 273,
+   "name": "?AddHostRun@KTxParagraph@@QAEXPA_W@Z",
+   "rva": 1408384
+  },
+  {
+   "ordinal": 274,
+   "name": "?AddKeyBinding@KTxCommandBar@@QAEPAUTxKeyBinding@@W4TxKeyCategory@@II@Z",
+   "rva": 1526016
+  },
+  {
+   "ordinal": 275,
+   "name": "?AddLSD@KTxStyles@@QAEPAUKTxLSD@@XZ",
+   "rva": 1346384
+  },
+  {
+   "ordinal": 276,
+   "name": "?AddLevel@KTxNumbering@@QAEPAUTxAutoNumLevel@@H@Z",
+   "rva": 1378448
+  },
+  {
+   "ordinal": 277,
+   "name": "?AddLevelOverride@KTxNumbering@@QAEPAUTxAutoNumLevel@@H@Z",
+   "rva": 1378576
+  },
+  {
+   "ordinal": 278,
+   "name": "?AddListItem@TxSdtDropDownList@@QAEPAUTxSdtListItem@@XZ",
+   "rva": 1537536
+  },
+  {
+   "ordinal": 279,
+   "name": "?AddMath@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1565792
+  },
+  {
+   "ordinal": 280,
+   "name": "?AddMath@KTxParagraph@@QAEPAVKTxMath@@XZ",
+   "rva": 1408544
+  },
+  {
+   "ordinal": 281,
+   "name": "?AddMath@KTxRun@@QAEPAVKTxMath@@XZ",
+   "rva": 1549472
+  },
+  {
+   "ordinal": 282,
+   "name": "?AddMathAcc@KTxMathContents@@QAEPAUKTxMathAcc@@XZ",
+   "rva": 1565952
+  },
+  {
+   "ordinal": 283,
+   "name": "?AddMathAcc@KTxRun@@QAEPAUKTxMathAcc@@XZ",
+   "rva": 1549680
+  },
+  {
+   "ordinal": 284,
+   "name": "?AddMathArg@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1566112
+  },
+  {
+   "ordinal": 285,
+   "name": "?AddMathBar@KTxMathContents@@QAEPAUKTxMathBar@@XZ",
+   "rva": 1566272
+  },
+  {
+   "ordinal": 286,
+   "name": "?AddMathBar@KTxRun@@QAEPAUKTxMathBar@@XZ",
+   "rva": 1549904
+  },
+  {
+   "ordinal": 287,
+   "name": "?AddMathBorderBox@KTxMathContents@@QAEPAUKTxMathBorderBox@@XZ",
+   "rva": 1566432
+  },
+  {
+   "ordinal": 288,
+   "name": "?AddMathBorderBox@KTxRun@@QAEPAUKTxMathBorderBox@@XZ",
+   "rva": 1550128
+  },
+  {
+   "ordinal": 289,
+   "name": "?AddMathBox@KTxMathContents@@QAEPAUKTxMathBox@@XZ",
+   "rva": 1566592
+  },
+  {
+   "ordinal": 290,
+   "name": "?AddMathBox@KTxRun@@QAEPAUKTxMathBox@@XZ",
+   "rva": 1550352
+  },
+  {
+   "ordinal": 291,
+   "name": "?AddMathDegree@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1566752
+  },
+  {
+   "ordinal": 292,
+   "name": "?AddMathDelimiter@KTxMathContents@@QAEPAUKTxMathDelimiter@@XZ",
+   "rva": 1566912
+  },
+  {
+   "ordinal": 293,
+   "name": "?AddMathDelimiter@KTxRun@@QAEPAUKTxMathDelimiter@@XZ",
+   "rva": 1550576
+  },
+  {
+   "ordinal": 294,
+   "name": "?AddMathDen@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1567072
+  },
+  {
+   "ordinal": 295,
+   "name": "?AddMathEqArr@KTxMathContents@@QAEPAUKTxMathEqArr@@XZ",
+   "rva": 1567232
+  },
+  {
+   "ordinal": 296,
+   "name": "?AddMathEqArr@KTxRun@@QAEPAUKTxMathEqArr@@XZ",
+   "rva": 1550800
+  },
+  {
+   "ordinal": 297,
+   "name": "?AddMathFName@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1567392
+  },
+  {
+   "ordinal": 298,
+   "name": "?AddMathFraction@KTxMathContents@@QAEPAUKTxMathFraction@@XZ",
+   "rva": 1567552
+  },
+  {
+   "ordinal": 299,
+   "name": "?AddMathFraction@KTxRun@@QAEPAUKTxMathFraction@@XZ",
+   "rva": 1551024
+  },
+  {
+   "ordinal": 300,
+   "name": "?AddMathFunc@KTxMathContents@@QAEPAUKTxMathFunc@@XZ",
+   "rva": 1567712
+  },
+  {
+   "ordinal": 301,
+   "name": "?AddMathFunc@KTxRun@@QAEPAUKTxMathFunc@@XZ",
+   "rva": 1551248
+  },
+  {
+   "ordinal": 302,
+   "name": "?AddMathGroupChar@KTxMathContents@@QAEPAUKTxMathGroupChar@@XZ",
+   "rva": 1567872
+  },
+  {
+   "ordinal": 303,
+   "name": "?AddMathGroupChar@KTxRun@@QAEPAUKTxMathGroupChar@@XZ",
+   "rva": 1551472
+  },
+  {
+   "ordinal": 304,
+   "name": "?AddMathLim@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1568032
+  },
+  {
+   "ordinal": 305,
+   "name": "?AddMathLimLow@KTxMathContents@@QAEPAUKTxMathLimLow@@XZ",
+   "rva": 1568192
+  },
+  {
+   "ordinal": 306,
+   "name": "?AddMathLimLow@KTxRun@@QAEPAUKTxMathLimLow@@XZ",
+   "rva": 1551696
+  },
+  {
+   "ordinal": 307,
+   "name": "?AddMathLimUpp@KTxMathContents@@QAEPAUKTxMathLimUpp@@XZ",
+   "rva": 1568352
+  },
+  {
+   "ordinal": 308,
+   "name": "?AddMathLimUpp@KTxRun@@QAEPAUKTxMathLimUpp@@XZ",
+   "rva": 1551920
+  },
+  {
+   "ordinal": 309,
+   "name": "?AddMathMatrix@KTxMathContents@@QAEPAUKTxMathMatrix@@XZ",
+   "rva": 1568512
+  },
+  {
+   "ordinal": 310,
+   "name": "?AddMathMatrix@KTxRun@@QAEPAUKTxMathMatrix@@XZ",
+   "rva": 1552144
+  },
+  {
+   "ordinal": 311,
+   "name": "?AddMathMatrixRow@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1568672
+  },
+  {
+   "ordinal": 312,
+   "name": "?AddMathNary@KTxMathContents@@QAEPAUKTxMathNary@@XZ",
+   "rva": 1568832
+  },
+  {
+   "ordinal": 313,
+   "name": "?AddMathNary@KTxRun@@QAEPAUKTxMathNary@@XZ",
+   "rva": 1552368
+  },
+  {
+   "ordinal": 314,
+   "name": "?AddMathNum@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1568992
+  },
+  {
+   "ordinal": 315,
+   "name": "?AddMathPara@KTxParagraph@@QAEPAVKTxMathPara@@XZ",
+   "rva": 1408752
+  },
+  {
+   "ordinal": 316,
+   "name": "?AddMathPhantom@KTxMathContents@@QAEPAUKTxMathPhantom@@XZ",
+   "rva": 1569152
+  },
+  {
+   "ordinal": 317,
+   "name": "?AddMathPhantom@KTxRun@@QAEPAUKTxMathPhantom@@XZ",
+   "rva": 1552592
+  },
+  {
+   "ordinal": 318,
+   "name": "?AddMathRad@KTxMathContents@@QAEPAUKTxMathRadical@@XZ",
+   "rva": 1569312
+  },
+  {
+   "ordinal": 319,
+   "name": "?AddMathRad@KTxRun@@QAEPAUKTxMathRadical@@XZ",
+   "rva": 1552816
+  },
+  {
+   "ordinal": 320,
+   "name": "?AddMathRun@KTxRun@@QAEPAV1@XZ",
+   "rva": 1553040
+  },
+  {
+   "ordinal": 321,
+   "name": "?AddMathScrPre@KTxMathContents@@QAEPAUKTxMathScrPre@@XZ",
+   "rva": 1569472
+  },
+  {
+   "ordinal": 322,
+   "name": "?AddMathScrPre@KTxRun@@QAEPAUKTxMathScrPre@@XZ",
+   "rva": 1553264
+  },
+  {
+   "ordinal": 323,
+   "name": "?AddMathScrSub@KTxMathContents@@QAEPAUKTxMathScrSub@@XZ",
+   "rva": 1569632
+  },
+  {
+   "ordinal": 324,
+   "name": "?AddMathScrSub@KTxRun@@QAEPAUKTxMathScrSub@@XZ",
+   "rva": 1553488
+  },
+  {
+   "ordinal": 325,
+   "name": "?AddMathScrSubSup@KTxMathContents@@QAEPAUKTxMathScrSubSup@@XZ",
+   "rva": 1569792
+  },
+  {
+   "ordinal": 326,
+   "name": "?AddMathScrSubSup@KTxRun@@QAEPAUKTxMathScrSubSup@@XZ",
+   "rva": 1553712
+  },
+  {
+   "ordinal": 327,
+   "name": "?AddMathScrSup@KTxMathContents@@QAEPAUKTxMathScrSup@@XZ",
+   "rva": 1569952
+  },
+  {
+   "ordinal": 328,
+   "name": "?AddMathScrSup@KTxRun@@QAEPAUKTxMathScrSup@@XZ",
+   "rva": 1553936
+  },
+  {
+   "ordinal": 329,
+   "name": "?AddMathSub@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1570112
+  },
+  {
+   "ordinal": 330,
+   "name": "?AddMathSup@KTxMathContents@@QAEPAVKTxMath@@XZ",
+   "rva": 1570272
+  },
+  {
+   "ordinal": 331,
+   "name": "?AddNewDmlShape@KTxRun@@QAEPAUWmlDrawing@@XZ",
+   "rva": 1554160
+  },
+  {
+   "ordinal": 332,
+   "name": "?AddNewVmlShape@KTxRun@@QAEPAVKVmlPicture@vml@@XZ",
+   "rva": 1554368
+  },
+  {
+   "ordinal": 333,
+   "name": "?AddNoBreakHyphen@KTxRun@@QAEXXZ",
+   "rva": 1554576
+  },
+  {
+   "ordinal": 334,
+   "name": "?AddPTab@KTxRun@@QAEXPAUTxPTab@@@Z",
+   "rva": 1554720
+  },
+  {
+   "ordinal": 335,
+   "name": "?AddParaStyle@KTxStyles@@QAEPAVKTxParaStyle@@XZ",
+   "rva": 1346496
+  },
+  {
+   "ordinal": 336,
+   "name": "?AddParagraph@KTxRun@@QAEPAVKTxParagraph@@XZ",
+   "rva": 1554928
+  },
+  {
+   "ordinal": 337,
+   "name": "?AddParagraphEnd@KTxRun@@QAEXXZ",
+   "rva": 1555136
+  },
+  {
+   "ordinal": 338,
+   "name": "?AddReservedFont@KTxFonts@@QAEXW4KsoReservedFont@@ABVWStr@@@Z",
+   "rva": 1401408
+  },
+  {
+   "ordinal": 339,
+   "name": "?AddReservedFont@KTxFonts@@QAEXW4KsoReservedFont@@J@Z",
+   "rva": 1401664
+  },
+  {
+   "ordinal": 340,
+   "name": "?AddRun@KTxMathContents@@UAEPAVKTxRun@@XZ",
+   "rva": 1570432
+  },
+  {
+   "ordinal": 341,
+   "name": "?AddRun@KTxParagraph@@UAEPAVKTxRun@@XZ",
+   "rva": 1408960
+  },
+  {
+   "ordinal": 342,
+   "name": "?AddRunStyle@KTxStyles@@QAEPAVKTxRunStyle@@XZ",
+   "rva": 1346592
+  },
+  {
+   "ordinal": 343,
+   "name": "?AddSdtBegin@KTxRun@@QAEXW4TxSdtType@@@Z",
+   "rva": 1555280
+  },
+  {
+   "ordinal": 344,
+   "name": "?AddSdtEnd@KTxRun@@QAEPAUTxSdt@@W4TxSdtType@@@Z",
+   "rva": 1555440
+  },
+  {
+   "ordinal": 345,
+   "name": "?AddSdtRevEnd@KTxDocumentImporter@@QAEXPAUKTxSdtRevEnd@@@Z",
+   "rva": 1311648
+  },
+  {
+   "ordinal": 346,
+   "name": "?AddSdtRevEnd@KTxMathContents@@UAEPAUKTxSdtRevEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1570592
+  },
+  {
+   "ordinal": 347,
+   "name": "?AddSdtRevEnd@KTxParagraph@@UAEPAUKTxSdtRevEnd@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1409168
+  },
+  {
+   "ordinal": 348,
+   "name": "?AddSdtRevStart@KTxDocumentImporter@@QAEXPAUKTxSdtRevStart@@@Z",
+   "rva": 1311760
+  },
+  {
+   "ordinal": 349,
+   "name": "?AddSdtRevStart@KTxMathContents@@UAEPAUKTxSdtRevStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1570736
+  },
+  {
+   "ordinal": 350,
+   "name": "?AddSdtRevStart@KTxParagraph@@UAEPAUKTxSdtRevStart@@PAVKTxDocumentImporter@@@Z",
+   "rva": 1409344
+  },
+  {
+   "ordinal": 351,
+   "name": "?AddSection@KTxRun@@QAEPAVKTxSection@@XZ",
+   "rva": 1555664
+  },
+  {
+   "ordinal": 352,
+   "name": "?AddSmartTagEnd@KTxDocumentImporter@@QAEXPAUKTxSmartTagEnd@@@Z",
+   "rva": 1311872
+  },
+  {
+   "ordinal": 353,
+   "name": "?AddSmartTagEnd@KTxMathContents@@QAEXPAUKTxSmartTagStart@@@Z",
+   "rva": 1570880
+  },
+  {
+   "ordinal": 354,
+   "name": "?AddSmartTagStart@KTxDocumentImporter@@QAEXPAUKTxSmartTagStart@@@Z",
+   "rva": 1312048
+  },
+  {
+   "ordinal": 355,
+   "name": "?AddSmartTagStart@KTxMathContents@@QAEPAUKTxSmartTagStart@@XZ",
+   "rva": 1571040
+  },
+  {
+   "ordinal": 356,
+   "name": "?AddSoftHyphen@KTxRun@@QAEXXZ",
+   "rva": 1555872
+  },
+  {
+   "ordinal": 357,
+   "name": "?AddSubText@KTxRun@@QAEXHH@Z",
+   "rva": 1556016
+  },
+  {
+   "ordinal": 358,
+   "name": "?AddSymbol@KTxRun@@QAEXPBUTxSymbol@@@Z",
+   "rva": 1556224
+  },
+  {
+   "ordinal": 359,
+   "name": "?AddTab@KTxRun@@QAEXXZ",
+   "rva": 1556432
+  },
+  {
+   "ordinal": 360,
+   "name": "?AddTabStops@KTxParaStyle@@QAEPAUTabStops@wpsimporter@@XZ",
+   "rva": 1346752
+  },
+  {
+   "ordinal": 361,
+   "name": "?AddTableStyle@KTxStyles@@QAEPAVKTxTableStyle@@XZ",
+   "rva": 1346880
+  },
+  {
+   "ordinal": 362,
+   "name": "?AddUnCheckedState@TxSdtCheckBox@@QAEPAUTxSdtCheckBoxSymbol@@XZ",
+   "rva": 1537632
+  },
+  {
+   "ordinal": 363,
+   "name": "?AddUofEndnoteReference@KTxRun@@QAEXPAUKTxUofFootEndnote@@@Z",
+   "rva": 1556576
+  },
+  {
+   "ordinal": 364,
+   "name": "?AddUofFootnoteReference@KTxRun@@QAEXPAUKTxUofFootEndnote@@@Z",
+   "rva": 1556736
+  },
+  {
+   "ordinal": 365,
+   "name": "?AddVmlShape@KTxRun@@QAEXPAVKVmlPicture@vml@@@Z",
+   "rva": 1556896
+  },
+  {
+   "ordinal": 366,
+   "name": "?AddWrapper@KTxCommandBar@@QAEPAUtagCTBWRAPPER@tbdoc@@XZ",
+   "rva": 1526160
+  },
+  {
+   "ordinal": 367,
+   "name": "?AddZeroSpace@KTxRun@@QAEXXZ",
+   "rva": 1556992
+  },
+  {
+   "ordinal": 368,
+   "name": "?AttachDefChpx@KTxStyles@@QAEXPAUKPropertyBag@kso@@@Z",
+   "rva": 1347040
+  },
+  {
+   "ordinal": 369,
+   "name": "?AttachDefPapx@KTxStyles@@QAEXPAUKPropertyBag@kso@@@Z",
+   "rva": 1347072
+  },
+  {
+   "ordinal": 370,
+   "name": "?AttachMathContentItem@KTxMathContents@@QAEXPAVKTxMathContentItem@@@Z",
+   "rva": 1571200
+  },
+  {
+   "ordinal": 371,
+   "name": "?AttachSdtEnd@KTxRun@@QAEXPAUTxSdt@@@Z",
+   "rva": 1557136
+  },
+  {
+   "ordinal": 372,
+   "name": "?BeginChartTemplateImport@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1312224
+  },
+  {
+   "ordinal": 373,
+   "name": "?BeginContentAtom@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1312416
+  },
+  {
+   "ordinal": 374,
+   "name": "?BeginGvmlPaste@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1312448
+  },
+  {
+   "ordinal": 375,
+   "name": "?BeginImport@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1312608
+  },
+  {
+   "ordinal": 376,
+   "name": "?BeginMetroImport@KTxDocumentImporter@@QAEJXZ",
+   "rva": 1313248
+  },
+  {
+   "ordinal": 377,
+   "name": "?BlockView@KTxDocumentImporter@@QAEXH@Z",
+   "rva": 1313440
+  },
+  {
+   "ordinal": 378,
+   "name": "?BreakPartTimeImport@KTxDocumentImporter@@QAEJXZ",
+   "rva": 1313472
+  },
+  {
+   "ordinal": 379,
+   "name": "?CachePerson@KTxDocumentImporter@@QAEXPB_W00@Z",
+   "rva": 1313504
+  },
+  {
+   "ordinal": 380,
+   "name": "?CheckStyleConflictById@KTxPropertyHelper@@SAHPAVKTxDocumentImporter@@ABVWStr@@@Z",
+   "rva": 1283456
+  },
+  {
+   "ordinal": 381,
+   "name": "?ClearContents@KTxParagraph@@QAEXXZ",
+   "rva": 1409520
+  },
+  {
+   "ordinal": 382,
+   "name": "?ClearLevels@KTxNumbering@@QAEXXZ",
+   "rva": 1378816
+  },
+  {
+   "ordinal": 383,
+   "name": "?ClearProps@KTxParagraph@@QAEXXZ",
+   "rva": 1410016
+  },
+  {
+   "ordinal": 384,
+   "name": "?Close@KTxDocumentImporter@@UAEXXZ",
+   "rva": 1313712
+  },
+  {
+   "ordinal": 385,
+   "name": "?CopyProp@KTxRun@@QAEXAAVKPropertyBagRef@kso@@AAH1@Z",
+   "rva": 1557232
+  },
+  {
+   "ordinal": 386,
+   "name": "?Count@KTxStyles@@QAEIXZ",
+   "rva": 1214576
+  },
+  {
+   "ordinal": 387,
+   "name": "?Date@KValueConvert@@SANABVWStr@@@Z",
+   "rva": 1675472
+  },
+  {
+   "ordinal": 388,
+   "name": "?Decimal@KValueConvert@@SAHABVWStr@@@Z",
+   "rva": 1675760
+  },
+  {
+   "ordinal": 389,
+   "name": "?DelBookmarkEnd@KTxDocumentImporter@@QAEXPAPAUKTxBookmarkEnd@@@Z",
+   "rva": 1313840
+  },
+  {
+   "ordinal": 390,
+   "name": "?DelBookmarkStart@KTxDocumentImporter@@QAEXPAPAUKTxBookmarkStart@@@Z",
+   "rva": 1313856
+  },
+  {
+   "ordinal": 391,
+   "name": "?DelCommentRangeEnd@KTxDocumentImporter@@QAEXPAPAUKTxCommentRangeEnd@@@Z",
+   "rva": 1313872
+  },
+  {
+   "ordinal": 392,
+   "name": "?DelCommentRangeStart@KTxDocumentImporter@@QAEXPAPAUKTxCommentRangeStart@@@Z",
+   "rva": 1313888
+  },
+  {
+   "ordinal": 393,
+   "name": "?DelDocLockEnd@KTxDocumentImporter@@QAEXPAPAUKTxDocLockEnd@@@Z",
+   "rva": 1313904
+  },
+  {
+   "ordinal": 394,
+   "name": "?DelDocLockStart@KTxDocumentImporter@@QAEXPAPAUKTxDocLockStart@@@Z",
+   "rva": 1313920
+  },
+  {
+   "ordinal": 395,
+   "name": "?DelDocfieldEnd@KTxDocumentImporter@@QAEXPAPAUKTxDocfieldEnd@@@Z",
+   "rva": 1313936
+  },
+  {
+   "ordinal": 396,
+   "name": "?DelDocfieldStart@KTxDocumentImporter@@QAEXPAPAUKTxDocfieldStart@@@Z",
+   "rva": 1313952
+  },
+  {
+   "ordinal": 397,
+   "name": "?DelExceptionEnd@KTxDocumentImporter@@QAEXPAPAUKTxExceptionEnd@@@Z",
+   "rva": 1313968
+  },
+  {
+   "ordinal": 398,
+   "name": "?DelExceptionStart@KTxDocumentImporter@@QAEXPAPAUKTxExceptionStart@@@Z",
+   "rva": 1313984
+  },
+  {
+   "ordinal": 399,
+   "name": "?DelSdtRevEnd@KTxDocumentImporter@@QAEXPAPAUKTxSdtRevEnd@@@Z",
+   "rva": 1314000
+  },
+  {
+   "ordinal": 400,
+   "name": "?DelSdtRevStart@KTxDocumentImporter@@QAEXPAPAUKTxSdtRevStart@@@Z",
+   "rva": 1314048
+  },
+  {
+   "ordinal": 401,
+   "name": "?DetachMathContentItem@KTxMathContents@@QAEPAVKTxMathContentItem@@I@Z",
+   "rva": 1571248
+  },
+  {
+   "ordinal": 402,
+   "name": "?DifParaPropFromHistory@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@AAPAUKPropertyBag@kso@@PAU34@@Z",
+   "rva": 1266384
+  },
+  {
+   "ordinal": 403,
+   "name": "?DifRowPropFromHistory@KTxPropertyHelper@@SAXAAPAUKPropertyBag@kso@@PAU23@@Z",
+   "rva": 1268688
+  },
+  {
+   "ordinal": 404,
+   "name": "?DifRunPropFromHistory@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@AAPAU34@1@Z",
+   "rva": 1269376
+  },
+  {
+   "ordinal": 405,
+   "name": "?DisablePartTimeImport@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1314096
+  },
+  {
+   "ordinal": 406,
+   "name": "?Double@KValueConvert@@SANABVWStr@@@Z",
+   "rva": 1675808
+  },
+  {
+   "ordinal": 407,
+   "name": "?Empty@TabStops@wpsimporter@@QAEHXZ",
+   "rva": 1426544
+  },
+  {
+   "ordinal": 408,
+   "name": "?EnablePartTimeImportFeature@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1314112
+  },
+  {
+   "ordinal": 409,
+   "name": "?EnablePartTimeImportOldFeature@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1314128
+  },
+  {
+   "ordinal": 410,
+   "name": "?EndChartTemplateImport@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1314176
+  },
+  {
+   "ordinal": 411,
+   "name": "?EndContentAtom@KTxDocumentImporter@@QAEXHH@Z",
+   "rva": 1314352
+  },
+  {
+   "ordinal": 412,
+   "name": "?EndGvmlPaste@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1314384
+  },
+  {
+   "ordinal": 413,
+   "name": "?EndImport@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1314512
+  },
+  {
+   "ordinal": 414,
+   "name": "?EndMetroImport@KTxDocumentImporter@@QAEJXZ",
+   "rva": 1315296
+  },
+  {
+   "ordinal": 415,
+   "name": "?EnterCell@KTxDocumentImporter@@QAEXPAUKPropertyBag@kso@@@Z",
+   "rva": 1315472
+  },
+  {
+   "ordinal": 416,
+   "name": "?EnterDocument@KTxDocumentImporter@@QAEXW4TxSubdocType@@H@Z",
+   "rva": 1315552
+  },
+  {
+   "ordinal": 417,
+   "name": "?EnterRow@KTxDocumentImporter@@QAEXPAUKPropertyBag@kso@@@Z",
+   "rva": 1315888
+  },
+  {
+   "ordinal": 418,
+   "name": "?EnterTable@KTxDocumentImporter@@QAEXPAUKPropertyBag@kso@@@Z",
+   "rva": 1315968
+  },
+  {
+   "ordinal": 419,
+   "name": "?EnterTextFrameForTable@KTxDocumentImporter@@QAEXPAUKPropertyBag@kso@@@Z",
+   "rva": 1316048
+  },
+  {
+   "ordinal": 420,
+   "name": "?Get@KTxStyles@@QAEPAVKTxStyle@@I@Z",
+   "rva": 1347296
+  },
+  {
+   "ordinal": 421,
+   "name": "?GetAddTabsMap@TabStops@wpsimporter@@QAEAAV?$map@HUtagTabStopDescripter@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUtagTabStopDescripter@@@std@@@3@@std@@XZ",
+   "rva": 1426592
+  },
+  {
+   "ordinal": 422,
+   "name": "?GetAddTabsMapPtr@TabStops@wpsimporter@@QAEPAV?$map@HUtagTabStopDescripter@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUtagTabStopDescripter@@@std@@@3@@std@@XZ",
+   "rva": 847888
+  },
+  {
+   "ordinal": 423,
+   "name": "?GetChartHost@KTxDocumentImporter@@QAEPAVKCTChartHost@@XZ",
+   "rva": 1316208
+  },
+  {
+   "ordinal": 424,
+   "name": "?GetCompatibilityMode@KTxDocumentImporter@@QAEJXZ",
+   "rva": 1316224
+  },
+  {
+   "ordinal": 425,
+   "name": "?GetCoreDocument@KTxDocumentImporter@@QAEPAUIKWpsDocument@@XZ",
+   "rva": 1316272
+  },
+  {
+   "ordinal": 426,
+   "name": "?GetCoreFontTable@KTxDocumentImporter@@QAEPAUIKFontTableEx@@XZ",
+   "rva": 1316288
+  },
+  {
+   "ordinal": 427,
+   "name": "?GetCurSubDocType@KTxDocumentImporter@@QAE?AW4TxSubdocType@@XZ",
+   "rva": 1316400
+  },
+  {
+   "ordinal": 428,
+   "name": "?GetCustomSdtDataHelper@KTxDocumentImporter@@UAEPAUIKCustomSdtDataHelper@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 429,
+   "name": "?GetDefChpx@KTxStyles@@QAEPAUKPropertyBag@kso@@XZ",
+   "rva": 938464
+  },
+  {
+   "ordinal": 430,
+   "name": "?GetDefPapx@KTxStyles@@QAEPAUKPropertyBag@kso@@XZ",
+   "rva": 938480
+  },
+  {
+   "ordinal": 431,
+   "name": "?GetDelTabsMap@TabStops@wpsimporter@@QAEAAV?$map@HUtagTabStopDescripter@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUtagTabStopDescripter@@@std@@@3@@std@@XZ",
+   "rva": 1426928
+  },
+  {
+   "ordinal": 432,
+   "name": "?GetDelTabsMapPtr@TabStops@wpsimporter@@QAEPAV?$map@HUtagTabStopDescripter@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUtagTabStopDescripter@@@std@@@3@@std@@XZ",
+   "rva": 833664
+  },
+  {
+   "ordinal": 433,
+   "name": "?GetDrawingHelper@KTxDocumentImporter@@UAEPAUIKDrawingHelper@drawing@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 434,
+   "name": "?GetDrawingImporter@KTxDocumentImporter@@QAEPAUIKTxDrawingImporter@@XZ",
+   "rva": 1316464
+  },
+  {
+   "ordinal": 435,
+   "name": "?GetFitTextCollector@KTxDocumentImporter@@QAEPAVKFitTextCollector@@_N@Z",
+   "rva": 1316480
+  },
+  {
+   "ordinal": 436,
+   "name": "?GetFontIdByFontIndex@KTxPropertyHelper@@SAIPAVKTxDocumentImporter@@H@Z",
+   "rva": 1284912
+  },
+  {
+   "ordinal": 437,
+   "name": "?GetFontIdByName@KTxPropertyHelper@@SAIPAVKTxDocumentImporter@@ABVWStr@@@Z",
+   "rva": 1284944
+  },
+  {
+   "ordinal": 438,
+   "name": "?GetGlossaryImportDocument@KTxDocumentImporter@@IAEJPAPAUIKTxImportDocument@@@Z",
+   "rva": 1316656
+  },
+  {
+   "ordinal": 439,
+   "name": "?GetHistPropSelf@KTxPropertyHelper@@SAIPAUKPropertyBag@kso@@K@Z",
+   "rva": 1285008
+  },
+  {
+   "ordinal": 440,
+   "name": "?GetIOProgressPercent@KTxDocumentImporter@@QAEIXZ",
+   "rva": 1316896
+  },
+  {
+   "ordinal": 441,
+   "name": "?GetKeyBindings@KTxCommandBar@@QAEAAV?$vector@PAUTxKeyBinding@@V?$allocator@PAUTxKeyBinding@@@std@@@std@@XZ",
+   "rva": 1388304
+  },
+  {
+   "ordinal": 442,
+   "name": "?GetLSDByIndex@KTxStyles@@QAEPAUKTxLSD@@I@Z",
+   "rva": 1347376
+  },
+  {
+   "ordinal": 443,
+   "name": "?GetLSDBySti@KTxStyles@@QAEPAUKTxLSD@@I@Z",
+   "rva": 1347424
+  },
+  {
+   "ordinal": 444,
+   "name": "?GetLevel@KTxNumbering@@QAEPAUTxAutoNumLevel@@H@Z",
+   "rva": 1378960
+  },
+  {
+   "ordinal": 445,
+   "name": "?GetLimitAreaDataHelper@KTxDocumentImporter@@UAEPAUIKLimitAreaDataHelper@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 446,
+   "name": "?GetOfficialTableDefCellVertMargin@KTxDocumentImporter@@QAEJXZ",
+   "rva": 1316928
+  },
+  {
+   "ordinal": 447,
+   "name": "?GetParaProp@KTxPropertyHelper@@SAIPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@KPAH@Z",
+   "rva": 1285200
+  },
+  {
+   "ordinal": 448,
+   "name": "?GetParaPropFromAutoNum@KTxPropertyHelper@@SAPBIPAUKPropertyBag@kso@@K@Z",
+   "rva": 1285552
+  },
+  {
+   "ordinal": 449,
+   "name": "?GetParaPropFromParaDefault@KTxPropertyHelper@@SAPBIPAVKTxDocumentImporter@@K@Z",
+   "rva": 1285712
+  },
+  {
+   "ordinal": 450,
+   "name": "?GetParaPropPtr@KTxPropertyHelper@@SAPBIPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@K@Z",
+   "rva": 1285792
+  },
+  {
+   "ordinal": 451,
+   "name": "?GetPartTimeImportContext@KTxDocumentImporter@@QAEPAVKTxPartTimeImportContext@@XZ",
+   "rva": 1317072
+  },
+  {
+   "ordinal": 452,
+   "name": "?GetPartTimeImportHelper@KTxDocumentImporter@@QAEPAUIKWpsPartTimeImportHelper@@XZ",
+   "rva": 1317088
+  },
+  {
+   "ordinal": 453,
+   "name": "?GetPropFromBaseStyle@KTxPropertyHelper@@SAPBIPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@K@Z",
+   "rva": 1285952
+  },
+  {
+   "ordinal": 454,
+   "name": "?GetPropSelf@KTxPropertyHelper@@SAIPAUKPropertyBag@kso@@K@Z",
+   "rva": 1286016
+  },
+  {
+   "ordinal": 455,
+   "name": "?GetRenderUppderBound@KTxDocumentImporter@@QAEIXZ",
+   "rva": 1317104
+  },
+  {
+   "ordinal": 456,
+   "name": "?GetRunPropFromParaStyle@KTxPropertyHelper@@SAPBIPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@K@Z",
+   "rva": 1286080
+  },
+  {
+   "ordinal": 457,
+   "name": "?GetRunPropFromParaStyle@KTxToggleHandle@@QAEPBIPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@K@Z",
+   "rva": 1278672
+  },
+  {
+   "ordinal": 458,
+   "name": "?GetRunPropFromRunDefault@KTxPropertyHelper@@SAPBIPAVKTxDocumentImporter@@K@Z",
+   "rva": 1286608
+  },
+  {
+   "ordinal": 459,
+   "name": "?GetRunPropFromRunStyleAndRunDefault@KTxPropertyHelper@@SAPBIPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@KAAH@Z",
+   "rva": 1286688
+  },
+  {
+   "ordinal": 460,
+   "name": "?GetRunType@KTxRun@@UBE?AW4TxRunType@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 461,
+   "name": "?GetSdtExtensionHelper@KTxDocumentImporter@@UAEPAUIKSdtExtensionHelper@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 462,
+   "name": "?GetSourceDocTheme@KTxDocumentImporter@@QAEPAUITheme@@XZ",
+   "rva": 1317152
+  },
+  {
+   "ordinal": 463,
+   "name": "?GetSourceDocThemeAgent@KTxDocumentImporter@@QAEPAUIThemeAgent@drawing@@XZ",
+   "rva": 505040
+  },
+  {
+   "ordinal": 464,
+   "name": "?GetStyleById@KTxStyles@@QAEPAVKTxStyle@@ABVWStr@@@Z",
+   "rva": 1347776
+  },
+  {
+   "ordinal": 465,
+   "name": "?GetStyleConflictState@KTxPropertyHelper@@SAHPAVKTxDocumentImporter@@@Z",
+   "rva": 1286784
+  },
+  {
+   "ordinal": 466,
+   "name": "?GetTabStopsFromOriginalStyle@KTxTabStopsHelper@@SAXPAVKTxDocumentImporter@@ABVWStr@@PAUTxStyleTabStops@@@Z",
+   "rva": 1427152
+  },
+  {
+   "ordinal": 467,
+   "name": "?GetTheme@KTxDocumentImporter@@QAEPAUITheme@@XZ",
+   "rva": 1317168
+  },
+  {
+   "ordinal": 468,
+   "name": "?GetThemeAgent@KTxDocumentImporter@@QAEPAUIThemeAgent@drawing@@XZ",
+   "rva": 1317200
+  },
+  {
+   "ordinal": 469,
+   "name": "?GetThemeFontId@KTxPropertyHelper@@SAIPAVKTxDocumentImporter@@J@Z",
+   "rva": 1286816
+  },
+  {
+   "ordinal": 470,
+   "name": "?GetToggleValueInTableStyle@KTxToggleHandle@@UAEHHAAH@Z",
+   "rva": 1202080
+  },
+  {
+   "ordinal": 471,
+   "name": "?GetType@KTxMathContents@@UAE?AW4KTxPeripheralType@@XZ",
+   "rva": 658832
+  },
+  {
+   "ordinal": 472,
+   "name": "?GetType@KTxParagraph@@UAE?AW4KTxPeripheralType@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 473,
+   "name": "?GetWrapper@KTxCommandBar@@QAEPAUtagCTBWRAPPER@tbdoc@@XZ",
+   "rva": 847888
+  },
+  {
+   "ordinal": 474,
+   "name": "?HandleToggleProps@KTxToggleHandle@@UAEXPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@AAPAU34@@Z",
+   "rva": 1279344
+  },
+  {
+   "ordinal": 475,
+   "name": "?HasDmlLinkTextBx@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1317216
+  },
+  {
+   "ordinal": 476,
+   "name": "?ImportAltChunkStream@KTxDocumentImporter@@QAEXPAUIStream@@@Z",
+   "rva": 1317248
+  },
+  {
+   "ordinal": 477,
+   "name": "?ImportAssocProperty@KTxDocumentImporter@@QAEXIQB_W@Z",
+   "rva": 1317392
+  },
+  {
+   "ordinal": 478,
+   "name": "?ImportCommandBar@KTxDocumentImporter@@QAEXPAVKTxCommandBar@@@Z",
+   "rva": 1317536
+  },
+  {
+   "ordinal": 479,
+   "name": "?ImportCustomRibbonImage@KTxDocumentImporter@@QAEXABVWStr@@PAUIStream@@@Z",
+   "rva": 1317664
+  },
+  {
+   "ordinal": 480,
+   "name": "?ImportCustomRibbonPart@KTxDocumentImporter@@QAEXPAUIStream@@H@Z",
+   "rva": 1317712
+  },
+  {
+   "ordinal": 481,
+   "name": "?ImportCustomXmlPart@KTxDocumentImporter@@QAEXPAUIStream@@ABVWStr@@@Z",
+   "rva": 1317760
+  },
+  {
+   "ordinal": 482,
+   "name": "?ImportCustomXmlSchema@KTxDocumentImporter@@QAEXPB_W@Z",
+   "rva": 1317808
+  },
+  {
+   "ordinal": 483,
+   "name": "?ImportDocVar@KTxDocumentImporter@@QAEXPA_W0@Z",
+   "rva": 1318608
+  },
+  {
+   "ordinal": 484,
+   "name": "?ImportDocpart@KTxDocumentImporter@@QAEXPAUKWpsDocpartData@@@Z",
+   "rva": 1318752
+  },
+  {
+   "ordinal": 485,
+   "name": "?ImportDocumentDatas@KTxDocumentImporter@@UAEJPBUtagFILTERMEDIUM@@@Z",
+   "rva": 1319552
+  },
+  {
+   "ordinal": 486,
+   "name": "?ImportEmbedFontForDoc@KTxDocumentImporter@@QAEXPAXPAVks_wstring@kbase@@@Z",
+   "rva": 1319568
+  },
+  {
+   "ordinal": 487,
+   "name": "?ImportEmbedFontForOOXML@KTxDocumentImporter@@QAEXPAUIStream@@ABVWStr@@1@Z",
+   "rva": 1319712
+  },
+  {
+   "ordinal": 488,
+   "name": "?ImportEmbedTTFFont@KTxDocumentImporter@@QAEXPAUIStream@@ABVWStr@@@Z",
+   "rva": 1319856
+  },
+  {
+   "ordinal": 489,
+   "name": "?ImportEndnoteBody@KTxDocumentImporter@@UAEXPAUKTxFootEndnote@@@Z",
+   "rva": 41872
+  },
+  {
+   "ordinal": 490,
+   "name": "?ImportEndnoteBodyForUof@KTxDocumentImporter@@QAEXPAUKTxUofFootEndnote@@@Z",
+   "rva": 1320000
+  },
+  {
+   "ordinal": 491,
+   "name": "?ImportFont@KTxDocumentImporter@@QAEIHPAUTxFontFamilyName@@@Z",
+   "rva": 1320016
+  },
+  {
+   "ordinal": 492,
+   "name": "?ImportFonts@KTxDocumentImporter@@QAEXPAVKTxFonts@@@Z",
+   "rva": 1320048
+  },
+  {
+   "ordinal": 493,
+   "name": "?ImportFootnoteBody@KTxDocumentImporter@@UAEXPAUKTxFootEndnote@@@Z",
+   "rva": 41872
+  },
+  {
+   "ordinal": 494,
+   "name": "?ImportFootnoteBodyForUof@KTxDocumentImporter@@QAEXPAUKTxUofFootEndnote@@@Z",
+   "rva": 1320064
+  },
+  {
+   "ordinal": 495,
+   "name": "?ImportJdeData@KTxDocumentImporter@@QAEXPAUIStream@@@Z",
+   "rva": 1320080
+  },
+  {
+   "ordinal": 496,
+   "name": "?ImportMacroName@KTxDocumentImporter@@QAEXPA_WI@Z",
+   "rva": 1320448
+  },
+  {
+   "ordinal": 497,
+   "name": "?ImportMeta@KTxDocumentImporter@@QAEXPAVKAttributes@@0@Z",
+   "rva": 1320480
+  },
+  {
+   "ordinal": 498,
+   "name": "?ImportMetroBlob@KTxDocumentImporter@@QAEJPAUIKShape@@PAUWmlDrawing@@PAUtagRECT@@@Z",
+   "rva": 1320864
+  },
+  {
+   "ordinal": 499,
+   "name": "?ImportParagraph@KTxDocumentImporter@@QAEXPAVKTxParagraph@@@Z",
+   "rva": 1321008
+  },
+  {
+   "ordinal": 500,
+   "name": "?ImportProtectedInfo@KTxDocumentImporter@@QAEXPBUKTxProtectedInfo@@@Z",
+   "rva": 1321136
+  },
+  {
+   "ordinal": 501,
+   "name": "?ImportRsids@KTxDocumentImporter@@QAEXIH@Z",
+   "rva": 1321264
+  },
+  {
+   "ordinal": 502,
+   "name": "?ImportSection@KTxDocumentImporter@@QAEXPAVKTxSection@@@Z",
+   "rva": 1321424
+  },
+  {
+   "ordinal": 503,
+   "name": "?ImportSelectionInfo@KTxDocumentImporter@@QAEXPAUKTxSelectionInfo@@@Z",
+   "rva": 1321648
+  },
+  {
+   "ordinal": 504,
+   "name": "?ImportSetting@KTxDocumentImporter@@QAEXII@Z",
+   "rva": 1321776
+  },
+  {
+   "ordinal": 505,
+   "name": "?ImportStyles@KTxDocumentImporter@@QAEXPAVKTxStyles@@@Z",
+   "rva": 1321920
+  },
+  {
+   "ordinal": 506,
+   "name": "?ImportThemeFontLang@KTxDocumentImporter@@QAEXABVKWpsThemeFontLang@@@Z",
+   "rva": 1322128
+  },
+  {
+   "ordinal": 507,
+   "name": "?ImportTxbxContent@KTxDocumentImporter@@UAEXPAUIWpsTxbxContent@@@Z",
+   "rva": 41872
+  },
+  {
+   "ordinal": 508,
+   "name": "?ImportUser@KTxDocumentImporter@@QAEIPB_W0I@Z",
+   "rva": 1322224
+  },
+  {
+   "ordinal": 509,
+   "name": "?ImportVBAObject@KTxDocumentImporter@@QAEXPAUIStorage@@@Z",
+   "rva": 1322864
+  },
+  {
+   "ordinal": 510,
+   "name": "?ImportWriteProtectedInfo@KTxDocumentImporter@@QAEJPAUKTxWriteProtectedInfo@@@Z",
+   "rva": 1323264
+  },
+  {
+   "ordinal": 511,
+   "name": "?IsAppendIgnoreStyle@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324096
+  },
+  {
+   "ordinal": 512,
+   "name": "?IsCoverStylesOnly@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324112
+  },
+  {
+   "ordinal": 513,
+   "name": "?IsEnablePartTimeImport@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324128
+  },
+  {
+   "ordinal": 514,
+   "name": "?IsEqualSourceTheme@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324160
+  },
+  {
+   "ordinal": 515,
+   "name": "?IsFormatBrush@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324208
+  },
+  {
+   "ordinal": 516,
+   "name": "?IsIOBreak@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324224
+  },
+  {
+   "ordinal": 517,
+   "name": "?IsIgnoreCommandBar@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324288
+  },
+  {
+   "ordinal": 518,
+   "name": "?IsIgnoreDefFrameBrd@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324304
+  },
+  {
+   "ordinal": 519,
+   "name": "?IsIgnoreFrameProp@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324496
+  },
+  {
+   "ordinal": 520,
+   "name": "?IsInPartTimeImport@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324640
+  },
+  {
+   "ordinal": 521,
+   "name": "?IsInsertFile@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324688
+  },
+  {
+   "ordinal": 522,
+   "name": "?IsListSameAsStyle@KTxPropertyHelper@@SAHPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@@Z",
+   "rva": 1287136
+  },
+  {
+   "ordinal": 523,
+   "name": "?IsNeedImportSubDoc@KTxDocumentImporter@@QAEHW4TxSubdocType@@@Z",
+   "rva": 1324704
+  },
+  {
+   "ordinal": 524,
+   "name": "?IsNeedImportTable@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1324848
+  },
+  {
+   "ordinal": 525,
+   "name": "?IsNewDocByNormalTemplate@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325536
+  },
+  {
+   "ordinal": 526,
+   "name": "?IsNotUseFontTable@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325664
+  },
+  {
+   "ordinal": 527,
+   "name": "?IsOpen@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325680
+  },
+  {
+   "ordinal": 528,
+   "name": "?IsOriginPasteInParagaph@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325696
+  },
+  {
+   "ordinal": 529,
+   "name": "?IsParaIndentProp@KTxPropertyHelper@@SAHK@Z",
+   "rva": 1288288
+  },
+  {
+   "ordinal": 530,
+   "name": "?IsPaste@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325712
+  },
+  {
+   "ordinal": 531,
+   "name": "?IsPasteInOfficialPrintingView@KTxDocumentImporter@@QBEHXZ",
+   "rva": 1325728
+  },
+  {
+   "ordinal": 532,
+   "name": "?IsPasteInOfficialView@KTxDocumentImporter@@QBEHXZ",
+   "rva": 1325744
+  },
+  {
+   "ordinal": 533,
+   "name": "?IsPasteOrDrop@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325760
+  },
+  {
+   "ordinal": 534,
+   "name": "?IsPastePureTextWithProp@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325776
+  },
+  {
+   "ordinal": 535,
+   "name": "?IsPasteShapeUseOriginFormat@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325792
+  },
+  {
+   "ordinal": 536,
+   "name": "?IsPasteStylesOnly@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325808
+  },
+  {
+   "ordinal": 537,
+   "name": "?IsSourceDocCompatibilityMode03@KTxDocumentImporter@@QBEJXZ",
+   "rva": 1325824
+  },
+  {
+   "ordinal": 538,
+   "name": "?IsUseOriginFormatPaste@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325840
+  },
+  {
+   "ordinal": 539,
+   "name": "?IsUseOriginFormatPaste@KTxPropertyHelper@@SAHPAVKTxDocumentImporter@@@Z",
+   "rva": 1288368
+  },
+  {
+   "ordinal": 540,
+   "name": "?IsUsePasteRecoveryDefault@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325856
+  },
+  {
+   "ordinal": 541,
+   "name": "?IsWithoutExistStyle@KTxDocumentImporter@@QAEHXZ",
+   "rva": 1325872
+  },
+  {
+   "ordinal": 542,
+   "name": "?LSDCount@KTxStyles@@QAEIXZ",
+   "rva": 876880
+  },
+  {
+   "ordinal": 543,
+   "name": "?LeaveCell@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1325888
+  },
+  {
+   "ordinal": 544,
+   "name": "?LeaveDocument@KTxDocumentImporter@@QAEXPAPAUIKRange@@@Z",
+   "rva": 1325968
+  },
+  {
+   "ordinal": 545,
+   "name": "?LeaveRow@KTxDocumentImporter@@QAEXPAVKTxParagraph@@@Z",
+   "rva": 1326144
+  },
+  {
+   "ordinal": 546,
+   "name": "?LeaveTable@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1326224
+  },
+  {
+   "ordinal": 547,
+   "name": "?LeaveTextFrameForTable@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1326304
+  },
+  {
+   "ordinal": 548,
+   "name": "?NewBookmarkEnd@KTxDocumentImporter@@QAEPAUKTxBookmarkEnd@@XZ",
+   "rva": 1326368
+  },
+  {
+   "ordinal": 549,
+   "name": "?NewBookmarkStart@KTxDocumentImporter@@QAEPAUKTxBookmarkStart@@XZ",
+   "rva": 1326384
+  },
+  {
+   "ordinal": 550,
+   "name": "?NewCommentRangeEnd@KTxDocumentImporter@@QAEPAUKTxCommentRangeEnd@@XZ",
+   "rva": 1326400
+  },
+  {
+   "ordinal": 551,
+   "name": "?NewCommentRangeStart@KTxDocumentImporter@@QAEPAUKTxCommentRangeStart@@XZ",
+   "rva": 1326416
+  },
+  {
+   "ordinal": 552,
+   "name": "?NewDocLockEnd@KTxDocumentImporter@@QAEPAUKTxDocLockEnd@@XZ",
+   "rva": 1326432
+  },
+  {
+   "ordinal": 553,
+   "name": "?NewDocLockStart@KTxDocumentImporter@@QAEPAUKTxDocLockStart@@XZ",
+   "rva": 1326448
+  },
+  {
+   "ordinal": 554,
+   "name": "?NewDocfieldEnd@KTxDocumentImporter@@QAEPAUKTxDocfieldEnd@@XZ",
+   "rva": 1326464
+  },
+  {
+   "ordinal": 555,
+   "name": "?NewDocfieldStart@KTxDocumentImporter@@QAEPAUKTxDocfieldStart@@XZ",
+   "rva": 1326480
+  },
+  {
+   "ordinal": 556,
+   "name": "?NewExceptionEnd@KTxDocumentImporter@@QAEPAUKTxExceptionEnd@@XZ",
+   "rva": 1326496
+  },
+  {
+   "ordinal": 557,
+   "name": "?NewExceptionStart@KTxDocumentImporter@@QAEPAUKTxExceptionStart@@XZ",
+   "rva": 1326512
+  },
+  {
+   "ordinal": 558,
+   "name": "?NewSdtRevEnd@KTxDocumentImporter@@QAEPAUKTxSdtRevEnd@@XZ",
+   "rva": 1326528
+  },
+  {
+   "ordinal": 559,
+   "name": "?NewSdtRevStart@KTxDocumentImporter@@QAEPAUKTxSdtRevStart@@XZ",
+   "rva": 1326576
+  },
+  {
+   "ordinal": 560,
+   "name": "?OnOff@KValueConvert@@SAHABVWStr@@@Z",
+   "rva": 1679696
+  },
+  {
+   "ordinal": 561,
+   "name": "?Open@KTxDocumentImporter@@UAE_NPBUtagFILTERMEDIUM@@AAJ@Z",
+   "rva": 1326624
+  },
+  {
+   "ordinal": 562,
+   "name": "?PaddingZeroIndentToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@PAHAAPAUKPropertyBag@kso@@ABVWStr@@HH@Z",
+   "rva": 1288400
+  },
+  {
+   "ordinal": 563,
+   "name": "?ParseColor@KValueConvert@@SAKABVWStr@@@Z",
+   "rva": 1679792
+  },
+  {
+   "ordinal": 564,
+   "name": "?PartTimeImport@KTxDocumentImporter@@QAEJXZ",
+   "rva": 1326752
+  },
+  {
+   "ordinal": 565,
+   "name": "?PasteGvml@KTxDocumentImporter@@QAEXPAVDmlGroupShape@@@Z",
+   "rva": 1326784
+  },
+  {
+   "ordinal": 566,
+   "name": "?SendDcInfoCollect@KTxDocumentImporter@@QAEXABVQString@kso_qt@@ABV?$QHash@VQString@kso_qt@@V12@@3@@Z",
+   "rva": 1327520
+  },
+  {
+   "ordinal": 567,
+   "name": "?SetAddInData@KTxDocumentImporter@@QAEXPB_WI@Z",
+   "rva": 1327696
+  },
+  {
+   "ordinal": 568,
+   "name": "?SetAutoNumToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@PAVKTxNumbering@@PAH2AAPAUKPropertyBag@kso@@H@Z",
+   "rva": 1288480
+  },
+  {
+   "ordinal": 569,
+   "name": "?SetCheckBoxFormFieldProp@KTxDocumentImporter@@QAEXIII@Z",
+   "rva": 1327872
+  },
+  {
+   "ordinal": 570,
+   "name": "?SetDropDownFormFieldProp@KTxDocumentImporter@@QAEXIII@Z",
+   "rva": 1328048
+  },
+  {
+   "ordinal": 571,
+   "name": "?SetFontAltName@KTxPropertyHelper@@SAXPAUTxFontFamilyName@@ABVWStr@@@Z",
+   "rva": 1288528
+  },
+  {
+   "ordinal": 572,
+   "name": "?SetFontName@KTxPropertyHelper@@SAXPAUTxFontFamilyName@@ABVWStr@@@Z",
+   "rva": 1288928
+  },
+  {
+   "ordinal": 573,
+   "name": "?SetFontToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@ABVWStr@@IAAPAUKPropertyBag@kso@@@Z",
+   "rva": 1289280
+  },
+  {
+   "ordinal": 574,
+   "name": "?SetFormFieldCommonProp@KTxDocumentImporter@@QAEXIIII@Z",
+   "rva": 1328224
+  },
+  {
+   "ordinal": 575,
+   "name": "?SetFramePropToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@AAPAU34@H@Z",
+   "rva": 1289392
+  },
+  {
+   "ordinal": 576,
+   "name": "?SetNormalStyleToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@IIAAPAUKPropertyBag@kso@@@Z",
+   "rva": 1290096
+  },
+  {
+   "ordinal": 577,
+   "name": "?SetParaStyleToProPertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@ABVWStr@@AAPAUKPropertyBag@kso@@@Z",
+   "rva": 1290304
+  },
+  {
+   "ordinal": 578,
+   "name": "?SetRevisionToParaPropertyBag@KTxPropertyHelper@@SAXAAPAUKPropertyBag@kso@@0PAUtagTxRevisionItem@@@Z",
+   "rva": 1290528
+  },
+  {
+   "ordinal": 579,
+   "name": "?SetRevisionToRunPropertyBag@KTxPropertyHelper@@SAXAAPAUKPropertyBag@kso@@0PAUtagTxChpRevision@@@Z",
+   "rva": 1290784
+  },
+  {
+   "ordinal": 580,
+   "name": "?SetRunStyleToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@ABVWStr@@AAPAUKPropertyBag@kso@@@Z",
+   "rva": 1291040
+  },
+  {
+   "ordinal": 581,
+   "name": "?SetSdtRevValid@KTxDocumentImporter@@QAEXI@Z",
+   "rva": 1328400
+  },
+  {
+   "ordinal": 582,
+   "name": "?SetSourceDocCompatibilityMode@KTxDocumentImporter@@QAEXJ@Z",
+   "rva": 1328448
+  },
+  {
+   "ordinal": 583,
+   "name": "?SetTableStyleToProPertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@ABVWStr@@AAPAUKPropertyBag@kso@@@Z",
+   "rva": 1291120
+  },
+  {
+   "ordinal": 584,
+   "name": "?SetTabsToPropertyBag@KTxTabStopsHelper@@SAXPAUTabStops@wpsimporter@@AAPAUKPropertyBag@kso@@H@Z",
+   "rva": 1427760
+  },
+  {
+   "ordinal": 585,
+   "name": "?SetTaskCompleted@KTxDocumentImporter@@QAEJI@Z",
+   "rva": 1328464
+  },
+  {
+   "ordinal": 586,
+   "name": "?SetTaskPartBeging@KTxDocumentImporter@@QAEJI@Z",
+   "rva": 1328528
+  },
+  {
+   "ordinal": 587,
+   "name": "?SetTextFormFieldProp@KTxDocumentImporter@@QAEXIII@Z",
+   "rva": 1328640
+  },
+  {
+   "ordinal": 588,
+   "name": "?SetThemeFontToPropertyBag@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@IJAAPAUKPropertyBag@kso@@@Z",
+   "rva": 1291216
+  },
+  {
+   "ordinal": 589,
+   "name": "?SetTimeSliceForPartTimeImport@KTxDocumentImporter@@QAEJH@Z",
+   "rva": 1328816
+  },
+  {
+   "ordinal": 590,
+   "name": "?TheadSyncBegin@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1329264
+  },
+  {
+   "ordinal": 591,
+   "name": "?TheadSyncEnd@KTxDocumentImporter@@QAEXXZ",
+   "rva": 1329296
+  },
+  {
+   "ordinal": 592,
+   "name": "?TryImportByMultiThread@KTxDocumentImporter@@QAEJPBUtagFILTERMEDIUM@@@Z",
+   "rva": 1329328
+  },
+  {
+   "ordinal": 593,
+   "name": "?TxCreateAdaptorForImportDocument@@YAXPAUIKTxImportDocument@@$$QAV?$unique_ptr@VKTxDocumentImporter@@U?$default_delete@VKTxDocumentImporter@@@std@@@std@@@Z",
+   "rva": 2665424
+  },
+  {
+   "ordinal": 594,
+   "name": "?TxCreatePartProgressCallback@@YA?AV?$unique_ptr@UIProgressCallback@@U?$default_delete@UIProgressCallback@@@std@@@std@@PAVKTxDocumentImporter@@@Z",
+   "rva": 2665808
+  },
+  {
+   "ordinal": 595,
+   "name": "?TxDifRunPropFromHistory@KTxPropertyHelper@@SAXPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@AAPAU34@1K@Z",
+   "rva": 1271824
+  },
+  {
+   "ordinal": 596,
+   "name": "?TxUnionTabStopsWithAutoNum@KTxTabStopsHelper@@SAXPAVKTxDocumentImporter@@PAUKPropertyBag@kso@@PAUTabStops@wpsimporter@@@Z",
+   "rva": 1428176
+  },
+  {
+   "ordinal": 597,
+   "name": "?UDecimal@KValueConvert@@SAIABVWStr@@@Z",
+   "rva": 1675760
+  },
+  {
+   "ordinal": 598,
+   "name": "?UnionAndSetTabStopsToPropertyBag@KTxTabStopsHelper@@SAXPAVKTxDocumentImporter@@PAUTabStops@wpsimporter@@PAUTxStyleTabStops@@2AAPAUKPropertyBag@kso@@@Z",
+   "rva": 1428224
+  },
+  {
+   "ordinal": 599,
+   "name": "?UnionTabStops@KTxTabStopsHelper@@SAXPAUTabStops@wpsimporter@@0PAV?$set@HU?$less@H@std@@V?$allocator@H@2@@std@@@Z",
+   "rva": 1430688
+  },
+  {
+   "ordinal": 600,
+   "name": "?_AddLastSectPropBeforeSuspend@KTxDocumentImporter@@MAEXXZ",
+   "rva": 50032
+  },
+  {
+   "ordinal": 601,
+   "name": "?_AfterImportBody@KTxDocumentImporter@@IAEXXZ",
+   "rva": 1329360
+  },
+  {
+   "ordinal": 602,
+   "name": "?_BeforeImportBody@KTxDocumentImporter@@IAEXXZ",
+   "rva": 1329376
+  },
+  {
+   "ordinal": 603,
+   "name": "?_BeforeLeaveCriticalSection@KTxDocumentImporter@@AAEXH@Z",
+   "rva": 1329392
+  },
+  {
+   "ordinal": 604,
+   "name": "?_BeginImport@KTxDocumentImporter@@AAEXXZ",
+   "rva": 1329632
+  },
+  {
+   "ordinal": 605,
+   "name": "?_CanImportByMultiThread@KTxDocumentImporter@@AAEHPBUtagFILTERMEDIUM@@@Z",
+   "rva": 1329952
+  },
+  {
+   "ordinal": 606,
+   "name": "?_CheckPartTimeImportEnv@KTxDocumentImporter@@MAE_NXZ",
+   "rva": 127008
+  },
+  {
+   "ordinal": 607,
+   "name": "?_ClearLevels@KTxNumbering@@AAEXAAV?$map@HPAUTxAutoNumLevel@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAUTxAutoNumLevel@@@std@@@3@@std@@@Z",
+   "rva": 1380400
+  },
+  {
+   "ordinal": 608,
+   "name": "?_EndImport@KTxDocumentImporter@@AAEXH@Z",
+   "rva": 1330016
+  },
+  {
+   "ordinal": 609,
+   "name": "?_EndImportForSuspendIO@KTxDocumentImporter@@AAEXXZ",
+   "rva": 1330048
+  },
+  {
+   "ordinal": 610,
+   "name": "?_EnsureImportModeHelper@KTxDocumentImporter@@AAEXXZ",
+   "rva": 1330624
+  },
+  {
+   "ordinal": 611,
+   "name": "?_EnsureLeaveCriticalSection@KTxDocumentImporter@@AAEXXZ",
+   "rva": 1330736
+  },
+  {
+   "ordinal": 612,
+   "name": "?_EnsureUnLockRederUpperBound@KTxDocumentImporter@@AAEXXZ",
+   "rva": 1330752
+  },
+  {
+   "ordinal": 613,
+   "name": "?_GetBreakIO@KTxDocumentImporter@@AAEPAVKTxBreakIO@@XZ",
+   "rva": 1330768
+  },
+  {
+   "ordinal": 614,
+   "name": "?_GetCommandBarImporter@KTxDocumentImporter@@AAEPAVKTxCommandBarImporter@@XZ",
+   "rva": 1330816
+  },
+  {
+   "ordinal": 615,
+   "name": "?_GetControlNodes@KTxDocumentImporter@@AAEPAV?$QHash@VQString@kso_qt@@V?$QVector@PAUIKWpsControlNode@@@2@@kso_qt@@XZ",
+   "rva": 1330928
+  },
+  {
+   "ordinal": 616,
+   "name": "?_GetCoreDocument@KTxDocumentImporter@@AAEPAUIKWpsDocument@@XZ",
+   "rva": 1316272
+  },
+  {
+   "ordinal": 617,
+   "name": "?_GetCoreEventNotify@KTxDocumentImporter@@AAEPAUIKFilterEventNotify@@XZ",
+   "rva": 1331072
+  },
+  {
+   "ordinal": 618,
+   "name": "?_GetCoreFontTable@KTxDocumentImporter@@AAEPAUIKFontTableEx@@XZ",
+   "rva": 1316288
+  },
+  {
+   "ordinal": 619,
+   "name": "?_GetCoreIOLogger@KTxDocumentImporter@@AAEPAUIKIOLogger@@XZ",
+   "rva": 1331088
+  },
+  {
+   "ordinal": 620,
+   "name": "?_GetCoreImpDocument@KTxDocumentImporter@@AAEPAUIKTxImportDocument@@XZ",
+   "rva": 1331120
+  },
+  {
+   "ordinal": 621,
+   "name": "?_GetCoreMathMgr@KTxDocumentImporter@@AAEPAUIKOMathMgr@@XZ",
+   "rva": 1331136
+  },
+  {
+   "ordinal": 622,
+   "name": "?_GetCurTextStream@KTxDocumentImporter@@AAEPAVKTxTextStream@@XZ",
+   "rva": 1331168
+  },
+  {
+   "ordinal": 623,
+   "name": "?_GetCustomXmlManager@KTxDocumentImporter@@AAEPAVKTxCustomXmlManager@@XZ",
+   "rva": 1331216
+  },
+  {
+   "ordinal": 624,
+   "name": "?_GetDataException@KTxDocumentImporter@@AAEPAVKTxDataException@@XZ",
+   "rva": 1331344
+  },
+  {
+   "ordinal": 625,
+   "name": "?_GetDataLayer@KTxDocumentImporter@@AAEPAUIKDataLayer@@XZ",
+   "rva": 1331472
+  },
+  {
+   "ordinal": 626,
+   "name": "?_GetDelegateImporter@KTxDocumentImporter@@EAEPAV1@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 627,
+   "name": "?_GetDrawingCallBack@KTxDocumentImporter@@EAEPAUIKTxDrawingCallBack@@XZ",
+   "rva": 39056
+  },
+  {
+   "ordinal": 628,
+   "name": "?_GetDrawingImporter@KTxDocumentImporter@@AAEPAVKTxDrawingImporter@@XZ",
+   "rva": 1331584
+  },
+  {
+   "ordinal": 629,
+   "name": "?_GetEmbedFontImporter@KTxDocumentImporter@@AAEPAVKTxEmbedFontImporter@@XZ",
+   "rva": 1331712
+  },
+  {
+   "ordinal": 630,
+   "name": "?_GetFieldManager@KTxDocumentImporter@@AAEPAVKTxFieldManager@@H@Z",
+   "rva": 1331824
+  },
+  {
+   "ordinal": 631,
+   "name": "?_GetFileFormat@KTxDocumentImporter@@AAEJXZ",
+   "rva": 833664
+  },
+  {
+   "ordinal": 632,
+   "name": "?_GetFontImporter@KTxDocumentImporter@@AAEPAVKTxFontsImporterBase@@XZ",
+   "rva": 1331984
+  },
+  {
+   "ordinal": 633,
+   "name": "?_GetFootEndnoteImporter@KTxDocumentImporter@@AAEPAVKTxFootEndnoteImporter@@XZ",
+   "rva": 1332176
+  },
+  {
+   "ordinal": 634,
+   "name": "?_GetImpMode@KTxDocumentImporter@@AAEIXZ",
+   "rva": 938480
+  },
+  {
+   "ordinal": 635,
+   "name": "?_GetImpModeHelper@KTxDocumentImporter@@AAEPAVKTxImpModeHelper@@XZ",
+   "rva": 1332336
+  },
+  {
+   "ordinal": 636,
+   "name": "?_GetInsertPointPeriLayer@KTxDocumentImporter@@AAEIXZ",
+   "rva": 938464
+  },
+  {
+   "ordinal": 637,
+   "name": "?_GetMathMgr@KTxDocumentImporter@@AAEPAVKTxMathMgr@@XZ",
+   "rva": 1332352
+  },
+  {
+   "ordinal": 638,
+   "name": "?_GetNumberingImporter@KTxDocumentImporter@@AAEPAVKTxNumberingImporter@@XZ",
+   "rva": 1332496
+  },
+  {
+   "ordinal": 639,
+   "name": "?_GetParagraphContext@KTxDocumentImporter@@AAEPAVKTxBaseParaContext@@XZ",
+   "rva": 1332608
+  },
+  {
+   "ordinal": 640,
+   "name": "?_GetPartTimeImportDefaultTimeSlice@KTxDocumentImporter@@AAEH_N@Z",
+   "rva": 1332832
+  },
+  {
+   "ordinal": 641,
+   "name": "?_GetPeople@KTxDocumentImporter@@AAEPAVKTxPeople@@XZ",
+   "rva": 1332880
+  },
+  {
+   "ordinal": 642,
+   "name": "?_GetPropertyHelperImpl@KTxDocumentImporter@@AAEPAVKTxPropertyHelperImpl@@XZ",
+   "rva": 1332992
+  },
+  {
+   "ordinal": 643,
+   "name": "?_GetRangeClassManager@KTxDocumentImporter@@AAEPAVKTxRangeClassManager@@XZ",
+   "rva": 1333024
+  },
+  {
+   "ordinal": 644,
+   "name": "?_GetSdtManager@KTxDocumentImporter@@AAEPAVKTxSdtManager@@XZ",
+   "rva": 1333152
+  },
+  {
+   "ordinal": 645,
+   "name": "?_GetSdtRevManager@KTxDocumentImporter@@AAEPAUIKSdtRevManager@@XZ",
+   "rva": 1333280
+  },
+  {
+   "ordinal": 646,
+   "name": "?_GetSectionImporter@KTxDocumentImporter@@AAEPAVKTxSectionImporter@@XZ",
+   "rva": 1333312
+  },
+  {
+   "ordinal": 647,
+   "name": "?_GetSettingsImporter@KTxDocumentImporter@@AAEPAVKTxSettingsImporter@@XZ",
+   "rva": 1333424
+  },
+  {
+   "ordinal": 648,
+   "name": "?_GetSmartTagManager@KTxDocumentImporter@@QAEPAVKTxSmartTagManager@@XZ",
+   "rva": 1333536
+  },
+  {
+   "ordinal": 649,
+   "name": "?_GetStyleImporter@KTxDocumentImporter@@AAEPAVKTxStylesImporter@@XZ",
+   "rva": 1333648
+  },
+  {
+   "ordinal": 650,
+   "name": "?_GetTextStreamNotifyCenter@KTxDocumentImporter@@AAEPAVKTxTextStreamNotifyCenterImpl@@XZ",
+   "rva": 1333792
+  },
+  {
+   "ordinal": 651,
+   "name": "?_IsNeedSetTabStopsToPropBag@KTxTabStopsHelper@@CAHPAVKTxDocumentImporter@@PAUTabStops@wpsimporter@@PAUTxStyleTabStops@@2PAUKPropertyBag@kso@@@Z",
+   "rva": 1431584
+  },
+  {
+   "ordinal": 652,
+   "name": "?_ReleaseImportModeHelper@KTxDocumentImporter@@AAEXXZ",
+   "rva": 1333936
+  },
+  {
+   "ordinal": 653,
+   "name": "?__EndImport@KTxDocumentImporter@@AAEXH@Z",
+   "rva": 1334480
+  },
+  {
+   "ordinal": 654,
+   "name": "?__EndImportPartTimeImport@KTxDocumentImporter@@AAEXH@Z",
+   "rva": 1334784
+  },
+  {
+   "ordinal": 655,
+   "name": "?__TryImportByMultiThread@KTxDocumentImporter@@AAEJPBUtagFILTERMEDIUM@@@Z",
+   "rva": 1335552
+  },
+  {
+   "ordinal": 656,
+   "name": "?__TryImportByMultiThreadPartTimeImport@KTxDocumentImporter@@AAEJPBUtagFILTERMEDIUM@@@Z",
+   "rva": 1337968
+  },
+  {
+   "ordinal": 657,
+   "name": "?hexBinArray@KValueConvert@@SAIABVWStr@@IPAE@Z",
+   "rva": 1681024
+  },
+  {
+   "ordinal": 658,
+   "name": "?hexColor@KValueConvert@@SAIABVWStr@@@Z",
+   "rva": 1681120
+  },
+  {
+   "ordinal": 659,
+   "name": "?hexLong@KValueConvert@@SAIABVWStr@@@Z",
+   "rva": 1681232
+  },
+  {
+   "ordinal": 660,
+   "name": "?hexUChar@KValueConvert@@SAEABVWStr@@@Z",
+   "rva": 1681280
+  },
+  {
+   "ordinal": 661,
+   "name": "?isMSO07ForChart@KTxDocumentImporter@@QBE_NXZ",
+   "rva": 1339120
+  },
+  {
+   "ordinal": 662,
+   "name": "_TxCreateClipDrawingImporter",
+   "rva": 661344
+  },
+  {
+   "ordinal": 663,
+   "name": "_TxCreateEmbedImporter",
+   "rva": 667600
+  },
+  {
+   "ordinal": 664,
+   "name": "_TxCreateExportRegister",
+   "rva": 512768
+  },
+  {
+   "ordinal": 665,
+   "name": "_TxCreateImportRegister",
+   "rva": 659312
+  },
+  {
+   "ordinal": 666,
+   "name": "_TxCreatePicImporter",
+   "rva": 667728
+  },
+  {
+   "ordinal": 667,
+   "name": "_TxExport",
+   "rva": 522288
+  },
+  {
+   "ordinal": 668,
+   "name": "_TxImport",
+   "rva": 542624
+  },
+  {
+   "ordinal": 669,
+   "name": "_docr_lib_CreateSource3Ex",
+   "rva": 667968
+  },
+  {
+   "ordinal": 670,
+   "name": "_docr_lib_CreateSourceEx",
+   "rva": 667984
+  },
+  {
+   "ordinal": 671,
+   "name": "_docr_lib_Initialize",
+   "rva": 668000
+  },
+  {
+   "ordinal": 672,
+   "name": "_docr_lib_Terminate",
+   "rva": 668016
+  },
+  {
+   "ordinal": 673,
+   "name": "filterpluginBuiltinExport",
+   "rva": 661488
+  },
+  {
+   "ordinal": 674,
+   "name": "filterpluginBuiltinImport",
+   "rva": 661504
+  },
+  {
+   "ordinal": 675,
+   "name": "filterpluginFormatCorrect",
+   "rva": 661520
+  },
+  {
+   "ordinal": 676,
+   "name": "filterpluginInitialize",
+   "rva": 661536
+  },
+  {
+   "ordinal": 677,
+   "name": "filterpluginTerminate",
+   "rva": 661552
+  }
+ ],
+ "imports": [
+  {
+   "dll": "Qt5GuiKso.dll",
+   "symbols": [
+    "?rgb@QColor@kso_qt@@QBEIXZ",
+    "?getRgb@QColor@kso_qt@@QBEXPAH000@Z",
+    "?getRgbF@QColor@kso_qt@@QBEXPAN000@Z"
+   ]
+  },
+  {
+   "dll": "kbase.dll",
+   "symbols": [
+    "_Xu2_vxprintf",
+    "mfxGlobalAlloc2",
+    "_XCoCreateInstance",
+    "_XFastDeallocate",
+    "MfxSetBadAllocThrow",
+    "MfxGetBadAllocThrow",
+    "_XFastAllocate",
+    "MemPoolCurTlsCacheDecommit",
+    "MemPoolBindCurTlsCache2MainHeap",
+    "mfxGlobalFree2"
+   ]
+  },
+  {
+   "dll": "kso.dll",
+   "symbols": [
+    "GdiDecodeAutoColor",
+    "?GetSmartTagPr@WmlSmartTag@@QBEPBVWmlSmartTagPr@@XZ",
+    "?GetAt@WmlSmartTagPr@@QBEPBUWmlSmartTagPrItem@@I@Z",
+    "?Count@WmlSmartTagPr@@QBEIXZ",
+    "??0Masker@FrameProperty@@QAE@XZ",
+    "?GetAt@WmlCustomDiagonals@@QAEPAUCustomDiagonal@@I@Z",
+    "??0TableWidth@@QAE@XZ",
+    "??0Masker@TblRowPr@@QAE@XZ",
+    "?GetTableGrid@WmlTable@@QBEPBUTableGrid@@XZ",
+    "?TableGridCount@TableGrid@@QBEIXZ",
+    "?GetTableGrid@TableGrid@@QBEII@Z",
+    "??0Masker@TablePr@@QAE@XZ",
+    "?GetActiveXBinPart@ActiveXPart@@QAGPAVOpenXmlPart@@PB_W@Z",
+    "?handleProperties@KWebExtensionPartHandler@drawing@@MAEXPAVXmlRoAttr@@@Z",
+    "?handleExtSource@KWebExtensionPartHandler@drawing@@MAEXPAVXmlRoAttr@@@Z",
+    "?EnterSubElement@KWebExtensionPartHandler@drawing@@UAGPAVXmlAttrHandler@@I@Z",
+    "?EndElement@KWebExtensionPartHandler@drawing@@UAGXI@Z",
+    "?Dispose@KWebExtensionPartHandler@drawing@@UAGXXZ",
+    "?AddElementAttr@KWebExtensionPartHandler@drawing@@UAGXIPAVXmlRoAttr@@@Z",
+    "?SetSnapshot@KWebExtensionPartHandler@drawing@@MAEXPAVWebExtensionPart@@@Z",
+    "?serialLineSpacing@wo@@YAHPBDABUtagLineSpacing@@PAUISerialAcceptor@@@Z",
+    "?serialTabStops@wo@@YAHPBDABUTxTabStops@@PAUISerialAcceptor@@@Z",
+    "?serialDate@wo@@YAHPBDABNPAUISerialAcceptor@@@Z",
+    "?serialStyleRef@wo@@YAHPBDPAUKStyle@kso@@PAUISerialAcceptor@@@Z",
+    "??8Color@drawing@@QBE_NABV01@@Z",
+    "?serialColor@KDrawingSerializer@wo@@SAHPBDPB_WABVColor@drawing@@PAUISerialAcceptor@@PBUInterpretingDelegation@34@@Z",
+    "?serialOutline@KDrawingSerializer@wo@@SAHPBDABVOutline@drawing@@PAUISerialAcceptor@@PBVAbstractShape@4@@Z",
+    "?serialFill@KDrawingSerializer@wo@@SAHPBDABVFill@drawing@@PAUISerialAcceptor@@PBVAbstractShape@4@@Z",
+    "?serialShape3D@KDrawingSerializer@wo@@SAHPBDABVShape3D@drawing@@PAUISerialAcceptor@@PBVAbstractShape@4@@Z",
+    "?serialScene3D@KDrawingSerializer@wo@@SAHPBDABVScene3D@drawing@@PAUISerialAcceptor@@@Z",
+    "??0KsoAtomData@@QAE@XZ",
+    "??0KsoAtomData@@QAE@ABV0@@Z",
+    "?acquire@KsoAtomData@@QAEHXZ",
+    "?release@KsoAtomData@@QAEHXZ",
+    "??1KsoAtomData@@MAE@XZ",
+    "??1Fill@drawing@@QAE@XZ",
+    "?hasInner@DlFill@drawing@@QBE_NXZ",
+    "?inner@DlFill@drawing@@QBE?AVFill@2@XZ",
+    "??1Scene3D@drawing@@QAE@XZ",
+    "?hasInner@DlScene3D@drawing@@QBE_NXZ",
+    "?inner@DlScene3D@drawing@@QBE?AVScene3D@2@XZ",
+    "??1Shape3D@drawing@@QAE@XZ",
+    "?hasInner@DlShape3D@drawing@@QBE_NXZ",
+    "?inner@DlShape3D@drawing@@QBE?AVShape3D@2@XZ",
+    "??1Outline@drawing@@QAE@XZ",
+    "?hasInner@DlOutline@drawing@@QBE_NXZ",
+    "?inner@DlOutline@drawing@@QBE?AVOutline@2@XZ",
+    "?serialFontName@wo@@YAHPBDHPAUISerialAcceptor@@@Z",
+    "?serialLanguage@wo@@YAHPBDIPAUISerialAcceptor@@@Z",
+    "?serialStyleRefChpxFixed@wo@@YAHPBDPAUKStyle@kso@@PAUISerialAcceptor@@@Z",
+    "_kso_AllocAtom2",
+    "_XKFCInitialize",
+    "_XKFCTerminate",
+    "?StgOpenStorageOnStream@@YAJPAUIStream@@PAPAUIStorage@@@Z",
+    "?IsProcessSecurityDocument@KSecurityEventHelper@@SAHPAUIKFilterEventNotify@@@Z",
+    "_XCreateStreamOnHGBL",
+    "DecryptStorage_DOC",
+    "_XDateFromTm",
+    "_XGblFree",
+    "_XZlibDecompress",
+    "??0KDrawingContainer@@QAE@XZ",
+    "??1KDrawingContainer@@UAE@XZ",
+    "?Parse@KDrawingContainer@@QAGJPAUIStream@@0H@Z",
+    "?GetShapes@KDrawingContainer@@QAGJPAPAVKShape@@@Z",
+    "??0KDrawingGrpContainer@@QAE@XZ",
+    "??1KDrawingGrpContainer@@UAE@XZ",
+    "?Parse@KDrawingGrpContainer@@QAGJPAUIStream@@0PAUIKDrawingClientHost@@@Z",
+    "?GetChildByID@KShape@@QAGJIPAPAV1@PAH@Z",
+    "??4WStr@@QAEAAV0@$$QAV0@@Z",
+    "_kso_RegSetValueI",
+    "?GetBkShape@KDrawingContainer@@QAGJPAPAVKShape@@@Z",
+    "?GetSolver@KDrawingContainer@@QAGJPAPAVKSolverContainer@@@Z",
+    "?GetDrawingInst@KDrawingContainer@@QAGKXZ",
+    "?GetFidcls@KDrawingGrpContainer@@QAGJPAPAUFIDCL@@PAH@Z",
+    "?QueryProp@KShape@@QAGJIPAPAVKShapeProp@@@Z",
+    "?GetShapePropFlags@KShape@@QAGJPAUMSOSPFLAGS@@@Z",
+    "??0KDgIOSourceImpl@@QAE@XZ",
+    "??1KDgIOSourceImpl@@QAE@XZ",
+    "?Init@KDgIOSourceImpl@@QAGJPAUIKClientInfuser@@@Z",
+    "?InfuseSolver@KDgIOSourceImpl@@QAGJPAUIIOAcceptor@@PAVKSolverContainer@@@Z",
+    "?InfuseBackGrdShape@KDgIOSourceImpl@@QAGJPAUIIOAcceptor@@PAVKShape@@@Z",
+    "?GetShapeUDefPropTable@KShape@@QAGJPAPAVKShapePropTable@@@Z",
+    "?QueryProp@KShapePropTable@@QAGJHPAPAVKShapeProp@@@Z",
+    "?GetPropBuf@KShapeProp@@QAGPAXXZ",
+    "?GetItemCnt@KShapeProp@@QAGGXZ",
+    "?GetItemSize@KShapeProp@@QAGGXZ",
+    "?GetItemBuf@KShapeProp@@QAGPAXXZ",
+    "?Translate@KDgIOSourceImpl@@UAGJPAUIIOAcceptor@@PAVKShape@@PAUKPropBagWrapper@@@Z",
+    "?QueryShapeBoolProp@dgreader@@YAHPAVKShape@@HPAH@Z",
+    "?QueryShapeI4Prop@dgreader@@YAHPAVKShape@@HPAH@Z",
+    "?Translate@KDgIOSourceImpl@@UAGJPAUIIOAcceptor@@PAVKDrawingGrpContainer@@@Z",
+    "?GetChildCnt@KShape@@QAGJPAH@Z",
+    "?GetClientTextBox@KShape@@QAGJPAPAVKClientTextBox@@@Z",
+    "?GetShapeType@KShape@@QAGJHPAW4MSOSPT@@@Z",
+    "?GetShapeID@KShape@@QAGJPAI@Z",
+    "?GetAnchor@KShape@@QAGPAXPAW4MSOANCHORUINT@@PAH@Z",
+    "?GetGroupInitRect@KShape@@QAGJPAUtagRECT@@@Z",
+    "?GetPropCnt@KShapePropTable@@QAGHXZ",
+    "?GetPropA@KShapePropTable@@QAGJHPAPAVKShapeProp@@@Z",
+    "?GetPropID@KShapeProp@@QAGIXZ",
+    "?GetLen@KShapeProp@@QAGHXZ",
+    "?QueryShapePtrUDefProp@dgreader@@YAHPAVKShape@@HPAH1@Z",
+    "?GetBStore@KDrawingGrpContainer@@QAGJPAPAVKBStore@@@Z",
+    "?GetFBSE@KBse@@QAGJPAUtagFBSE@@@Z",
+    "?GetBSE@KBStore@@QAGJHPAPAVKBse@@@Z",
+    "ParseImageFromBse",
+    "??0KShape@@QAE@XZ",
+    "??1KShape@@UAE@XZ",
+    "?Parse@KShape@@QAGJPAUIStream@@0@Z",
+    "??0KBse@@QAE@XZ",
+    "??1KBse@@UAE@XZ",
+    "?Parse@KBse@@QAGJPAUIStream@@@Z",
+    "?QueryUDefProp@KShape@@QAGJIPAPAVKShapeProp@@@Z",
+    "?GetTextBoxDataLen@KClientTextBox@@QAGHXZ",
+    "?GetTextBoxData@KClientTextBox@@QAGPAXXZ",
+    "KFT_Is_CJKFont",
+    "KFT_GetGlyph",
+    "KFT_GetScaleWidth",
+    "_kso_GetCurrentLanguage",
+    "_TxCreateFontLink",
+    "?setInner@DlFill@drawing@@QAEXABVFill@2@@Z",
+    "?NewInstance@DlFill@drawing@@SAPAV12@XZ",
+    "?setInner@DlScene3D@drawing@@QAEXABVScene3D@2@@Z",
+    "?NewInstance@DlScene3D@drawing@@SAPAV12@XZ",
+    "?setInner@DlShape3D@drawing@@QAEXABVShape3D@2@@Z",
+    "?NewInstance@DlShape3D@drawing@@SAPAV12@XZ",
+    "?setInner@DlOutline@drawing@@QAEXABVOutline@2@@Z",
+    "?NewInstance@DlOutline@drawing@@SAPAV12@XZ",
+    "_kso_RegQueryValueI",
+    "?empty@WStr@@QBE_NXZ",
+    "??MWStr@@QBE_NABV0@@Z",
+    "??8WStr@@QBE_NABV0@@Z",
+    "?convertToMathSymbol@omath@@YA_N_WW4OMathScriptType@@W4OMathScriptStyle@@AAK@Z",
+    "?getCharScript@omath@@YA_NKAAW4OMathScriptType@@AAW4OMathScriptStyle@@@Z",
+    "?size@WStr@@QBEIXZ",
+    "VerifyHash_OOXML_LPCWSTR",
+    "??Biochar@@QBE_WXZ",
+    "??YWStr@@QAEAAV0@_W@Z",
+    "?at@WStr@@QAE?AViochar@@I@Z",
+    "?find_first_not_of@WStr@@QBEIPB_WI@Z",
+    "_XGblAlloc",
+    "_XGblSize",
+    "_XGblLock",
+    "_XGblUnlock",
+    "_XDetachHGblFromLB",
+    "??8WStr@@QBE_NPB_W@Z",
+    "?ShapeIdStr@KVmlOleData@vml@@QBE?AVWStr@@XZ",
+    "?ProgId@KVmlOleData@vml@@QBE?AVWStr@@XZ",
+    "?AspectType@KVmlOleData@vml@@QBE?AVWStr@@XZ",
+    "?LinkStr@KVmlOleData@vml@@QBE?AVWStr@@XZ",
+    "?Link@KVmlOleData@vml@@QBEHXZ",
+    "?UpdateMode@KVmlOleData@vml@@QBE?AW4VmlOleUpdateMode@2@XZ",
+    "?LinkType@KVmlOleData@vml@@QBE?AW4VmlOleLinkType@2@XZ",
+    "??1KVmlOleData@vml@@QAE@XZ",
+    "?ClassId@KVmlCtrolData@vml@@QBE?AVWStr@@XZ",
+    "?ShapeId@KVmlCtrolData@vml@@QBE?AVWStr@@XZ",
+    "??1KVmlCtrolData@vml@@QAE@XZ",
+    "?SpId@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?Id@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "??0Fill@drawing@@QAE@XZ",
+    "?setColor@Fill@drawing@@QAEXABVColor@2@@Z",
+    "?rotation@AbstractShape@drawing@@QBEABVAngle@2@XZ",
+    "?mutableFill@AbstractShape@drawing@@QAE?AVFill@2@ABV32@@Z",
+    "?GetName@DmlShape@@QBEABVWStr@@XZ",
+    "?childAt@GroupShape@drawing@@QAEPAVAbstractShape@2@H@Z",
+    "?childCount@GroupShape@drawing@@QBEHXZ",
+    "KFT_GetSysFamily",
+    "KFT_GetUnLoadedPrivateFonts",
+    "?assign@WStr@@QAEAAV1@PB_W@Z",
+    "??AWStr@@QAE?AViochar@@H@Z",
+    "?substr@WStr@@QBE?AV1@II@Z",
+    "?find@WStr@@QBEI_WI@Z",
+    "?npos@WStr@@2IB",
+    "??0KVmlPicture@vml@@QAE@XZ",
+    "??1KVmlPicture@vml@@QAE@XZ",
+    "??0WmlDrawing@@QAE@XZ",
+    "??1WmlDrawing@@QAE@XZ",
+    "?find_first_of@WStr@@QBEIPB_WII@Z",
+    "?IsMathTextFunction@omath@@YA_NPAUIKOMathFunction@@@Z",
+    "?back@WStr@@QBEAB_WXZ",
+    "??AWStr@@QBEAB_WI@Z",
+    "?find_last_of@WStr@@QBEI_WI@Z",
+    "??8?$KsoAtomWrapper@VFillData@drawing@@@@QBE_NABV0@@Z",
+    "??8?$KsoAtomWrapper@VShape3DData@drawing@@@@QBE_NABV0@@Z",
+    "??8?$KsoAtomWrapper@VOutlineData@drawing@@@@QBE_NABV0@@Z",
+    "VerifyHash_OOXML_UINT32",
+    "?isAutoTestPicCompareMode@autotest@@YA_NXZ",
+    "??YWStr@@QAEAAV0@ABV0@@Z",
+    "?X@KVmlPoint@vml@@QBEPBVMUnit@@XZ",
+    "?Y@KVmlPoint@vml@@QBEPBVMUnit@@XZ",
+    "?GetLeft@KVmlPointList@vml@@QBEJXZ",
+    "?GetRight@KVmlPointList@vml@@QBEJXZ",
+    "?GetTop@KVmlPointList@vml@@QBEJXZ",
+    "?GetBottom@KVmlPointList@vml@@QBEJXZ",
+    "?SetFillOk@KVmlPath@vml@@QAEXH@Z",
+    "?Locked@KVmlOleData@vml@@QBEHXZ",
+    "?FieldCodes@KVmlOleData@vml@@QBE?AVWStr@@XZ",
+    "?TestMasker@KVmlShape@vml@@QBEHW4ShapeMasker@2@@Z",
+    "?ShapeCatalog@KVmlShape@vml@@QBE?AW4VmlShapeCatalog@2@XZ",
+    "?IsBullet@KVmlShape@vml@@QBEHXZ",
+    "?Horizontal@KVmlShape@vml@@QBEHXZ",
+    "?AllowInCell@KVmlShape@vml@@QBEHXZ",
+    "?HorPercentage@KVmlShape@vml@@QBEHXZ",
+    "?HorAlign@KVmlShape@vml@@QBE?AW4HorizontalRuleAlignment@2@XZ",
+    "?Style@KVmlShape@vml@@QBEPAVKVmlShapeStyle@2@XZ",
+    "?MakePath@KVmlShape@vml@@QAEPAVKVmlPath@2@XZ",
+    "?Spt@KVmlShape@vml@@QBE?AW4VmlShapeType@2@XZ",
+    "?From@KVmlShape@vml@@QBEPBVKVmlPoint@2@XZ",
+    "?To@KVmlShape@vml@@QBEPBVKVmlPoint@2@XZ",
+    "?Points@KVmlShape@vml@@QBEPBVKVmlPointList@2@XZ",
+    "?EditAs@KVmlShape@vml@@QBE?AW4ShapeGroupType@2@XZ",
+    "?IsPicture@KVmlShape@vml@@QBEHXZ",
+    "?SetIsPasteAsCanvasInnerShape@KVmlShape@vml@@QAEX_N@Z",
+    "?GetShapePtr@KVmlPictureData@vml@@QAE?AV?$QSharedPointer@VKVmlShape@vml@@@kso_qt@@XZ",
+    "?DetachOle@KVmlPictureData@vml@@QAEPAVKVmlOleData@2@XZ",
+    "?DetachCtrol@KVmlPictureData@vml@@QAEPAVKVmlCtrolData@2@XZ",
+    "?Count@KVmlPicture@vml@@QAEIXZ",
+    "?Get@KVmlPicture@vml@@QAEAAUKVmlPictureData@2@I@Z",
+    "?TestMasker@KVmlStyle@vml@@QBEHW4ShapeStyleMasker@2@@Z",
+    "?Width@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?Height@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?MarginTop@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?MarginLeft@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistLeft@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistTop@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistRight@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?DistBottom@KVmlShapeStyle@vml@@QBEPBVMUnit@@XZ",
+    "?ZIndex@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoPosHor@KVmlShapeStyle@vml@@QBE?AW4MsoPositionHor@2@XZ",
+    "?MsoPosVer@KVmlShapeStyle@vml@@QBE?AW4MsoPositionVer@2@XZ",
+    "?MsoWidthRel@KVmlShapeStyle@vml@@QBE?AW4MsoWidthRelative@2@XZ",
+    "?MsoHeightRel@KVmlShapeStyle@vml@@QBE?AW4MsoHeightRelative@2@XZ",
+    "?MsoWidthPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoHeightPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoLeftPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?MsoTopPercent@KVmlShapeStyle@vml@@QBEHXZ",
+    "?Position@KVmlShapeStyle@vml@@QBE?AW4MsoPositionStyle@2@XZ",
+    "?_domdgio_CreateLegacyDgDomAcceptor@@YAJPAUIKMediaManage@@PAUIKDgDomAdaptor@@PAPAUILegacyDgCallback@vml@@@Z",
+    "?_domgdio_CreateLegacyDefSpDomAcceptor@@YAJPAUIKDrawingDataMgr@@PAUIKMediaManage@@PAUIKDgDomAdaptor@@PAPAUILegacyDgCallback@vml@@@Z",
+    "?IsPicture@DmlShape@@QBEHXZ",
+    "?IsGraphicFrame@DmlShape@@QBEHXZ",
+    "?GetShape@GraphicData@@QBEPAVDmlShape@@I@Z",
+    "?GetType@GraphicData@@QBE?AW4ObjectType@1@I@Z",
+    "?Size@DmlGroupShapeBase@@QAEIXZ",
+    "?GetChild@DmlGroupShapeBase@@QAEPAVDmlShape@@I@Z",
+    "_dgio_CreateDrawingAcceptor",
+    "_dgio_CreateDefaultShapeAccepter",
+    "?hasGeometry2DData@Geometry2D@drawing@@QBE_NXZ",
+    "?data@Geometry2D@drawing@@QAEPAUIGeometry2DData@2@XZ",
+    "?type@Geometry2D@drawing@@QBE?AW4PresetShapeType@2@XZ",
+    "?hasRotation@AbstractShape@drawing@@QBE_NXZ",
+    "?geometry2D@AbstractShape@drawing@@QBEABVGeometry2D@2@XZ",
+    "?pathCmdsCount@VmlGeometry2D@drawing@@QBEIXZ",
+    "?Dml2VmlType@drawing@@YA?AW4MSOSPT@@PBVAbstractShape@1@W4PresetShapeType@1@@Z",
+    "?hasStartConnection@AbstractShape@drawing@@QBE_NXZ",
+    "?removeStartConnection@AbstractShape@drawing@@QAEXXZ",
+    "?startConnection@AbstractShape@drawing@@QBEABUConnectionInfo@2@XZ",
+    "?setStartConnection@AbstractShape@drawing@@QAEXABUConnectionInfo@2@@Z",
+    "?hasEndConnection@AbstractShape@drawing@@QBE_NXZ",
+    "?removeEndConnection@AbstractShape@drawing@@QAEXXZ",
+    "?endConnection@AbstractShape@drawing@@QBEABUConnectionInfo@2@XZ",
+    "?setEndConnection@AbstractShape@drawing@@QAEXABUConnectionInfo@2@@Z",
+    "?find_first_of@WStr@@QBEIPB_WI@Z",
+    "?erase@WStr@@QAEAAV1@II@Z",
+    "?data@WStr@@QBEPB_WXZ",
+    "?find_last_of@WStr@@QBEIPB_WI@Z",
+    "?empty@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBE_NXZ",
+    "?size@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QBEIXZ",
+    "?at@?$vector@VKVmlPoint@vml@@V?$allocator@VKVmlPoint@vml@@@std@@@std@@QAEAAVKVmlPoint@vml@@I@Z",
+    "?TestMasker@KVmlWpsAnchorInfo@vml@@QBEHW4WpsAnchorInfoMasker@2@@Z",
+    "?WrapMode@KVmlWpsAnchorInfo@vml@@QBE?AW4MsoWrapMode@2@XZ",
+    "?WrapSide@KVmlWpsAnchorInfo@vml@@QBE?AW4MsoWrapSide@2@XZ",
+    "?Locked@KVmlWpsAnchorInfo@vml@@QBEHXZ",
+    "?HoriRel@KVmlWpsAnchorInfo@vml@@QBEHXZ",
+    "?VerRel@KVmlWpsAnchorInfo@vml@@QBEHXZ",
+    "?JdeCtrlDataId@KVmlAlternativeContent@vml@@QBEABVWStr@@XZ",
+    "?Requires@KVmlAlternativeContent@vml@@QBEABVWStr@@XZ",
+    "?IndexId@KVmlShape@vml@@QBEIXZ",
+    "?Href@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?Title@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?Button@KVmlShape@vml@@QBEHXZ",
+    "?IsBkShape@KVmlShape@vml@@QBEHXZ",
+    "?AllowOverlap@KVmlShape@vml@@QBEHXZ",
+    "?HorNoShade@KVmlShape@vml@@QBEHXZ",
+    "?HorStandard@KVmlShape@vml@@QBEHXZ",
+    "?WrapCoordinates@KVmlShape@vml@@QBEPAVKVmlPointList@2@XZ",
+    "?WpsTextBox@KVmlShape@vml@@QBEPBVKVmlWpsTextBox@2@XZ",
+    "?WpsAnchorInfo@KVmlShape@vml@@QBEPBVKVmlWpsAnchorInfo@2@XZ",
+    "?IsDocBarcode@KVmlShape@vml@@QBE_NXZ",
+    "?DocBarcode@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?ExtObjInfo@KVmlShape@vml@@QBEPBUKVmlExtObjInfo@2@XZ",
+    "?VmlAlterCont@KVmlShape@vml@@QBEPBVKVmlAlternativeContent@2@XZ",
+    "?ShapeType@KVmlShape@vml@@QBEPBV12@XZ",
+    "?TxtInsetMode@KVmlShape@vml@@QBE?AW4TextInsetMode@2@XZ",
+    "?GetGfxData@KVmlShape@vml@@QBE?AVWStr@@XZ",
+    "?GetEquationXml@KVmlShape@vml@@QBEABVWStr@@XZ",
+    "?MsoPosHorRel@KVmlShapeStyle@vml@@QBE?AW4MsoPositionHorRel@2@XZ",
+    "?MsoPosVerRel@KVmlShapeStyle@vml@@QBE?AW4MsoPositionVerRel@2@XZ",
+    "?WrapStyle@KVmlShapeStyle@vml@@QBE?AW4MsoWrapStyle@2@XZ",
+    "?TextAnchor@KVmlShapeStyle@vml@@QBE?AW4TextAnchorStyle@2@XZ",
+    "?TextDir@KVmlTextBoxStyle@vml@@QBE?AW4TextDirectionStyle@2@XZ",
+    "?TxtLayoutFlow@KVmlTextBoxStyle@vml@@QBE?AW4TextLayoutFlow@2@XZ",
+    "?TxtLayoutFlowAlt@KVmlTextBoxStyle@vml@@QBE?AW4TextLayoutFlow@2@XZ",
+    "?FitShapeToText@KVmlTextBoxStyle@vml@@QBEHXZ",
+    "?FitTextToShape@KVmlTextBoxStyle@vml@@QBEHXZ",
+    "?NextTextBoxId@KVmlTextBoxStyle@vml@@QBEPB_WXZ",
+    "?TextRotation@KVmlTextBoxStyle@vml@@QBE?AW4TextRotationStyle@2@XZ",
+    "?TextScale@KVmlTextBoxStyle@vml@@QBEPBVMUnit@@XZ",
+    "?TextAnchor@KVmlTextBoxStyle@vml@@QBE?AW4TextAnchorStyle@2@XZ",
+    "?RotateWithShape@KVmlTextBoxStyle@vml@@QBEHXZ",
+    "?TextBoxDistLeft@KVmlWpsTextBox@vml@@QBEPBVMUnit@@XZ",
+    "?TextBoxDistTop@KVmlWpsTextBox@vml@@QBEPBVMUnit@@XZ",
+    "?TextBoxDistRight@KVmlWpsTextBox@vml@@QBEPBVMUnit@@XZ",
+    "?TextBoxDistBottom@KVmlWpsTextBox@vml@@QBEPBVMUnit@@XZ",
+    "?Style@KVmlWpsTextBox@vml@@QBEPBVKVmlTextBoxStyle@2@XZ",
+    "?WpsTxbxContent@KVmlWpsTextBox@vml@@QBEPAUIWpsTxbxContent@@XZ",
+    "?IsDefaultDist@KVmlWpsTextBox@vml@@QBEHXZ",
+    "?IsWrapTextBox@KVmlWpsTextBox@vml@@QBEHXZ",
+    "?IsTextRotate@KVmlWpsTextBox@vml@@QBEHXZ",
+    "?IsTextResize@KVmlWpsTextBox@vml@@QBEHXZ",
+    "?InnerWidth@KVmlWpsTextBox@vml@@QBEHXZ",
+    "?InnerHeight@KVmlWpsTextBox@vml@@QBEHXZ",
+    "?addChild@AbstractObject@@IAEXPAV1@@Z",
+    "?setDocBarcode@AbstractShape@drawing@@QAEX_N@Z",
+    "?setDocBarcodeText@AbstractShape@drawing@@QAEXPB_W@Z",
+    "?addExtDataToShape@AbstractShape@drawing@@QAEXPA_W0@Z",
+    "_XCreateFastStreamSpecial",
+    "??4Color@drawing@@QAEAAV01@ABV01@@Z",
+    "??0KVmlOleData@vml@@QAE@XZ",
+    "?SetShapeIdStr@KVmlOleData@vml@@QAEXABVWStr@@@Z",
+    "?SetProgId@KVmlOleData@vml@@QAEXABVWStr@@@Z",
+    "?SetAspectType@KVmlOleData@vml@@QAEXABVWStr@@@Z",
+    "?SetLinkStr@KVmlOleData@vml@@QAEXABVWStr@@@Z",
+    "?SetLink@KVmlOleData@vml@@QAEXH@Z",
+    "?SetLocked@KVmlOleData@vml@@QAEXH@Z",
+    "?SetUpdateMode@KVmlOleData@vml@@QAEXW4VmlOleUpdateMode@2@@Z",
+    "?SetLinkType@KVmlOleData@vml@@QAEXW4VmlOleLinkType@2@@Z",
+    "??0KVmlCtrolData@vml@@QAE@XZ",
+    "?SetClassId@KVmlCtrolData@vml@@QAEXABVWStr@@@Z",
+    "?SetShapeId@KVmlCtrolData@vml@@QAEXABVWStr@@@Z",
+    "?GetWebExtensionRef@ShapeProperties@@QBE?AVWStr@@XZ",
+    "?GetOle@ShapeProperties@@QBEPBUOlePr@@XZ",
+    "?GetActiveX@ShapeProperties@@QBEPBUActiveXPr@@XZ",
+    "?GetShapeType@DmlShape@@QBEABW4ShapeType@1@XZ",
+    "?IsNormalShape@DmlShape@@QBEHXZ",
+    "?IsGroupShape@DmlShape@@QBEHXZ",
+    "?IsCanvas@DmlShape@@QBEHXZ",
+    "?GetNvDrawingPr@DmlShape@@QAEPBUNvDrawingPr@@XZ",
+    "?GetSpPr@DmlShape@@QAEPAVShapeProperties@@XZ",
+    "?GetCompatExtSpid@DmlShape@@QBEABVWStr@@XZ",
+    "?IsChild@DmlShape@@QBEHXZ",
+    "?GetWpsDmlTextBox@NormalShape@@QBEPAUWpsDmlTextBox@@XZ",
+    "??B?$safe_bool@V?$KsoAtomWrapper@VFillData@drawing@@@@@@QBEP80@BEXXZXZ",
+    "?type@Fill@drawing@@QBE?AW4FillType@2@XZ",
+    "?color@Fill@drawing@@QBEABVColor@2@XZ",
+    "??4Fill@drawing@@QAEAAV01@ABV01@@Z",
+    "??B?$safe_bool@V?$KsoAtomWrapper@VOutlineData@drawing@@@@@@QBEP80@BEXXZXZ",
+    "?hasFill@Outline@drawing@@QBE_NXZ",
+    "?fill@Outline@drawing@@QBEABVFill@2@XZ",
+    "?hasWidth@Outline@drawing@@QBE_NXZ",
+    "?width@Outline@drawing@@QBENXZ",
+    "??1StyleMatrixReference@drawing@@UAE@XZ",
+    "?lineReference@ShapeStyle@drawing@@QBE?AVStyleMatrixReference@2@XZ",
+    "?setRgbColor@Brush@ink@drawing@@QAEXI@Z",
+    "?setTransparency@Brush@ink@drawing@@QAEXH@Z",
+    "?setWidth@Brush@ink@drawing@@QAEXN@Z",
+    "?setWidthUnit@Brush@ink@drawing@@QAEXW4Length@Units@23@@Z",
+    "?setHeight@Brush@ink@drawing@@QAEXN@Z",
+    "?setHeightUnit@Brush@ink@drawing@@QAEXW4Length@Units@23@@Z",
+    "?getWidthBy@Brush@ink@drawing@@QBENW4Length@Units@23@@Z",
+    "?getHeightBy@Brush@ink@drawing@@QBENW4Length@Units@23@@Z",
+    "?clearBuffer@Ink@ink@drawing@@QAEXXZ",
+    "?getBrushMap@Ink@ink@drawing@@QAEPBV?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VBrush@ink@drawing@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VBrush@ink@drawing@@@std@@@2@@std@@XZ",
+    "?mutableInk@AbstractShape@drawing@@QAEAAVInk@ink@2@XZ",
+    "?hasTextBox@AbstractShape@drawing@@QBE_NXZ",
+    "?hasChart@AbstractShape@drawing@@QBE_NXZ",
+    "?convert@ColorConverter@drawing@@SAIPBVColor@2@PBVSchemeColorInterpreter@2@_N@Z",
+    "??0WStr@@QAE@PB_WI@Z",
+    "?GetMode@DmlColor@@QBE?AW4ClrMode@1@XZ",
+    "?GetTransList@DmlColor@@QBEPBV?$vector@UCTAtom@@V?$allocator@UCTAtom@@@std@@@std@@XZ",
+    "?Good@DmlColor@@QBEHXZ",
+    "?GetRbgClr@DmlColor@@QBEPAURgbClr@@XZ",
+    "?GetCrbgClr@DmlColor@@QBEPAUCRgbClr@@XZ",
+    "?GetHslClr@DmlColor@@QBEPAUHslClr@@XZ",
+    "?GetSysClr@DmlColor@@QBEPAUSysClr@@XZ",
+    "?GetShmClr@DmlColor@@QBEPAUShmClr@@XZ",
+    "?GetPrstClr@DmlColor@@QBEPAUPrstClr@@XZ",
+    "?GetSpotClr@DmlColor@@QBEPAUSpotClr@@XZ",
+    "?HasKumimoji@TextRunPr@@QBEHXZ",
+    "?GetKumimoji@TextRunPr@@QBEHXZ",
+    "?HasFontSize@TextRunPr@@QBEHXZ",
+    "?GetFontSize@TextRunPr@@QBEHXZ",
+    "?HasBold@TextRunPr@@QBEHXZ",
+    "?GetBold@TextRunPr@@QBEHXZ",
+    "?HasItalic@TextRunPr@@QBEHXZ",
+    "?GetItalic@TextRunPr@@QBEHXZ",
+    "?HasUnderlineType@TextRunPr@@QBEHXZ",
+    "?GetUnderlineType@TextRunPr@@QBE?AW4TextUnderlineType@@XZ",
+    "?HasStrike@TextRunPr@@QBEHXZ",
+    "?GetStrike@TextRunPr@@QBE?AW4TextStrikeType@@XZ",
+    "?HasKern@TextRunPr@@QBEHXZ",
+    "?GetKern@TextRunPr@@QBEIXZ",
+    "?HasCap@TextRunPr@@QBEHXZ",
+    "?GetCap@TextRunPr@@QBE?AW4TextCapsType@@XZ",
+    "?HasBaseline@TextRunPr@@QBEHXZ",
+    "?GetBaseline@TextRunPr@@QBEHXZ",
+    "?HasLine@TextRunPr@@QBEHXZ",
+    "?GetLine@TextRunPr@@QBEPAULine@@XZ",
+    "?HasFill@TextRunPr@@QBEHXZ",
+    "?GetFill@TextRunPr@@QBEPAUFill@@XZ",
+    "?HasEffectList@TextRunPr@@QBEHXZ",
+    "?GetEffectList@TextRunPr@@QBEPAVEffectList@@XZ",
+    "?HasHighlightColor@TextRunPr@@QBEHXZ",
+    "?GetHighlightColor@TextRunPr@@QBEPAVDmlColor@@XZ",
+    "?HasUnderlineFill@TextRunPr@@QBEHXZ",
+    "?GetUnderlineFill@TextRunPr@@QBEPAUTextUnderlineFill@@XZ",
+    "?HasLtFont@TextRunPr@@QBEHXZ",
+    "?GetLtFont@TextRunPr@@QBEABUDmlFont@@XZ",
+    "?HasEaFont@TextRunPr@@QBEHXZ",
+    "?GetEaFont@TextRunPr@@QBEABUDmlFont@@XZ",
+    "?HasCsFont@TextRunPr@@QBEHXZ",
+    "?GetCsFont@TextRunPr@@QBEABUDmlFont@@XZ",
+    "?HasSymFont@TextRunPr@@QBEHXZ",
+    "?GetSymFont@TextRunPr@@QBEABUDmlFont@@XZ",
+    "?GetHlinkClick@TextRunPr@@QBEPBUDmlHyperlink@@XZ",
+    "?SetBasePr@TextRunPr@@QAEXPAV1@@Z",
+    "?GetRunPr@TextRun@@QBEPBVTextRunPr@@XZ",
+    "?GetRunType@TextRun@@QBE?AW4TextRunType@1@XZ",
+    "?GetRunText@TextRun@@QBE?BVWStr@@XZ",
+    "??1BulletColor@@QAE@XZ",
+    "?SetBasePr@TextParaPr@@QAEXPAV1@@Z",
+    "?GetDefRunPr@TextParaPr@@QAEPAVTextRunPr@@XZ",
+    "?HasLeftMargin@TextParaPr@@QBEHXZ",
+    "?GetLeftMargin@TextParaPr@@QBEHXZ",
+    "?HasRightMargin@TextParaPr@@QBEHXZ",
+    "?GetRightMargin@TextParaPr@@QBEHXZ",
+    "?GetLevel@TextParaPr@@QBEIXZ",
+    "?HasIndent@TextParaPr@@QBEHXZ",
+    "?GetIndent@TextParaPr@@QBEHXZ",
+    "?HasTextAlign@TextParaPr@@QBEHXZ",
+    "?GetTextAlign@TextParaPr@@QBE?AW4TextAlignType@@XZ",
+    "?HasRightToLeft@TextParaPr@@QBEHXZ",
+    "?GetRightToLeft@TextParaPr@@QBEHXZ",
+    "?HasEaLineBreak@TextParaPr@@QBEHXZ",
+    "?GetEaLineBreak@TextParaPr@@QBEHXZ",
+    "?HasFontAlign@TextParaPr@@QBEHXZ",
+    "?GetFontAlign@TextParaPr@@QBE?AW4TextFontAlignType@@XZ",
+    "?HasLatinLineBreak@TextParaPr@@QBEHXZ",
+    "?GetLatinLineBreak@TextParaPr@@QBEHXZ",
+    "?HasHangingPunct@TextParaPr@@QBEHXZ",
+    "?GetHangingPunct@TextParaPr@@QBEHXZ",
+    "?HasLineSpacing@TextParaPr@@QBEHXZ",
+    "?GetLineSpacing@TextParaPr@@QBE?AUTextSpacing@@XZ",
+    "?HasSpacingBefore@TextParaPr@@QBEHXZ",
+    "?GetSpacingBefore@TextParaPr@@QBE?AUTextSpacing@@XZ",
+    "?HasSpacingAfter@TextParaPr@@QBEHXZ",
+    "?GetSpacingAfter@TextParaPr@@QBE?AUTextSpacing@@XZ",
+    "?HasBulletColor@TextParaPr@@QBEHXZ",
+    "?GetBulletColor@TextParaPr@@QBE?AUBulletColor@@XZ",
+    "?HasBulletSize@TextParaPr@@QBEHXZ",
+    "?GetBulletSize@TextParaPr@@QBE?AUBulletSize@@XZ",
+    "?HasBulletFont@TextParaPr@@QBEHXZ",
+    "?GetBulletFont@TextParaPr@@QBEPBUBulletFont@@XZ",
+    "?HasBullet@TextParaPr@@QBEHXZ",
+    "?GetBullet@TextParaPr@@QBEPBUTextBullet@@XZ",
+    "?HasTabLst@TextParaPr@@QBEHXZ",
+    "?GetTabLst@TextParaPr@@QBEPBV?$vector@UDmlTabStop@@V?$allocator@UDmlTabStop@@@std@@@std@@XZ",
+    "?GetParaPr@TextPara@@QBEPBVTextParaPr@@XZ",
+    "?GetContentItemCount@TextPara@@QBEIXZ",
+    "?GetContentItem@TextPara@@QBEPBUTextParaContentItem@@I@Z",
+    "?GetLvlStyle@TextStyleList@@QBEPAVTextParaPr@@I@Z",
+    "?GetStyleList@TextBody@@QBEPBVTextStyleList@@XZ",
+    "?GetParaCount@TextBody@@QBEIXZ",
+    "?GetPara@TextBody@@QBEPBVTextPara@@I@Z",
+    "?IsEmbed@Blip@@QAEABHXZ",
+    "?GetGlowEffect@EffectList@@QBEPAUGlowEffect@@XZ",
+    "?GetOuterShadowEffect@EffectList@@QBEPAUOuterShadowEffect@@XZ",
+    "?GetReflectionEffect@EffectList@@QBEPAUReflectionEffect@@XZ",
+    "?Count@Math@@QBEIXZ",
+    "?GetAt@Math@@QBEPBUMathContentItem@@I@Z",
+    "?GetMathRunPr@MathRun@@QBEPAUMathRunPr@@XZ",
+    "?GetMathParaPr@MathPara@@QBEPBUMathParaPr@@XZ",
+    "?GetMathAt@MathPara@@QBEPBUMath@@I@Z",
+    "?Count@MathPara@@QBEIXZ",
+    "?GetMathElement@MathElements@@QBEPAUMathArg@@I@Z",
+    "?Count@MathElements@@QBEIXZ",
+    "?GetMatrixRow@MathMatrix@@QBEPAUMathElements@@I@Z",
+    "?GetMatrixRowCount@MathMatrix@@QBEIXZ",
+    "?unique@KsoAtomData@@QAE_NXZ",
+    "??0Outline@drawing@@QAE@XZ",
+    "?GetBwMode@ShapeProperties@@QBEABW4BlackWhiteMode@@PAH@Z",
+    "?GetGroupTransform2D@ShapeProperties@@QBEPBUGroupTransform2D@@XZ",
+    "?GetTransform2D@ShapeProperties@@QBEPBUTransform2D@@XZ",
+    "?GetPrstGeom@ShapeProperties@@QBEPBUPresetGeometry2D@@XZ",
+    "?GetCustGeom@ShapeProperties@@QBEPBUCustomGeometry2D@@XZ",
+    "?GetFill@ShapeProperties@@QBEPBUFill@@XZ",
+    "?GetLine@ShapeProperties@@QBEPBULine@@XZ",
+    "?GetEffectList@ShapeProperties@@QAEPAVEffectList@@XZ",
+    "?GetScene3D@ShapeProperties@@QBEPBUScene3D@@XZ",
+    "?GetShape3D@ShapeProperties@@QBEPBUShape3D@@XZ",
+    "?GetJdeControlRef@ShapeProperties@@QAE?AVWStr@@XZ",
+    "?GetWebExtensionUrl@ShapeProperties@@QBE?AVWStr@@XZ",
+    "?GetMediaInfoRid@ShapeProperties@@QBE?AVWStr@@XZ",
+    "?GetMediaInfoName@ShapeProperties@@QBE?AVWStr@@XZ",
+    "?GetFill@BackgroundFormating@@QBEPBUFill@@XZ",
+    "?GetEffectList@BackgroundFormating@@QBEPBVEffectList@@XZ",
+    "?GetLine@WholeE2oFormating@@QBEPBULine@@XZ",
+    "?GetEffectList@WholeE2oFormating@@QBEPBVEffectList@@XZ",
+    "??1EffectList@drawing@@QAE@XZ",
+    "??0Scene3D@drawing@@QAE@XZ",
+    "??0Shape3D@drawing@@QAE@XZ",
+    "?setLock@AbstractShape@drawing@@QAEXW4ShapeLock@2@_N@Z",
+    "?setScene3D@AbstractShape@drawing@@QAEXABVScene3D@2@@Z",
+    "?setShape3D@AbstractShape@drawing@@QAEXABVShape3D@2@@Z",
+    "?setTitle@AbstractShape@drawing@@QAEXPB_W@Z",
+    "?setDescription@AbstractShape@drawing@@QAEXPB_W@Z",
+    "?setMediaPath@AbstractShape@drawing@@QAEXPB_W@Z",
+    "?setTextBox@AbstractShape@drawing@@QAEX_N@Z",
+    "?setPreferRelativeRisize@AbstractShape@drawing@@QAEX_N@Z",
+    "?setBlackWhiteMode@AbstractShape@drawing@@QAEXW4BlackWhiteMode@2@@Z",
+    "?setHyperlink@AbstractShape@drawing@@QAEXABVShapeHyperlink@2@@Z",
+    "?setButton@AbstractShape@drawing@@QAEX_N@Z",
+    "?mutableEffects@AbstractShape@drawing@@QAE?AVEffectList@2@XZ",
+    "??0ShapeHyperlink@drawing@@QAE@XZ",
+    "??1ShapeHyperlink@drawing@@QAE@XZ",
+    "?SetAddress@ShapeHyperlink@drawing@@QAEJPB_W@Z",
+    "?SetSubAddress@ShapeHyperlink@drawing@@QAEJPB_W@Z",
+    "?SetScreenTip@ShapeHyperlink@drawing@@QAEJPB_W@Z",
+    "?append@WStr@@QAEAAV1@I_W@Z",
+    "??AWStr@@QBEAB_WH@Z",
+    "?getSystem@Color@drawing@@QBE?AW4SystemColor@12@XZ",
+    "?setAutoColor@Color@drawing@@QAEX_N@Z",
+    "??0Fill@drawing@@QAE@ABVColor@1@@Z",
+    "?hasColor@Fill@drawing@@QBE_NXZ",
+    "?IsSchemeFont@DmlFont@@QBEHXZ",
+    "?HasLang@TextRunPr@@QBEHXZ",
+    "?GetLang@TextRunPr@@QBE?AVWStr@@XZ",
+    "?HasAltLang@TextRunPr@@QBEHXZ",
+    "?GetAltLang@TextRunPr@@QBE?AVWStr@@XZ",
+    "?HasSpacing@TextRunPr@@QBEHXZ",
+    "?GetSpacing@TextRunPr@@QBEHXZ",
+    "?HasNormalizeH@TextRunPr@@QBEHXZ",
+    "?GetNormalizeH@TextRunPr@@QBEHXZ",
+    "?HasNoProof@TextRunPr@@QBEHXZ",
+    "?GetNoProof@TextRunPr@@QBEHXZ",
+    "?HasDirty@TextRunPr@@QBEHXZ",
+    "?GetDirty@TextRunPr@@QBEHXZ",
+    "?HasSpellErr@TextRunPr@@QBEHXZ",
+    "?GetSpellErr@TextRunPr@@QBEHXZ",
+    "?HasSmtClean@TextRunPr@@QBEHXZ",
+    "?GetSmtClean@TextRunPr@@QBEHXZ",
+    "?HasEffectDag@TextRunPr@@QBEHXZ",
+    "?GetEffectDag@TextRunPr@@QBEPAVEffectContainer@@XZ",
+    "?HasUnderlineLine@TextRunPr@@QBEHXZ",
+    "?GetUnderlineLine@TextRunPr@@QBEPAUTextUnderlineLine@@XZ",
+    "?GetFieldId@TextField@@QAEABVWStr@@XZ",
+    "?GetFieldType@TextField@@QAEABVWStr@@XZ",
+    "?GetParaPr@TextField@@QBEPAVTextParaPr@@XZ",
+    "?HasLevel@TextParaPr@@QBEHXZ",
+    "?HasDefaultTabSize@TextParaPr@@QBEHXZ",
+    "?GetDefaultTabSize@TextParaPr@@QBEHXZ",
+    "?GetEndParaRunPr@TextPara@@QBEPBVTextRunPr@@XZ",
+    "?GetDefPPr@TextStyleList@@QBEPAVTextParaPr@@XZ",
+    "??0EffectDag@drawing@@QAE@XZ",
+    "??1EffectDag@drawing@@QAE@XZ",
+    "?setInner@DlEffectDag@drawing@@QAEXABVEffectDag@2@@Z",
+    "?NewInstance@DlEffectDag@drawing@@SAPAV12@XZ",
+    "??0EffectList@drawing@@QAE@XZ",
+    "?ensureData@EffectList@drawing@@QAEXXZ",
+    "?setInner@DlEffectList@drawing@@QAEXABVEffectList@2@@Z",
+    "?NewInstance@DlEffectList@drawing@@SAPAV12@XZ",
+    "?setFill@Outline@drawing@@QAEXABVFill@2@@Z",
+    "??0TextBulletColor@drawing@@QAE@ABVColor@1@@Z",
+    "??0TextBulletColor@drawing@@QAE@_N@Z",
+    "??1TextBulletColor@drawing@@QAE@XZ",
+    "?setInner@DlTextBulletColor@drawing@@QAEXABVTextBulletColor@2@@Z",
+    "?NewInstance@DlTextBulletColor@drawing@@SAPAV12@XZ",
+    "??0TextBulletFont@drawing@@QAE@H@Z",
+    "??0TextBulletFont@drawing@@QAE@_N@Z",
+    "??1TextBulletFont@drawing@@QAE@XZ",
+    "?setInner@DlTextBulletFont@drawing@@QAEXABVTextBulletFont@2@@Z",
+    "?NewInstance@DlTextBulletFont@drawing@@SAPAV12@XZ",
+    "??0TextUnderlineFill@drawing@@QAE@ABVFill@1@@Z",
+    "??0TextUnderlineFill@drawing@@QAE@_N@Z",
+    "??1TextUnderlineFill@drawing@@QAE@XZ",
+    "??0KWebExtensionPartHandler@drawing@@QAE@XZ",
+    "?NewInstance@DlTextUnderlineFill@drawing@@SAPAV12@XZ",
+    "??0AutoListHelper@drawing@@QAE@XZ",
+    "?getAutoListIndex@AutoListHelper@drawing@@QAEHHHHHPAUITextStream@@AA_N@Z",
+    "?getBuBlipIndex@AutoListHelper@drawing@@QAEHHPAUITextStream@@@Z",
+    "?updateAutoNum@AutoListHelper@drawing@@QAEXHHH_N0@Z",
+    "?getBeforeParaCount@AutoListHelper@drawing@@QAEHXZ",
+    "??1AutoListHelper@drawing@@QAE@XZ",
+    "matchFieldTextTypeEx",
+    "ord#13",
+    "ord#12",
+    "?languageMap@drawing@@3PAU?$EnumMap@W4KsoLanguageID@oldapi@@@1@A",
+    "??0Angle@drawing@@QAE@H@Z",
+    "??1Angle@drawing@@UAE@XZ",
+    "?GetValue@AdjustCoord@@QBEHAA_J@Z",
+    "?GetScene3D@TextBodyPr@@QBEPBUScene3D@@XZ",
+    "?GetShape3D@TextBodyPr@@QBEPBUShape3D@@XZ",
+    "?GetBodyPr@TextBody@@QBEPBUTextBodyPr@@XZ",
+    "?GetWordArt@ShapeProperties@@QBEPBUWordArtPr@@XZ",
+    "?GetHoriLine@ShapeProperties@@QBEPBUHoriLinePr@@XZ",
+    "?GetNormalEastAsianFlow@NormalShape@@QAEHXZ",
+    "?GetNvShapePr@NormalShape@@QAEPBUNvShapeDrawingPr@@XZ",
+    "?GetNvCxnShapePr@NormalShape@@QAEPBUNvCxnShapeDrawingPr@@XZ",
+    "?GetShapeStyle@NormalShape@@QAEPBUDmlShapeStyle@@XZ",
+    "?GetTextBody@NormalShape@@QAEPAVTextBody@@XZ",
+    "?GetTextBodyPr@NormalShape@@QBEPBUTextBodyPr@@XZ",
+    "?GetNvCxnShapeDrawingPr@ConnectionShape@@QAEPBUNvCxnShapeDrawingPr@@XZ",
+    "?GetShapeStyle@ConnectionShape@@QAEPBUDmlShapeStyle@@XZ",
+    "?GetNvPicDrawingPr@DmlPicture@@QAEPBUNvPictureDrawingPr@@XZ",
+    "?GetBlipFill@DmlPicture@@QAEPBUBlipFill@@XZ",
+    "?GetNvGraphicFramePr@GraphicFrame@@QAEPBUNvGraphicFrameDrawingPr@@XZ",
+    "?GetGraphicData@GraphicFrame@@QAEPBVGraphicData@@XZ",
+    "?GetNvGrpSpPr@DmlGroupShape@@QAEPBUNvGroupShapeDrawingPr@@XZ",
+    "?GetBg@DmlCanvas@@QBEPBUBackgroundFormating@@XZ",
+    "?GetWhole@DmlCanvas@@QBEPBUWholeE2oFormating@@XZ",
+    "?getNvPr@NvContentPartPr@@QAEPAUNvDrawingPr@@XZ",
+    "?getNvContentPartPr@ContentPart@@QAEPAVNvContentPartPr@@XZ",
+    "?getBwMode@ContentPart@@QBE?AW4BlackWhiteMode@@XZ",
+    "??0StyleMatrixReference@drawing@@QAE@I@Z",
+    "??0FontReference@drawing@@QAE@W4FontCollectionIndex@1@@Z",
+    "??1FontReference@drawing@@UAE@XZ",
+    "??0ShapeStyle@drawing@@QAE@XZ",
+    "??1ShapeStyle@drawing@@QAE@XZ",
+    "?setLineReference@ShapeStyle@drawing@@QAEXABVStyleMatrixReference@2@@Z",
+    "?fillReference@ShapeStyle@drawing@@QBE?AVStyleMatrixReference@2@XZ",
+    "?setFillReference@ShapeStyle@drawing@@QAEXABVStyleMatrixReference@2@@Z",
+    "?effectReference@ShapeStyle@drawing@@QBE?AVStyleMatrixReference@2@XZ",
+    "?setEffectReference@ShapeStyle@drawing@@QAEXABVStyleMatrixReference@2@@Z",
+    "?setFontReference@ShapeStyle@drawing@@QAEXABVFontReference@2@@Z",
+    "??0Blip@drawing@@QAE@PAUIKBlipAtom@@@Z",
+    "??1Blip@drawing@@QAE@XZ",
+    "?setType@Fill@drawing@@QAEXW4FillType@2@@Z",
+    "?setBlip@Fill@drawing@@QAEXABVBlip@2@@Z",
+    "?setAdjustValue@Geometry2D@drawing@@QAEXPBDN@Z",
+    "?isInk@AbstractShape@drawing@@QBE_NXZ",
+    "?style@AbstractShape@drawing@@QBEABVShapeStyle@2@XZ",
+    "?setStyle@AbstractShape@drawing@@QAEXABVShapeStyle@2@@Z",
+    "?hasPictureProp@AbstractShape@drawing@@QBE_NXZ",
+    "?removePictureProp@AbstractShape@drawing@@QAEXXZ",
+    "?setNormalEastAsianFlow@AbstractShape@drawing@@QAEX_N@Z",
+    "?setPicture@AbstractShape@drawing@@QAEXABVFill@2@@Z",
+    "?mutablePicture@AbstractShape@drawing@@QAE?AVFill@2@XZ",
+    "?getLockedCanvas@AbstractShape@drawing@@QBEPAVAbstractModel@@XZ",
+    "?setChildOffset@GroupShape@drawing@@QAEXABVQPointF@kso_qt@@@Z",
+    "?setChildExtents@GroupShape@drawing@@QAEXABVQSizeF@kso_qt@@@Z",
+    "??0KThemeHelper@drawing@@QAE@XZ",
+    "?setThemeAgent@KThemeHelper@drawing@@QAEXPBUIThemeAgent@2@@Z",
+    "?setDrawingHelper@SourceFormatKeeper@drawing@@SAXPAUIKDrawingHelper@2@@Z",
+    "?pushShape@SourceFormatKeeper@drawing@@SAXPAVAbstractShape@2@@Z",
+    "?popShape@SourceFormatKeeper@drawing@@SAXXZ",
+    "?convertFillRef@SourceFormatKeeper@drawing@@SAXABVStyleMatrixReference@2@@Z",
+    "?convertLineRef@SourceFormatKeeper@drawing@@SAXABVStyleMatrixReference@2@@Z",
+    "?convertEffectRef@SourceFormatKeeper@drawing@@SAXABVStyleMatrixReference@2@@Z",
+    "??0PositiveFixedAngle@drawing@@QAE@H@Z",
+    "?setCrgb@Color@drawing@@QAEAAV12@NNN@Z",
+    "?setHsl@Color@drawing@@QAEAAV12@VPositiveFixedAngle@2@NN@Z",
+    "?setPreset@Color@drawing@@QAEAAV12@W4PresetColor@12@@Z",
+    "?setSystem@Color@drawing@@QAEAAV12@W4SystemColor@12@I@Z",
+    "?GetTransList@DmlColor@@QAEPAV?$vector@UCTAtom@@V?$allocator@UCTAtom@@@std@@@std@@XZ",
+    "?setMapping@SchemeColorMapping@drawing@@QAEXW4SchemeColor@Color@2@0@Z",
+    "?GetValue@ColorMapping@@QBE?AW4SHMCLR@@W4MAPCLR@@PAH@Z",
+    "?GetMatrixColumnPr@MathMatrixColumnsPr@@QAEPAUMathMatrixColumnPr@@I@Z",
+    "?Count@MathMatrixColumnsPr@@QAEIXZ",
+    "??0RelativeRect@kpt@@QAE@NNNN@Z",
+    "??1PositiveFixedAngle@drawing@@UAE@XZ",
+    "??4PositiveFixedAngle@drawing@@QAEAAV01@$$QAV01@@Z",
+    "?GetFlip@GradFill@@QBEABW4TileFlipMode@@XZ",
+    "?IsRotWithShape@GradFill@@QBEABHXZ",
+    "?GetLinearShade@GradFill@@QAEPAULinearShadePr@@XZ",
+    "?GetPathShade@GradFill@@QAEPAUPathShadePr@@XZ",
+    "?GetTileRect@GradFill@@QBEPBURelativeRectangle@@XZ",
+    "?GetGradStopList@GradFill@@QAEPAV?$vector@UGStop@@V?$allocator@UGStop@@@std@@@std@@XZ",
+    "??1GradientStop@drawing@@QAE@XZ",
+    "??0Svg@drawing@@QAE@PAUIKBlipAtom@@@Z",
+    "??0Svg@drawing@@QAE@$$QAV01@@Z",
+    "??4Svg@drawing@@QAEAAV01@V01@@Z",
+    "??1Svg@drawing@@QAE@XZ",
+    "?setCachePngBlipAtom@Svg@drawing@@QAEXPAUIKBlipAtom@@@Z",
+    "?count@Effects@drawing@@QBEHXZ",
+    "?append@Effects@drawing@@QAEXABVAbstractEffect@2@@Z",
+    "?clear@Effects@drawing@@QAEXXZ",
+    "??0ArtisticBlurEffect@drawing@@QAE@XZ",
+    "??1ArtisticBlurEffect@drawing@@UAE@XZ",
+    "??0ArtisticCementEffect@drawing@@QAE@XZ",
+    "??1ArtisticCementEffect@drawing@@UAE@XZ",
+    "??0ArtisticChalkSketchEffect@drawing@@QAE@XZ",
+    "??1ArtisticChalkSketchEffect@drawing@@UAE@XZ",
+    "??0ArtisticCrisscrossEtchingEffect@drawing@@QAE@XZ",
+    "??1ArtisticCrisscrossEtchingEffect@drawing@@UAE@XZ",
+    "??0ArtisticCutoutEffect@drawing@@QAE@XZ",
+    "??1ArtisticCutoutEffect@drawing@@UAE@XZ",
+    "??0ArtisticFilmGrainEffect@drawing@@QAE@XZ",
+    "??1ArtisticFilmGrainEffect@drawing@@UAE@XZ",
+    "??0ArtisticGlassEffect@drawing@@QAE@XZ",
+    "??1ArtisticGlassEffect@drawing@@UAE@XZ",
+    "??0ArtisticGlowDiffusedEffect@drawing@@QAE@XZ",
+    "??1ArtisticGlowDiffusedEffect@drawing@@UAE@XZ",
+    "??0ArtisticGlowEdgesEffect@drawing@@QAE@XZ",
+    "??1ArtisticGlowEdgesEffect@drawing@@UAE@XZ",
+    "??0ArtisticLightScreenEffect@drawing@@QAE@XZ",
+    "??1ArtisticLightScreenEffect@drawing@@UAE@XZ",
+    "??0ArtisticLineDrawingEffect@drawing@@QAE@XZ",
+    "??1ArtisticLineDrawingEffect@drawing@@UAE@XZ",
+    "??0ArtisticMarkerEffect@drawing@@QAE@XZ",
+    "??1ArtisticMarkerEffect@drawing@@UAE@XZ",
+    "??0ArtisticMosiaicBubblesEffect@drawing@@QAE@XZ",
+    "??1ArtisticMosiaicBubblesEffect@drawing@@UAE@XZ",
+    "??0ArtisticPaintBrushEffect@drawing@@QAE@XZ",
+    "??1ArtisticPaintBrushEffect@drawing@@UAE@XZ",
+    "??0ArtisticPaintStrokesEffect@drawing@@QAE@XZ",
+    "??1ArtisticPaintStrokesEffect@drawing@@UAE@XZ",
+    "??0ArtisticPastelsSmoothEffect@drawing@@QAE@XZ",
+    "??1ArtisticPastelsSmoothEffect@drawing@@UAE@XZ",
+    "??0ArtisticPencilGrayscaleEffect@drawing@@QAE@XZ",
+    "??1ArtisticPencilGrayscaleEffect@drawing@@UAE@XZ",
+    "??0ArtisticPencilSketchEffect@drawing@@QAE@XZ",
+    "??1ArtisticPencilSketchEffect@drawing@@UAE@XZ",
+    "??0ArtisticPhotocopyEffect@drawing@@QAE@XZ",
+    "??1ArtisticPhotocopyEffect@drawing@@UAE@XZ",
+    "??0ArtisticPlasticWrapEffect@drawing@@QAE@XZ",
+    "??1ArtisticPlasticWrapEffect@drawing@@UAE@XZ",
+    "??0ArtisticTexturizerEffect@drawing@@QAE@XZ",
+    "??1ArtisticTexturizerEffect@drawing@@UAE@XZ",
+    "??0ArtisticWatercolorSpongeEffect@drawing@@QAE@XZ",
+    "??1ArtisticWatercolorSpongeEffect@drawing@@UAE@XZ",
+    "??0BackgroundRemovalEffect@drawing@@QAE@XZ",
+    "??1BackgroundRemovalEffect@drawing@@UAE@XZ",
+    "??0BrightnessContrastEffect@drawing@@QAE@XZ",
+    "??1BrightnessContrastEffect@drawing@@UAE@XZ",
+    "??0ColorTemperatureEffect@drawing@@QAE@XZ",
+    "??1ColorTemperatureEffect@drawing@@UAE@XZ",
+    "??0SaturationEffect@drawing@@QAE@XZ",
+    "??1SaturationEffect@drawing@@UAE@XZ",
+    "??0SharpenSoftenEffect@drawing@@QAE@XZ",
+    "??1SharpenSoftenEffect@drawing@@UAE@XZ",
+    "?setBlipAtom@PictureLayer@drawing@@QAEXPAUIKBlipAtom@@@Z",
+    "?effects@PictureLayer@drawing@@QAEAAVEffects@2@XZ",
+    "?setEffectName@PictureLayer@drawing@@QAEXABVks_wstring@kbase@@@Z",
+    "?setBlipAtom@Blip@drawing@@QAEXPAUIKBlipAtom@@@Z",
+    "?blipAtom@Blip@drawing@@QBEPAUIKBlipAtom@@XZ",
+    "?setUseLocalDpi@Blip@drawing@@QAEX_N@Z",
+    "?blipSvg@Blip@drawing@@QAEAAVSvg@2@XZ",
+    "?effects@Blip@drawing@@QAEAAVEffects@2@XZ",
+    "?imageLayer@Blip@drawing@@QAEAAVPictureLayer@2@XZ",
+    "?setBackgroundColor@Fill@drawing@@QAEXABVColor@2@@Z",
+    "?setPattern@Fill@drawing@@QAEXW4PresetPattern@2@@Z",
+    "?setShadeType@Fill@drawing@@QAEXW4FillShadeType@2@@Z",
+    "?setRotateWithShape@Fill@drawing@@QAEX_N@Z",
+    "?setTileFlip@Fill@drawing@@QAEXW4TileFlipMode@2@@Z",
+    "?setLinearAngle@Fill@drawing@@QAEXABVPositiveFixedAngle@2@@Z",
+    "?setAngleScaled@Fill@drawing@@QAEX_N@Z",
+    "?setFocusRectangle@Fill@drawing@@QAEXABURelativeRectangle@2@@Z",
+    "?setStops@Fill@drawing@@QAEXV?$vector@UGradientStop@drawing@@V?$allocator@UGradientStop@drawing@@@std@@@std@@@Z",
+    "?setTileRectangle@Fill@drawing@@QAEXABURelativeRectangle@2@@Z",
+    "?setStretched@Fill@drawing@@QAEX_N@Z",
+    "?setBlipDpi@Fill@drawing@@QAEXI@Z",
+    "?setSourceRectangle@Fill@drawing@@QAEXABURelativeRectangle@2@@Z",
+    "?setStretchRectangle@Fill@drawing@@QAEXABURelativeRectangle@2@@Z",
+    "?setTileHorizontalOffset@Fill@drawing@@QAEXN@Z",
+    "?setTileVerticalOffset@Fill@drawing@@QAEXN@Z",
+    "?setTileHorizontalRatio@Fill@drawing@@QAEXN@Z",
+    "?setTileVerticalRatio@Fill@drawing@@QAEXN@Z",
+    "?setTileAlignment@Fill@drawing@@QAEXW4RectangleAlignment@2@@Z",
+    "?mutableBlip@Fill@drawing@@QAEAAVBlip@2@XZ",
+    "??0BlurEffect@drawing@@QAE@XZ",
+    "??1BlurEffect@drawing@@UAE@XZ",
+    "??0FillOverlayEffect@drawing@@QAE@XZ",
+    "??1FillOverlayEffect@drawing@@UAE@XZ",
+    "??0AlphaBiLevelEffect@drawing@@QAE@N@Z",
+    "??1AlphaBiLevelEffect@drawing@@UAE@XZ",
+    "??0AlphaCeilingEffect@drawing@@QAE@XZ",
+    "??1AlphaCeilingEffect@drawing@@UAE@XZ",
+    "??0AlphaFloorEffect@drawing@@QAE@XZ",
+    "??1AlphaFloorEffect@drawing@@UAE@XZ",
+    "?add@AlphaInverseEffect@drawing@@QAEPAVColor@2@XZ",
+    "??0AlphaInverseEffect@drawing@@QAE@XZ",
+    "??1AlphaInverseEffect@drawing@@UAE@XZ",
+    "??0AlphaModulateFixedEffect@drawing@@QAE@N@Z",
+    "??1AlphaModulateFixedEffect@drawing@@UAE@XZ",
+    "??0AlphaReplaceEffect@drawing@@QAE@N@Z",
+    "??1AlphaReplaceEffect@drawing@@UAE@XZ",
+    "??0BiLevelEffect@drawing@@QAE@N@Z",
+    "??1BiLevelEffect@drawing@@UAE@XZ",
+    "??0ColorChangeEffect@drawing@@QAE@ABVColor@1@0_N@Z",
+    "?setInner@DlTextUnderlineFill@drawing@@QAEXABVTextUnderlineFill@2@@Z",
+    "??0ColorReplaceEffect@drawing@@QAE@ABVColor@1@@Z",
+    "??1ColorReplaceEffect@drawing@@UAE@XZ",
+    "??0DuotoneEffect@drawing@@QAE@XZ",
+    "??1DuotoneEffect@drawing@@UAE@XZ",
+    "??0GrayscaleEffect@drawing@@QAE@XZ",
+    "??1GrayscaleEffect@drawing@@UAE@XZ",
+    "??0HSLEffect@drawing@@QAE@XZ",
+    "??1HSLEffect@drawing@@UAE@XZ",
+    "??0LuminanceEffect@drawing@@QAE@NN@Z",
+    "??1LuminanceEffect@drawing@@UAE@XZ",
+    "??0TintEffect@drawing@@QAE@XZ",
+    "??1TintEffect@drawing@@UAE@XZ",
+    "?No@Fill@drawing@@2V12@A",
+    "?Group@Fill@drawing@@2V12@A",
+    "?IsPresetDash@Line@@QBEHXZ",
+    "?setDashType@Outline@drawing@@QAEXW4LineDashType@2@@Z",
+    "?setJoinType@Outline@drawing@@QAEXW4LineJoinType@2@@Z",
+    "?setMiterLimit@Outline@drawing@@QAEXN@Z",
+    "?setHeadEndType@Outline@drawing@@QAEXW4LineEndType@2@@Z",
+    "?setHeadEndWidth@Outline@drawing@@QAEXW4LineEndWidth@2@@Z",
+    "?setHeadEndLength@Outline@drawing@@QAEXW4LineEndLength@2@@Z",
+    "?setTailEndType@Outline@drawing@@QAEXW4LineEndType@2@@Z",
+    "?setTailEndWidth@Outline@drawing@@QAEXW4LineEndWidth@2@@Z",
+    "?setTailEndLength@Outline@drawing@@QAEXW4LineEndLength@2@@Z",
+    "?setWidth@Outline@drawing@@QAEXN@Z",
+    "?setEndingCap@Outline@drawing@@QAEXW4LineCap@2@@Z",
+    "?setCompoundLine@Outline@drawing@@QAEXW4CompoundLine@2@@Z",
+    "?setAlignment@Outline@drawing@@QAEXW4PenAlignment@2@@Z",
+    "?setCustomDash@Outline@drawing@@QAEXABV?$QVector@N@kso_qt@@@Z",
+    "?Valid@AdjustCoord@@QBEHXZ",
+    "?GetAdjustCoordType@AdjustCoord@@QBE?AW4CoordType@1@XZ",
+    "?GetGuideName@AdjustCoord@@QBEHAAVWStr@@@Z",
+    "??1GeomGuide@@QAE@XZ",
+    "?GetAvLst@CustomGeometry2D@@QBE?BV?$vector@UGeomGuide@@V?$allocator@UGeomGuide@@@std@@@std@@XZ",
+    "??0AdjArgument@drawing@@QAE@XZ",
+    "??0AdjArgument@drawing@@QAE@N@Z",
+    "??0AdjArgument@drawing@@QAE@PBD@Z",
+    "??0Path2D@drawing@@QAE@XZ",
+    "?addClose@Path2D@drawing@@QAEXXZ",
+    "?addMoveTo@Path2D@drawing@@QAEXABVAdjArgument@2@0@Z",
+    "?addLineTo@Path2D@drawing@@QAEXABVAdjArgument@2@0@Z",
+    "?addArcTo@Path2D@drawing@@QAEXABVAdjArgument@2@000@Z",
+    "?addQuadraticBezierTo@Path2D@drawing@@QAEXABVAdjArgument@2@000@Z",
+    "?addCubicBezierTo@Path2D@drawing@@QAEXABVAdjArgument@2@00000@Z",
+    "?set@Path2D@drawing@@AAEXI@Z",
+    "??0TextBoxRect@drawing@@QAE@XZ",
+    "?setLeft@TextBoxRect@drawing@@QAEXABVAdjArgument@2@@Z",
+    "?setRight@TextBoxRect@drawing@@QAEXABVAdjArgument@2@@Z",
+    "?setTop@TextBoxRect@drawing@@QAEXABVAdjArgument@2@@Z",
+    "?setBottom@TextBoxRect@drawing@@QAEXABVAdjArgument@2@@Z",
+    "?addGuide@CustomGeometry2D@drawing@@QAEXPBDW4Operation@Formula@2@ABVAdjArgument@2@22@Z",
+    "?addAdjustHandle@CustomGeometry2D@drawing@@QAEXW4ControlPointType@12@ABVAdjArgument@2@1111111@Z",
+    "?addPath@CustomGeometry2D@drawing@@QAEXPAVPath2D@2@@Z",
+    "?setTextBoxRect@CustomGeometry2D@drawing@@QAEXPAVTextBoxRect@2@@Z",
+    "?addConnectionSite@CustomGeometry2D@drawing@@QAEXABVConnectionSite@2@@Z",
+    "?setPresetGeometry@AbstractShape@drawing@@QAEXW4PresetShapeType@2@@Z",
+    "?extentsValue@AbstractShape@drawing@@QBEABVQSizeF@kso_qt@@XZ",
+    "??4Angle@drawing@@QAEAAV01@ABV01@@Z",
+    "?GetBlurEffect@EffectList@@QBEPAUBlurEffect@@XZ",
+    "?GetOverlayEffect@EffectList@@QBEPAUFillOverlayEffect@@XZ",
+    "?GetInnerShadowEffect@EffectList@@QBEPAUInnerShadowEffect@@XZ",
+    "?GetPresetShadowEffect@EffectList@@QBEPAUPresetShadowEffect@@XZ",
+    "?GetSoftEdgesEffect@EffectList@@QBEPAUSoftEdgesEffect@@XZ",
+    "?HasType@EffectContainer@@QBEHXZ",
+    "?GetType@EffectContainer@@QBE?AW4EffectContainerType@@XZ",
+    "?HasName@EffectContainer@@QBEHXZ",
+    "?GetName@EffectContainer@@QBE?AVWStr@@XZ",
+    "?GetEffectCount@EffectContainer@@QBEIXZ",
+    "?GetEffect@EffectContainer@@QBEPBUEffect@@I@Z",
+    "?setName@EffectDag@drawing@@QAEXPB_W@Z",
+    "?setType@EffectDag@drawing@@QAEXW4ContainerType@2@@Z",
+    "?addEffect@EffectDag@drawing@@QAEXPAVAbstractEffect@2@@Z",
+    "??0GlowEffect@drawing@@QAE@XZ",
+    "??1GlowEffect@drawing@@UAE@XZ",
+    "??0InnerShadowEffect@drawing@@QAE@XZ",
+    "??1InnerShadowEffect@drawing@@UAE@XZ",
+    "??0OuterShadowEffect@drawing@@QAE@XZ",
+    "??1OuterShadowEffect@drawing@@UAE@XZ",
+    "??0PresetShadowEffect@drawing@@QAE@XZ",
+    "??1PresetShadowEffect@drawing@@UAE@XZ",
+    "??0ReflectionEffect@drawing@@QAE@XZ",
+    "??1ReflectionEffect@drawing@@UAE@XZ",
+    "??0SoftEdgesEffect@drawing@@QAE@XZ",
+    "??1SoftEdgesEffect@drawing@@UAE@XZ",
+    "??0EffectRefEffect@drawing@@QAE@W4ReferenceType@1@@Z",
+    "??1EffectRefEffect@drawing@@UAE@XZ",
+    "??0EffectContainerEffect@drawing@@QAE@XZ",
+    "??1EffectContainerEffect@drawing@@UAE@XZ",
+    "?setBlur@EffectList@drawing@@QAEXABUBlurEffect@2@@Z",
+    "?setFillOverlay@EffectList@drawing@@QAEXABUFillOverlayEffect@2@@Z",
+    "?setGlow@EffectList@drawing@@QAEXABUGlowEffect@2@@Z",
+    "?setInnerShadow@EffectList@drawing@@QAEXABUInnerShadowEffect@2@@Z",
+    "?setOuterShadow@EffectList@drawing@@QAEXABUOuterShadowEffect@2@@Z",
+    "?setPresetShadow@EffectList@drawing@@QAEXABUPresetShadowEffect@2@@Z",
+    "?setReflection@EffectList@drawing@@QAEXABUReflectionEffect@2@@Z",
+    "?setSoftEdges@EffectList@drawing@@QAEXABUSoftEdgesEffect@2@@Z",
+    "?clone@EffectContainerEffect@drawing@@UBEPAU12@XZ",
+    "?clone@EffectRefEffect@drawing@@UBEPAU12@XZ",
+    "?clone@OuterShadowEffect@drawing@@UBEPAU12@XZ",
+    "?getPara@AbstractEffect@drawing@@UBE?AUEffectParaExtraData@2@H@Z",
+    "?isEqual@EffectContainerEffect@drawing@@UBE_NABVAbstractEffect@2@@Z",
+    "?isEqual@EffectRefEffect@drawing@@UBE_NABVAbstractEffect@2@@Z",
+    "?isEqual@OuterShadowEffect@drawing@@UBE_NABVAbstractEffect@2@@Z",
+    "?paraCount@AbstractEffect@drawing@@UBEHXZ",
+    "?serialContent@AbstractEffect@drawing@@UBEHPBDPAUISerialAcceptor@@@Z",
+    "?serialContentImpl@EffectContainerEffect@drawing@@UBEHPAUISerialAcceptor@@@Z",
+    "?serialContentImpl@EffectRefEffect@drawing@@UBEHPAUISerialAcceptor@@@Z",
+    "?serialContentImpl@OuterShadowEffect@drawing@@UBEHPAUISerialAcceptor@@@Z",
+    "?setParaValue@AbstractEffect@drawing@@UAEXHABVQVariant@kso_qt@@@Z",
+    "?type@EffectContainerEffect@drawing@@UBE?AW4Type@AbstractEffect@2@XZ",
+    "?type@EffectRefEffect@drawing@@UBE?AW4Type@AbstractEffect@2@XZ",
+    "?type@OuterShadowEffect@drawing@@UBE?AW4Type@AbstractEffect@2@XZ",
+    "?GetCamera@Scene3D@@QBEPBUCamera@@XZ",
+    "?GetLightRig@Scene3D@@QBEPBULightRig@@XZ",
+    "?GetPlane@Scene3D@@QBEPBUBackDropPlane@@XZ",
+    "?GetExtrusionClr@Shape3D@@QBEPAVDmlColor@@XZ",
+    "?GetContourClr@Shape3D@@QBEPAVDmlColor@@XZ",
+    "?GetBevelTop@Shape3D@@QBEPBUBevel@@XZ",
+    "?GetBevelBottom@Shape3D@@QBEPBUBevel@@XZ",
+    "??0Rotation@drawing@@QAE@VPositiveFixedAngle@1@00@Z",
+    "??1Rotation@drawing@@QAE@XZ",
+    "?setCameraType@Scene3D@drawing@@QAEXW4PrsetCameraType@2@@Z",
+    "?setFieldOfView@Scene3D@drawing@@QAEXABVPositiveFixedAngle@2@@Z",
+    "?setCameraZoom@Scene3D@drawing@@QAEXN@Z",
+    "?setCameraRotation@Scene3D@drawing@@QAEXABURotation@2@@Z",
+    "?setBackdropPlane@Scene3D@drawing@@QAEXABUBackdropPlane@2@@Z",
+    "?setLightDirection@Scene3D@drawing@@QAEXW4LightRigDirection@2@@Z",
+    "?setLightType@Scene3D@drawing@@QAEXW4LightRigType@2@@Z",
+    "?setLightRotation@Scene3D@drawing@@QAEXABURotation@2@@Z",
+    "?setContourWidth@Shape3D@drawing@@QAEXN@Z",
+    "?setExtrusionHeight@Shape3D@drawing@@QAEXN@Z",
+    "?setPresetMaterialType@Shape3D@drawing@@QAEXW4PresetMaterialType@2@@Z",
+    "?setShapeDepth@Shape3D@drawing@@QAEXN@Z",
+    "?setContourColor@Shape3D@drawing@@QAEXABVColor@2@@Z",
+    "?setExtrusionColor@Shape3D@drawing@@QAEXABVColor@2@@Z",
+    "?setBottomBevel@Shape3D@drawing@@QAEXABUBevel@2@@Z",
+    "?setTopBevel@Shape3D@drawing@@QAEXABUBevel@2@@Z",
+    "??1ColorChangeEffect@drawing@@UAE@XZ",
+    "??0WmlParagraph@@QAE@XZ",
+    "_XDllMainInit",
+    "?originalDpiY@VariantImage@kpt@@QBEHXZ",
+    "?originalDpiX@VariantImage@kpt@@QBEHXZ",
+    "?orgHeight@VariantImage@kpt@@QBEHXZ",
+    "?orgWidth@VariantImage@kpt@@QBEHXZ",
+    "?fromRawData@VariantImage@kpt@@SA?AV12@ABVQByteArray@kso_qt@@@Z",
+    "??1VariantImage@kpt@@QAE@XZ",
+    "_XCreateLBFromStream",
+    "_XCreateILockBytesOnHGBL",
+    "_kso_CreateXMLContentSourceEx",
+    "_kso_LoadCustomDocumentproperties",
+    "_kso_LoadBuildinDocumentproperties",
+    "?length@WStr@@QBEIXZ",
+    "?assign@WStr@@QAEAAV1@$$QAV1@@Z",
+    "?assign@WStr@@QAEAAV1@PB_WI@Z",
+    "?clear@WStr@@QAEXXZ",
+    "??0WStr@@QAE@$$QAV0@@Z",
+    "??0WStr@@QAE@PB_W@Z",
+    "_kso_WriteLockAtom",
+    "_kso_Get_KIncRecordStateInstance",
+    "_kso_GetDataLayer",
+    "_kso_RefreshMainContainer",
+    "_kso_ResetAtomModifyState",
+    "_kso_DecrementAtomRef",
+    "_kso_IncrementAtomRef",
+    "_kso_FreeAtom",
+    "_kso_AllocAtom",
+    "_XCreateLBFromLockBuffer",
+    "_XGetCurrentTime",
+    "__TxFindSysSupportFont@8",
+    "__TxIsSysFontExisted@4",
+    "__TxGetLangDefaultFontByTheme@12",
+    "_kso_QueryFeatureState",
+    "?convertToRomanPlain@omath@@YA?AVks_wstring@kbase@@PB_WI@Z",
+    "_kso_GetRevisionContext",
+    "?getSecuritySyWatermarkInterface@KSecurityDocumentModule@@QAEPAUIKSecuritySyWatermark@oldapi@@_N@Z",
+    "?getInstance@KSecurityDocumentModule@@SAAAV1@W4KComponentType@krt@@@Z",
+    "_kso_Get_NormalOEMValue",
+    "?c_str@WStr@@QBEPB_WXZ",
+    "??BWStr@@QBEPB_WXZ",
+    "??4WStr@@QAEAAV0@ABV0@@Z",
+    "??4WStr@@QAEAAV0@PB_W@Z",
+    "??1WStr@@QAE@XZ",
+    "??0WStr@@QAE@ABV0@@Z",
+    "??0WStr@@QAE@XZ",
+    "_kso_SaveKSOUserList",
+    "_kso_SaveDocumentproperties",
+    "?getCoreShape@@YAPAUIKShape@@PAUKsoShape@oldapi@@@Z",
+    "_XNFFormat",
+    "??8ThemeFormatScheme@drawing@@QBE_NPBV01@@Z",
+    "??8ThemeFontScheme@drawing@@QBE_NPBV01@@Z",
+    "?minorFont@ThemeFontScheme@drawing@@QBEABVFontCollection@2@XZ",
+    "?majorFont@ThemeFontScheme@drawing@@QBEABVFontCollection@2@XZ",
+    "?typefaceFor@FontCollection@drawing@@QBE?AVQString@kso_qt@@ABV34@@Z",
+    "?complexScriptFont@FontCollection@drawing@@QBEABUFont@12@XZ",
+    "?eastAsianFont@FontCollection@drawing@@QBEABUFont@12@XZ",
+    "?latinFont@FontCollection@drawing@@QBEABUFont@12@XZ",
+    "??8ThemeColorScheme@drawing@@QBE_NPBV01@@Z",
+    "?getColor@ThemeColorScheme@drawing@@QBEABVColor@2@W4SchemeColor@32@@Z",
+    "?getSystemColor@ColorHelper@drawing@@SAIW4SystemColor@Color@2@@Z",
+    "?hslToRgb@ColorHelper@drawing@@SAXNNNAAN00@Z",
+    "?rgbToHsl@ColorHelper@drawing@@SAXNNNAAN00@Z",
+    "??4SchemeColorInterpreter@drawing@@QAEAAV01@$$QAV01@@Z",
+    "??1SchemeColorInterpreter@drawing@@QAE@XZ",
+    "?interpretSpot@SchemeColorInterpreter@drawing@@UBE?AVColor@2@H@Z",
+    "?interpretScheme@SchemeColorInterpreter@drawing@@UBE?AVColor@2@W4SchemeColor@32@@Z",
+    "??0SchemeColorInterpreter@drawing@@QAE@XZ",
+    "?isEmpty@Color@drawing@@QBE_NXZ",
+    "?getTransform@Color@drawing@@QBE_NW4TransformOperation@12@PAN@Z",
+    "?addTransform@Color@drawing@@QAEAAV12@W4TransformOperation@12@N@Z",
+    "?setSpot@Color@drawing@@QAEAAV12@H@Z",
+    "?getScheme@Color@drawing@@QBE?AW4SchemeColor@12@XZ",
+    "?setScheme@Color@drawing@@QAEAAV12@W4SchemeColor@12@@Z",
+    "?getRgb@Color@drawing@@QBEIXZ",
+    "?setRgb@Color@drawing@@QAEAAV12@I@Z",
+    "?toRgb@Color@drawing@@QBE?AVQColor@kso_qt@@PBUInterpretingDelegation@12@@Z",
+    "?type@Color@drawing@@QBE?AW4Type@12@XZ",
+    "?fromRgb@Color@drawing@@SA?AV12@I_N@Z",
+    "??0Color@drawing@@QAE@ABV01@@Z",
+    "??0Color@drawing@@QAE@W4SystemColor@01@I_N@Z",
+    "??1Color@drawing@@QAE@XZ",
+    "??0Color@drawing@@QAE@XZ",
+    "?Format@WStr@@QAAAAV1@PB_WZZ",
+    "_kso_GetProductInfo",
+    "_XCreateLBFromBuffer",
+    "IsEncrypt_OTHER_Word",
+    "_dgio_CreateIOMediaPool",
+    "?getInstance@KExceptExitOpChecker@@SAAAV1@XZ",
+    "?EnterOp@KExceptExitOpChecker@@QAEXW4ExceptExitOp@@PB_W1K@Z",
+    "?LeaveOp@KExceptExitOpChecker@@QAEXW4ExceptExitOp@@PB_W_N@Z",
+    "_dgio_CreateShapeRngSource",
+    "_dgio_CrateDefaultShapeSource",
+    "_dgio_ExportImages",
+    "_dgio_ExportOleDatas",
+    "ExportRules",
+    "ExportBackGroundShape",
+    "WriteEncryptHeadInfo",
+    "EncryptStorage_DOC",
+    "ExistEncryptionInfo",
+    "_XZlibCompress",
+    "X_BuildPlaceableMetaFileHeader",
+    "_XGetHGBLFromILockBytes",
+    "GetProviderInfo_WordlKey",
+    "IsEncrypt_XOR_Word",
+    "_XTmFromDate",
+    "?push_back@WStr@@QAEX_W@Z",
+    "_XAbsolutePathToRelativePath",
+    "_XPathType",
+    "?widthIn@VariantImage@kpt@@QBENW4LengthUnit@2@@Z",
+    "?heightIn@VariantImage@kpt@@QBENW4LengthUnit@2@@Z",
+    "?isNull@VariantImage@kpt@@QBE_NXZ",
+    "??0XmlFxSetGlobalMapperRecoverHelper@@QAE@P6AIPB_W0II@ZP6APAX0I@ZP6AIPAX0I@Z@Z",
+    "??1XmlFxSetGlobalMapperRecoverHelper@@QAE@XZ",
+    "??0OpenXmlServer@@QAE@XZ",
+    "??1OpenXmlServer@@QAE@XZ",
+    "?GetWordProcessPart@WordProcessDocument@@QAGPAVWordMainPart@@XZ",
+    "?Startup@OpenXmlServer@@QAEXXZ",
+    "?Shutdown@OpenXmlServer@@QAEXXZ",
+    "?GetSectionPart@WordProcessDocument@@QAGPAVSectionPart@@XZ",
+    "?SetIsUseXmlMapperOoxml@WordProcessDocument@@QAGXH@Z",
+    "??1Numbering@@QAE@XZ",
+    "?GetCommentsPart@WordMainPart@@QAGPAVWmlCommentsPart@@XZ",
+    "?GetGolossaryMainPart@WordMainPart@@QAGPAV1@XZ",
+    "?IsGood@SectionPart@@QAE_NXZ",
+    "?setParseClrScheme@SourceFormatKeeper@drawing@@SAX_N@Z",
+    "?setParseFmtScheme@SourceFormatKeeper@drawing@@SAX_N@Z",
+    "??0ThemeBaseStyles@drawing@@QAE@XZ",
+    "?setColorScheme@ThemeBaseStyles@drawing@@QAEXPAVThemeColorScheme@2@@Z",
+    "?setFontScheme@ThemeBaseStyles@drawing@@QAEXPAVThemeFontScheme@2@@Z",
+    "?setFormatScheme@ThemeBaseStyles@drawing@@QAEXPAVThemeFormatScheme@2@@Z",
+    "DecryptStorage_OOXML_S",
+    "?Open@WordProcessDocument@@SA?AV?$OwnerPtr@VWordProcessDocument@@@@PAUIStream@@W4DocumentType@1@@Z",
+    "?Open@WordProcessDocument@@SA?AV?$OwnerPtr@VWordProcessDocument@@@@PB_WW4DocumentType@1@@Z",
+    "IsEncryptOoxmlStorage",
+    "?Open@DrawingDocument@@SA?AV?$OwnerPtr@VDrawingDocument@@@@PAUIStream@@@Z",
+    "?Read@MetroDrawingPart@@QAGXPAUWpShapeBase@@@Z",
+    "?Read@DownrevPart@@QAGXPAUDownRev@@@Z",
+    "?Open@MetroBlobDocument@@SA?AV?$OwnerPtr@VMetroBlobDocument@@@@PAUIStream@@@Z",
+    "?GetDownRevPart@MetroBlobDocument@@QAGPAVDownrevPart@@XZ",
+    "?GetE2oDocXmlPart@MetroBlobDocument@@QAGPAVMetroDrawingPart@@XZ",
+    "??0Masker@DownRev@@QAE@XZ",
+    "?MakeAnchor@WmlDrawing@@QAEPAUWmlAnchor@@XZ",
+    "?MakeInline@WmlDrawing@@QAEPAUWpShapeBase@@XZ",
+    "?Open@TemplateDrawingPackage@@SA?AV?$OwnerPtr@VTemplateDrawingPackage@@@@PAUIStream@@@Z",
+    "?GetChartPart@TemplateDrawingPackage@@QAGPAVChartPart@@XZ",
+    "?ensureChart@KCTChartLayer@chart@@QAEPAVKCTChart@2@XZ",
+    "?setChartHost@KCTChartLayer@chart@@QAEXPAVKCTChartHost@@@Z",
+    "?hasError@KCTHandlerState@chart@@QAE_NXZ",
+    "??0KCTChartPartImportHandler@chart@@QAE@PAVKCTHandlerState@1@@Z",
+    "??1KCTChartPartImportHandler@chart@@UAE@XZ",
+    "?init@KCTChartPartImportHandler@chart@@QAEXPAVKCTChart@2@PAUIKDrawingHelper@drawing@@@Z",
+    "?identifyThemeOverride@KCTChartPartImportHandler@chart@@QAEXPAVChartPart@@@Z",
+    "?identifyStylePart@KCTChartPartImportHandler@chart@@QAE_NPAVChartPart@@@Z",
+    "?Read@ChartPart@@QAGJPAVXmlAttrHandler@@_N@Z",
+    "_XCreateStreamOnFile",
+    "_XExtractFileByStream",
+    "_XCreateCacheReadIStream",
+    "?find@WStr@@QBEIPB_WI@Z",
+    "?GetAppPr@AppPart@@QAE?AV?$OwnerPtr2@UAppPr@@@@XZ",
+    "?GetCorePr@CorePart@@QAE?AV?$OwnerPtr2@UCorePr@@@@XZ",
+    "?GetCustomPrs@CustomPart@@QAE?AV?$OwnerPtr2@UCustomPrs@@@@XZ",
+    "??1WmlContentCallBack@@UAE@XZ",
+    "??1KVmlShape@vml@@QAE@XZ",
+    "??1WmlBackground@@QAE@XZ",
+    "?DetachShape@WmlBackground@@QAEPAVKVmlShape@vml@@XZ",
+    "?Read@WordMainPart@@QAGXPAVWmlContentCallBack@@PAUIProgressCallback@@PAUIXmlSaxParserStackHelper@@@Z",
+    "?AddCommentEx@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlCommentEx@@@@@Z",
+    "?EnterComment@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlComment@@@@@Z",
+    "?EnterComments@WmlContentCallBack@@UAEXXZ",
+    "?EnterDocument@WmlContentCallBack@@UAEXXZ",
+    "?EnterEndnote@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlEndnote@@@@@Z",
+    "?EnterFootnote@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlFootnote@@@@@Z",
+    "?EnterHeaderFooter@WmlContentCallBack@@UAEXXZ",
+    "?GetLastSectionPr@WmlContentCallBack@@UAEPBUSectPr@@XZ",
+    "?GetNextParagraph@WmlContentCallBack@@UAEPBVWmlParagraph@@XZ",
+    "?LeaveComment@WmlContentCallBack@@UAEJXZ",
+    "?LeaveComments@WmlContentCallBack@@UAEXXZ",
+    "?LeaveDocument@WmlContentCallBack@@UAEXXZ",
+    "?LeaveEndnote@WmlContentCallBack@@UAEJXZ",
+    "?LeaveFootnote@WmlContentCallBack@@UAEJXZ",
+    "?LeaveHeaderFooter@WmlContentCallBack@@UAEXXZ",
+    "?GetParagraphPr@WmlParagraph@@QBEPBUParagraphPr@@XZ",
+    "?New@XmlAttrBuilder@@SG?AV?$OwnerPtr@VXmlAttrBuilder@@@@PAVXmlAttrCallback@@@Z",
+    "?GetThemePart@WordMainPart@@QAGPAVThemePart@@XZ",
+    "?Read@ThemePart@@QAGJPAVXmlAttrHandler@@PAUIProgressCallback@@@Z",
+    "?ReadClipboardTheme@ThemePart@@QAGXPAVXmlAttrHandler@@@Z",
+    "??0ThemeCustColorLst@drawing@@QAE@XZ",
+    "?readTransform@KThemeElementsTrans@drawing@@SAXPAVXmlRoAttr@@IPAVThemeBaseStyles@2@PAUIKDrawingHelper@2@@Z",
+    "?transform@KThemeExtraClrSchemeLstTrans@drawing@@SAXPAVXmlRoAttr@@PAUITheme@@PAUIKDrawingHelper@2@@Z",
+    "?transform@KThemeDefObjectTrans@drawing@@SAXPAVXmlRoAttr@@PAUITheme@@PAUIKDrawingHelper@2@PAUIKClientData@@@Z",
+    "?readTransform@KThemeCustColorLstTrans@drawing@@SAXPAVXmlRoAttr@@PAVThemeCustColorLst@2@PAUIKDrawingHelper@2@@Z",
+    "?GetThemePart@CbDrawingPart@@QAGPAVThemePart@@XZ",
+    "?GetDrawingPart@DrawingDocument@@QAEPAVCbDrawingPart@@XZ",
+    "?GetExceptionSize@LatenStyleCollention@@QBEIXZ",
+    "?GetExceptionAt@LatenStyleCollention@@QBEPBULsdException@@I@Z",
+    "?GetDefEptSetting@LatenStyleCollention@@QBEPBULsdException@@XZ",
+    "?GetParagraphPr@ParagraphPrDefault@@QBEPBUParagraphPr@@XZ",
+    "??0WmlStyles@@QAE@XZ",
+    "??1WmlStyles@@QAE@XZ",
+    "?GetDefRunPr@WmlStyles@@QBEPBURunPr@@XZ",
+    "?GetDefParagraphPr@WmlStyles@@QBEPBVParagraphPrDefault@@XZ",
+    "?GetLatenStyles@WmlStyles@@QBEPBVLatenStyleCollention@@XZ",
+    "?GetByIndex@WmlStyles@@QBEPBUWmlStyle@@I@Z",
+    "?GetById@WmlStyles@@QBEPBUWmlStyle@@ABVWStr@@@Z",
+    "?Count@WmlStyles@@QBEIXZ",
+    "?GetStylesPart@WordMainPart@@QAGPAVWmlStylesPart@@XZ",
+    "?Read@WmlStylesPart@@QAEXPAVWmlStyles@@@Z",
+    "??1WmlComment@@QAE@XZ",
+    "?GetCommentsExtendedPart@WordMainPart@@QAGPAVWmlCommentsExtendedPart@@XZ",
+    "?Read@WmlCommentsPart@@QAGXPAVWmlContentCallBack@@@Z",
+    "?Read@WmlCommentsExtendedPart@@QAGXPAVWmlContentCallBack@@@Z",
+    "??1WmlParagraph@@QAE@XZ",
+    "?Count@WmlContents@@QBEIXZ",
+    "?GetAt@WmlContents@@QBEPBUWmlContentItem@@I@Z",
+    "??1WmlSdtBlock@@QAE@XZ",
+    "?AddBackGround@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlBackground@@@@@Z",
+    "?AddDocpart@WmlContentCallBack@@UAEXPAUWmlDocpart@@@Z",
+    "?AddLastSectionPr@WmlContentCallBack@@UAEJV?$OwnerPtr2@USectPr@@@@@Z",
+    "?Read@WmlHdrFtrPart@@QAGXPAVWmlContentCallBack@@@Z",
+    "?GetHeaderFooterPart@WordMainPart@@QAGPAVWmlHdrFtrPart@@ABVWStr@@@Z",
+    "??9WStr@@QBE_NPB_W@Z",
+    "?GetOrg@Uri@@QBEABVWStr@@XZ",
+    "??1KVmlShapeLayout@vml@@QAE@XZ",
+    "?GetSettingsPart@WordMainPart@@QAGPAVWmlSettingsPart@@XZ",
+    "?GetWMLFieldMapData@Odso@@QBEPAUWMLFieldMapData@@I@Z",
+    "?WMLFieldMapDataVectCount@Odso@@QBEIXZ",
+    "?GetOdso@WmlMailMerge@@QBEPAUOdso@@XZ",
+    "?GetCompatSetting@Compat@@QBEPBUCompatSetting@@I@Z",
+    "?CompatSettingCount@Compat@@QBEIXZ",
+    "?GetShapeDefaults@WmlShapeDefaults@@QBEPAVKVmlShape@vml@@XZ",
+    "?DetachShapeDefaults@WmlShapeDefaults@@QAEPAVKVmlShape@vml@@XZ",
+    "?GetShapeLayout@WmlShapeDefaults@@QBEPAVKVmlShapeLayout@vml@@XZ",
+    "?DetachShapeLayout@WmlShapeDefaults@@QAEPAVKVmlShapeLayout@vml@@XZ",
+    "?GetDocVarByIndex@DocVariables@@QBEPAUDocVariable@@I@Z",
+    "?Count@DocVariables@@QBEIXZ",
+    "??0Settings@@QAE@XZ",
+    "??1Settings@@QAE@XZ",
+    "?GetCompat@Settings@@QBEPAUCompat@@XZ",
+    "?GetNoLineBreaksBefore@Settings@@QBEPAUNoLineBreaks@@XZ",
+    "?GetNoLineBreaksAfter@Settings@@QBEPAUNoLineBreaks@@XZ",
+    "?GetFntDocPr@Settings@@QBEPAUNoteDocProp@@XZ",
+    "?GetEdnDocPr@Settings@@QBEPAUNoteDocProp@@XZ",
+    "?GetThemeFontLang@Settings@@QBEPAUThemeFontLang@@XZ",
+    "?GetClrShmMapping@Settings@@QBEPAVColorMapping@@XZ",
+    "?GetWmlShapeDefaults@Settings@@QBEPAUWmlShapeDefaults@@XZ",
+    "?GetWmlHdrShapeDefaults@Settings@@QBEPAUWmlShapeDefaults@@XZ",
+    "?GetMailMerge@Settings@@QBEPAUWmlMailMerge@@XZ",
+    "?GetRevisionView@Settings@@QBEPAURevisionView@@XZ",
+    "?GetDocProtInfo@Settings@@QBEPAUWmlDocProtInfo@@XZ",
+    "?GetWriteProtInfo@Settings@@QBEPAUWmlWriteProtInfo@@XZ",
+    "?GetMathPr@Settings@@QBEPBUWmlMathPr@@XZ",
+    "?GetStylePaneFormatFilter@Settings@@QBEPAUWmlStylePaneFormatFilter@@XZ",
+    "?GetAlternativeContent@Settings@@QBEPAUAlternativeContent@@XZ",
+    "?Read@WmlSettingsPart@@QAEXPAUSettings@@@Z",
+    "?Count@RunInnerContents@@QBEIXZ",
+    "?GetRunInnerContent@Run@@QAEPAVRunInnerContents@@XZ",
+    "?Count@WmlParagraph@@QBEIXZ",
+    "?GetAt@WmlParagraph@@QBEPBUWmlContentItem@@I@Z",
+    "?AttachTableRow@WmlContents@@QAEXPAVWmlTableRow@@@Z",
+    "?DetachTableRow@WmlContents@@QAEPAVWmlTableRow@@I@Z",
+    "??0Masker@SdtDate@@QAE@XZ",
+    "??0WmlTable@@QAE@XZ",
+    "??1WmlTable@@QAE@XZ",
+    "?MakeContents@WmlTable@@QAEPAVWmlContents@@XZ",
+    "?GetTablePr@WmlTable@@QAEPAUTablePr@@XZ",
+    "?AttachTablePr@WmlTable@@QAEXPAUTablePr@@@Z",
+    "?DetachTablePr@WmlTable@@QAEPAUTablePr@@XZ",
+    "?GetTableGrid@WmlTable@@QAEPAUTableGrid@@XZ",
+    "?AttachTableGrid@WmlTable@@QAEXPAUTableGrid@@@Z",
+    "?DetachTableGrid@WmlTable@@QAEPAUTableGrid@@XZ",
+    "?GetFontTablePart@WordMainPart@@QAGPAVWmlFontTablePart@@XZ",
+    "??1FontTable@@QAE@XZ",
+    "?GetFontByIdex@FontTable@@QBEPBUWmlFont@@I@Z",
+    "?Count@FontTable@@QBEIXZ",
+    "??0FontTable@@QAE@XZ",
+    "?Read@WmlFontTablePart@@QAEXPAVFontTable@@@Z",
+    "?RelId@KVmlImageData@vml@@QBE?AVWStr@@XZ",
+    "?ImageData@KVmlShape@vml@@QBEPBVKVmlImageData@2@XZ",
+    "?GetVmlPict@AlternativeContentDrawing@@QBEPAVKVmlPicture@vml@@XZ",
+    "?GetLvl@AbstractNum@@QAEPAULvl@@H@Z",
+    "?LevelsCount@AbstractNum@@QAEHXZ",
+    "?GetLvlOverride@Num@@QAEPAULvlOverride@@H@Z",
+    "?LvlOverridesCount@Num@@QAEHXZ",
+    "?GetPicture@NumPicBullet@@QBEPAVKVmlPicture@vml@@XZ",
+    "?GetAbstructNum@Numbering@@QAEPAUAbstractNum@@H@Z",
+    "?GetNum@Numbering@@QAEPAUNum@@H@Z",
+    "?AbsNumCount@Numbering@@QAEHXZ",
+    "?NumCount@Numbering@@QAEHXZ",
+    "?GetNumberingPart@WordMainPart@@QAGPAVWmlNumberingPart@@XZ",
+    "?GetNumbering@WmlNumberingPart@@QAE?AV?$OwnerPtr2@UNumbering@@@@XZ",
+    "?GetVbaProjectPart@WordMainPart@@QAGPAVWmlVbaProjectPart@@XZ",
+    "?Read@CustomXmlPart@@QAEXPAUWmlCustomData@@@Z",
+    "?GetCustomXmlPropsPart@CustomXmlPart@@QAGPAVCustomXmlPropsPart@@XZ",
+    "?Read@CustomXmlPropsPart@@QAEXXZ",
+    "?IsWpsCustomPart@CustomXmlPropsPart@@QAEHXZ",
+    "??0WmlCustomData@@QAE@XZ",
+    "??1WmlCustomData@@QAE@XZ",
+    "??0WmlContentCallBack@@QAE@XZ",
+    "?GetFootNotesPart@WordMainPart@@QAGPAVWmlFootnotesPart@@XZ",
+    "?GetEndNotesPart@WordMainPart@@QAGPAVWmlEndnotesPart@@XZ",
+    "?Read@WmlFootnotesPart@@QAGXPAVWmlContentCallBack@@@Z",
+    "?Read@WmlEndnotesPart@@QAGXPAVWmlContentCallBack@@@Z",
+    "??1AltChunk@@QAE@XZ",
+    "??1WmlPermStart@@QAE@XZ",
+    "??1WmlPermEnd@@QAE@XZ",
+    "??1WmlInsDel@@QAE@XZ",
+    "??1WmlBookmarkStart@@QAE@XZ",
+    "??1WmlBookmarkEnd@@QAE@XZ",
+    "??1WmlFootnote@@QAE@XZ",
+    "??1WmlEndnote@@QAE@XZ",
+    "??1WmlContents@@QAE@XZ",
+    "?AttachParagraph@WmlContents@@QAEXPAVWmlParagraph@@@Z",
+    "?AttachTable@WmlContents@@QAEXPAVWmlTable@@@Z",
+    "?AttachPermStart@WmlContents@@QAEXPAUWmlPermStart@@@Z",
+    "?AttachPermEnd@WmlContents@@QAEXPAUWmlPermEnd@@@Z",
+    "?AttachBookmarkStart@WmlContents@@QAEXPAUWmlBookmarkStart@@@Z",
+    "?AttachBookmarkEnd@WmlContents@@QAEXPAUWmlBookmarkEnd@@@Z",
+    "?AttachIns@WmlContents@@QAEXPAUWmlInsDel@@@Z",
+    "?AttachDel@WmlContents@@QAEXPAUWmlInsDel@@@Z",
+    "?AttachAltChunk@WmlContents@@QAEXPAUAltChunk@@@Z",
+    "?AttachSdtBlock@WmlContents@@QAEXPAUWmlSdtBlock@@@Z",
+    "?AttachSdtInsRevStart@WmlContents@@QAEXPAUWmlSdtRevStart@@@Z",
+    "?AttachSdtInsRevEnd@WmlContents@@QAEXPAUWmlSdtRevEnd@@@Z",
+    "?AttachSdtDelRevStart@WmlContents@@QAEXPAUWmlSdtRevStart@@@Z",
+    "?AttachSdtDelRevEnd@WmlContents@@QAEXPAUWmlSdtRevEnd@@@Z",
+    "??0WmlContents@@QAE@XZ",
+    "??1WmlSdtRevStart@@QAE@XZ",
+    "??1WmlSdtRevEnd@@QAE@XZ",
+    "?AddAlterContent@WmlContentCallBack@@UAEJV?$OwnerPtr2@UAlternativeContent@@@@@Z",
+    "?AddCommentRangeEnd@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlCommentRangeEnd@@@@@Z",
+    "?AddCommentRangeStart@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlCommentRangeStart@@@@@Z",
+    "?AddMoveFrom@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlInsDel@@@@@Z",
+    "?AddMoveTo@WmlContentCallBack@@UAEJV?$OwnerPtr2@UWmlInsDel@@@@@Z",
+    "?GetAt@RunInnerContents@@QBEPBURunContentItem@@I@Z",
+    "?GetRunInnerContent@Run@@QBEPBVRunInnerContents@@XZ",
+    "?GetHyperlinkPr@WmlHyperlink@@QBEPBUWmlHyperlinkPr@@XZ",
+    "?Count@WmlHyperlink@@QBEIXZ",
+    "?GetAt@WmlHyperlink@@QBEPBUWmlContentItem@@I@Z",
+    "?GetChangeAttr@WmlInsDel@@QBEPBUWmlChangeAttr@@XZ",
+    "?Count@WmlInsDel@@QBEIXZ",
+    "?GetAt@WmlInsDel@@QBEPBUWmlContentItem@@I@Z",
+    "?URLDecode@Uri@@QBE?AVWStr@@H@Z",
+    "?GetPartUrl@OpenXmlPart@@QAG?AVWStr@@ABV2@_N@Z",
+    "?removeDashType@Outline@drawing@@QAEXXZ",
+    "?removeDashPattern@Outline@drawing@@QAEXXZ",
+    "?removeJoinType@Outline@drawing@@QAEXXZ",
+    "?removeMiterLimit@Outline@drawing@@QAEXXZ",
+    "?removeHeadEndType@Outline@drawing@@QAEXXZ",
+    "?removeTailEndType@Outline@drawing@@QAEXXZ",
+    "?removeEndingCap@Outline@drawing@@QAEXXZ",
+    "?removeCompoundLine@Outline@drawing@@QAEXXZ",
+    "?getColor@Brush@ink@drawing@@QBE?AVQColor@kso_qt@@XZ",
+    "??0Ink@ink@drawing@@QAE@XZ",
+    "??1Ink@ink@drawing@@QAE@XZ",
+    "?hasData@Ink@ink@drawing@@QBE_NXZ",
+    "?setInk@AbstractShape@drawing@@QAEXABVInk@ink@2@@Z",
+    "?setMedia@AbstractShape@drawing@@QAEXPAUIKExObjAtom@@@Z",
+    "?mutableOutline@AbstractShape@drawing@@QAE?AVOutline@2@ABV32@@Z",
+    "??0DrawingCallback@drawing@@QAE@XZ",
+    "??1DrawingCallback@drawing@@UAE@XZ",
+    "?Rid@KVmlOleData@vml@@QBE?AVWStr@@XZ",
+    "?BinRid@KVmlCtrolData@vml@@QBE?AVWStr@@XZ",
+    "?Read@ActiveXPart@@QAGXPAVXmlAttrHandler@@@Z",
+    "?Read@ChartDrawingPart@@QAEXPAVXmlAttrHandler@@@Z",
+    "?GetDrawingPart@ChartPart@@QAGPAVChartDrawingPart@@XZ",
+    "??0WebExtensionPart@@QAE@ABVWStr@@PAVOpenXmlPackage@@@Z",
+    "?Read@WebExtensionPart@@QAEXPAVXmlAttrHandler@@@Z",
+    "??1WebExtensionPart@@UAE@XZ",
+    "?GetChartPart@WmlPart@@QAGPAVChartPart@@ABVWStr@@@Z",
+    "?GetChartPart@ContainDrawingPart@@QAGPAVChartPart@@PB_W@Z",
+    "??0InkPart@@QAE@PB_WPAVOpenXmlPackage@@@Z",
+    "?Read@InkPart@@QAGJPAVXmlAttrHandler@@@Z",
+    "?Good@InkPart@@UAGHXZ",
+    "??1InkPart@@UAE@XZ",
+    "?identifyExternalData@KWebExtensionPartHandler@drawing@@QAEXPAVWebExtensionPart@@@Z",
+    "??1KWebExtensionPartHandler@drawing@@UAE@XZ",
+    "?GetChartRelId@GraphicData@@QBE?AVWStr@@XZ",
+    "?GetSmartArtDmId@GraphicData@@QBEABVWStr@@XZ",
+    "?GetSmartArtLoId@GraphicData@@QBEABVWStr@@XZ",
+    "?GetSmartArtQsId@GraphicData@@QBEABVWStr@@XZ",
+    "?GetSmartArtCsId@GraphicData@@QBEABVWStr@@XZ",
+    "?IsChartEx@GraphicData@@QBE_NXZ",
+    "?getId@ContentPart@@QBEABVWStr@@XZ",
+    "__TxParseThemeFontName@28",
+    "?readTextBody@TransformTextBody@drawing@@SAXPAVXmlRoAttr@@PAVAbstractTextFrame@2@PAUITextStream@@PAUIKDrawingHelper@2@PAUIKClientData@@PAUIKDataLayer@@_NPB_WPAUTxBeanGCPRange@@6I@Z",
+    "?chartHost@KCTShape@chart@@QBEPAVKCTChartHost@@XZ",
+    "?dataSource@KCTChart@chart@@QBEPAVKCTChartDataSource@2@XZ",
+    "?set1904DateSystem@KCTChart@chart@@QAEXH@Z",
+    "?delayRefreshAll@KCTLegend@chart@@QAE_NXZ",
+    "?identifyExternalData@KCTChartPartImportHandler@chart@@QAEXPAVChartPart@@@Z",
+    "??0UserShapesHandler@chart@@QAE@PAVKCTUserShapeTree@1@PAUIKDrawingHelper@drawing@@@Z",
+    "??1UserShapesHandler@chart@@UAE@XZ",
+    "?isExternalDataEmbedding@KCTChartDataSource@chart@@QBE_NXZ",
+    "?linkPath@KCTChartDataSource@chart@@QBE?AVQString@kso_qt@@PA_N@Z",
+    "??0InkHandler@drawing@@QAE@PAVInk@ink@1@@Z",
+    "??1InkHandler@drawing@@UAE@XZ",
+    "?readTransform@TransformSmartArt@smartart@drawing@@SAXPB_W000PAVSmartArt@23@PAUIKDrawingHelper@3@@Z",
+    "?addAdviseClientData@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@@Z",
+    "?checkValid@DrawingCallback@drawing@@UAE?AW4ValidType@12@PAVAbstractShape@2@@Z",
+    "?collectChartInfo@DrawingCallback@drawing@@UAEXIII@Z",
+    "?encodeVmlShapeId@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@PAPA_W1@Z",
+    "?finishHtCellImage@DrawingCallback@drawing@@UAE_NPB_WPAVAbstractShape@2@@Z",
+    "?getBaseStyle@DrawingCallback@drawing@@UAE?AW4TextStyleType@@PBVAbstractTextFrame@2@PAPAUIKTextStyles@@@Z",
+    "?getClientData@DrawingCallback@drawing@@UAEPAUIKClientData@@XZ",
+    "?getPushedShapes@DrawingCallback@drawing@@UAEABV?$vector@PAVAbstractShape@drawing@@V?$allocator@PAVAbstractShape@drawing@@@std@@@std@@XZ",
+    "?getReadingOlePreviewId@DrawingCallback@drawing@@UAE_NXZ",
+    "?getTextFrameShapeType@DrawingCallback@drawing@@UAE?AW4TxShapeType@12@PBVAbstractTextFrame@2@@Z",
+    "?getWebExtensionHostShapeArgs@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@AAUWebExtensionHostShapeArgsW@12@@Z",
+    "?hasTextFrame@DrawingCallback@drawing@@UAE_NPAVAbstractShape@2@@Z",
+    "?insertPlaceholderFilter@DrawingCallback@drawing@@UAE_NPAUITextStream@@HAAVKPropertyBagRef@kso@@@Z",
+    "?isShapeNeedExport@DrawingCallback@drawing@@UAE_NPBVAbstractShape@2@@Z",
+    "?isShowFormulas4ET@DrawingCallback@drawing@@UBE_NXZ",
+    "?pushShape@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@@Z",
+    "?readCamera@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@PAVXmlRoAttr@@@Z",
+    "?readChart@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@PAVKPivotChartSet@2@_N@Z",
+    "?readGvmlGrpSpPr@DrawingCallback@drawing@@UAEXPAVXmlRoAttr@@@Z",
+    "?readHyperlink@DrawingCallback@drawing@@UAEXPAUITextStream@@PAUIKClientData@@IAAVKPropertyBagRef@kso@@@Z",
+    "?readHyperlink@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@I@Z",
+    "?readPaletteColor@DrawingCallback@drawing@@UAEXPAVColor@2@PAVXmlRoAttr@@@Z",
+    "?readSlicer@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@PAUISlicerCopyMap@2@@Z",
+    "?readStrRefForChart@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@PBVKCTDataSourceCacheItem@chart@@@Z",
+    "?readTable@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@@Z",
+    "?readTags@DrawingCallback@drawing@@UAEXPAVXmlRoAttr@@PAVAbstractShape@2@@Z",
+    "?readTextBoxFld@DrawingCallback@drawing@@UAE_NPAVTransformPara@2@PAVXmlRoAttr@@AAPB_WAAVKPropertyBagRef@kso@@3@Z",
+    "?readTiming@DrawingCallback@drawing@@UAEXPAVXmlRoAttr@@@Z",
+    "?readWebExtension@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@@Z",
+    "?removeShape@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@H@Z",
+    "?setAttribute@DrawingCallback@drawing@@UAEXPAVXmlRoAttr@@@Z",
+    "?setDrawingHelper@DrawingCallback@drawing@@UAEXPAUIKDrawingHelper@2@@Z",
+    "?setNormalFontMiss@DrawingCallback@drawing@@UAEXI@Z",
+    "?setPlaceHolder@DrawingCallback@drawing@@UAEXPAVXmlRoAttr@@PAVAbstractShape@2@@Z",
+    "?setReadingOlePreviewId@DrawingCallback@drawing@@UAEX_N@Z",
+    "?setShapeExtent@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@ABVQSizeF@kso_qt@@@Z",
+    "?setShapeMacro@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@PB_W@Z",
+    "?setShapeOffset@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@ABVQPointF@kso_qt@@@Z",
+    "?setShapeRotation@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@ABVAngle@2@@Z",
+    "?setShapeSpId@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@ABVWStr@@@Z",
+    "?setShapeTextLink@DrawingCallback@drawing@@UAEXPAVAbstractShape@2@PB_W@Z",
+    "?setSpecialFill@DrawingCallback@drawing@@UAE?AVColor@2@V32@@Z",
+    "?setTextStyleFontMiss@DrawingCallback@drawing@@UAEXI@Z",
+    "?setThemeFontMiss@DrawingCallback@drawing@@UAEXABVFontCollection@2@@Z",
+    "?setWriteCameraInfo@DrawingCallback@drawing@@UAEX_N@Z",
+    "?setWriteDrawingHelper@DrawingCallback@drawing@@UAEXPAUIKWriteDrawingHelper@2@@Z",
+    "?setWriter@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@@Z",
+    "?shapeCoreRect2ViewRect@DrawingCallback@drawing@@UAEXPAUIKShape@@PBUtagRECT@@PAU4@@Z",
+    "?shapeViewRect2CoreRect@DrawingCallback@drawing@@UAEXPAUIKShape@@PBUtagRECT@@PAU4@@Z",
+    "?validateTxtAnchor@DrawingCallback@drawing@@UAE?AW4TextAnchoringType@2@W432@_N@Z",
+    "?writeCameraInfo@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writeChart@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@@Z",
+    "?writeExtList@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writeHyperlink@DrawingCallback@drawing@@UAEXAAVKPropertyBagRef@kso@@_N@Z",
+    "?writeHyperlink@DrawingCallback@drawing@@UAEXPAUIKTextFont@@@Z",
+    "?writeHyperlink@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writeMacroAtt@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writePlaceHolder@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@@Z",
+    "?writeSlicer@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@@Z",
+    "?writeSlicerAsPic@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@PB_W_N@Z",
+    "?writeSlicerFallBack@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writeTable@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@@Z",
+    "?writeTableRange@DrawingCallback@drawing@@UAEXPBVAbstractShape@2@IIII@Z",
+    "?writeTags@DrawingCallback@drawing@@UAEXAAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writeTextBox@DrawingCallback@drawing@@UAEXPBVITextBoxReadWriteHelper@2@AAVKXmlWriter@@PB_WPAUTxBeanGCPRange@@_N4@Z",
+    "?writeTextLinkAttr@DrawingCallback@drawing@@UAEXPAVKXmlWriter@@PBVAbstractShape@2@@Z",
+    "?writeWebExtensionNonVisualProperties@DrawingCallback@drawing@@UAEXAAVKXmlWriter@@PBVAbstractShape@2@PB_W@Z",
+    "?GetCustomShpInfoForRead@WmlCustomData@@QAEPAUCustomShpInfo@@ABVWStr@@@Z",
+    "?GetCustomExtObjInfoForRead@WmlCustomData@@QAEPAUCustomExtObjInfo@@ABVWStr@@@Z",
+    "?GetCustomTagsExInfoForRead@WmlCustomData@@QAEPAUCustomShapeTagsEx@@ABVWStr@@@Z",
+    "?GetCustomizationsPart@WordMainPart@@QAGPAVWmlCustomizationsPart@@XZ",
+    "?Read@WmlCustomizationsPart@@QAGJPAUWmlCustomizations@@@Z",
+    "?GetCommandBarPart@WmlCustomizationsPart@@QAG?AV?$OwnerPtr@VWmlCommandbarPart@@@@ABVWStr@@@Z",
+    "?GetToolBarData@WmlToolBars@@QBEPAUWmlToolBarData@@XZ",
+    "?GetKeyMapByIndex@WmlKeyMaps@@QBEPBUWmlKeyMap@@I@Z",
+    "?GetAcdByIndex@WmlAcds@@QBEPBUWmlAcd@@I@Z",
+    "??0WmlCustomizations@@QAE@XZ",
+    "??1WmlCustomizations@@QAE@XZ",
+    "?GetToolBars@WmlCustomizations@@QBEPAUWmlToolBars@@XZ",
+    "?GetKeyMaps@WmlCustomizations@@QBEPAUWmlKeyMaps@@XZ",
+    "?GetKeyMapsBad@WmlCustomizations@@QBEPAUWmlKeyMaps@@XZ",
+    "?GetAcds@WmlCustomizations@@QBEPAUWmlAcds@@XZ",
+    "?ContentCount@WmlWpsTxbxContent@@QAEIXZ",
+    "?GetContentByIndex@WmlWpsTxbxContent@@QAEPBUWmlContentItem@@I@Z",
+    "?GetImgPart@CustomRibbonUiPart@@QAG?AV?$OwnerPtr@VMediaPart@@@@ABVWStr@@@Z",
+    "?GetCustomSectPr@WmlCustomData@@QAEPBUCustomSectPr@@H@Z",
+    "??0ParagraphPr@@QAE@XZ",
+    "??1ParagraphPr@@UAE@XZ",
+    "?FetchData@SectionPart@@QAE_NH@Z",
+    "?IsLastSectEmpty@SectionPart@@QAE_NXZ",
+    "?Read@SectionPart@@QAE_NPAUParagraphPr@@@Z",
+    "?GetTblStylePr@WmlStyle@@QBEPBUTblStylePr@@H@Z",
+    "?TblStylePrsCount@WmlStyle@@QBEHXZ",
+    "??0TableGrid@@QAE@XZ",
+    "??1TableGrid@@QAE@XZ",
+    "?GetTblRowPr@WmlTableRow@@QBEPBUTblRowPr@@XZ",
+    "?IsLimitAreaPart@CustomXmlPropsPart@@QAEHXZ",
+    "?IsCustomSdtPart@CustomXmlPropsPart@@QAEHXZ",
+    "?GetId@CustomXmlPropsPart@@QAEABVWStr@@XZ",
+    "??1WmlPeople@@QAE@XZ",
+    "?GetByIndex@WmlPeople@@QBEPBUWmlPerson@@I@Z",
+    "?Count@WmlPeople@@QBEIXZ",
+    "??0WmlPeople@@QAE@XZ",
+    "?GetPeoplePart@WordMainPart@@QAGPAVWmlPeoplePart@@XZ",
+    "?Read@WmlPeoplePart@@QAGXPAUWmlPeople@@@Z",
+    "??0Color@drawing@@QAE@W4SchemeColor@01@_N@Z",
+    "??0SchemeColorInterpreter@drawing@@QAE@PBVThemeColorScheme@1@PBVSchemeColorMapping@1@ABVColor@1@@Z",
+    "??0SchemeColorMapping@drawing@@QAE@XZ",
+    "??1SchemeColorMapping@drawing@@QAE@XZ",
+    "?fillAt@ThemeFormatScheme@drawing@@QBE?AVFill@2@I@Z",
+    "?lineAt@ThemeFormatScheme@drawing@@QBE?AVOutline@2@I@Z",
+    "?effectAt@ThemeFormatScheme@drawing@@QBE?AVEffectList@2@I@Z",
+    "?scene3dAt@ThemeFormatScheme@drawing@@QBE?AVScene3D@2@H@Z",
+    "?shape3dAt@ThemeFormatScheme@drawing@@QBE?AVShape3D@2@H@Z",
+    "?colorScheme@ThemeBaseStyles@drawing@@QBEPBVThemeColorScheme@2@XZ",
+    "?fontScheme@ThemeBaseStyles@drawing@@QBEPBVThemeFontScheme@2@XZ",
+    "?formatScheme@ThemeBaseStyles@drawing@@QBEPBVThemeFormatScheme@2@XZ",
+    "??0ThemeBaseStyles@drawing@@QAE@ABV01@@Z",
+    "?GetJdeProjectPart@WordMainPart@@QAGPAVOpenXmlPart@@XZ",
+    "??1WmlLimitAreaCallBack@@UAE@XZ",
+    "??0WmlLimitAreaCallBack@@QAE@XZ",
+    "?Read@CustomXmlPart@@QAEXPAVWmlLimitAreaCallBack@@@Z",
+    "??1WmlCustomSdtCallBack@@UAE@XZ",
+    "??0WmlCustomSdtCallBack@@QAE@XZ",
+    "?Read@CustomXmlPart@@QAEXPAVWmlCustomSdtCallBack@@@Z",
+    "?Count@WmlCustomDiagonals@@QAEIXZ",
+    "?GetTablePr@WmlTable@@QBEPBUTablePr@@XZ",
+    "?Count@WmlTable@@QBEIXZ",
+    "?GetAt@WmlTable@@QBEPBUWmlContentItem@@I@Z",
+    "?Count@WmlTableRow@@QBEIXZ",
+    "?GetAt@WmlTableRow@@QBEPBUWmlContentItem@@I@Z",
+    "?GetFirstCell@WmlTableRow@@QBEPBVWmlTableCell@@XZ",
+    "?GetTblCellPr@WmlTableCell@@QBEPBUTblCellPr@@XZ",
+    "??1DmlDrawingCallback@@UAE@XZ",
+    "??0DmlDrawingCallback@@QAE@XZ",
+    "?Read@CbDrawingPart@@QAGXPAVXmlAttrHandler@@@Z",
+    "?GetCustomXmlPart@DrawingDocument@@QAEPAVCustomXmlPart@@XZ",
+    "??0DmlCbDrawingHandler@@QAE@PAVDmlDrawingCallback@@PAVOpenXmlPart@@@Z",
+    "??1DmlCbDrawingHandler@@UAE@XZ",
+    "??0SdtExtensionPart@@QAE@ABVWStr@@PAVOpenXmlPackage@@@Z",
+    "?Read@SdtExtensionPart@@QAEXPAVXmlAttrHandler@@@Z",
+    "??1SdtExtensionPart@@UAE@XZ",
+    "??1AlternativeContent@@QAE@XZ",
+    "??1WmlCommentRangeStart@@QAE@XZ",
+    "??1WmlCommentRangeEnd@@QAE@XZ",
+    "?NextCustomSectPr@WmlCustomData@@QAEPBUCustomSectPr@@PAH@Z",
+    "??0Masker@SectPr@@QAE@XZ",
+    "?elementAt@ColorBase@@QBENABW4ColorElement@@@Z",
+    "?GetSRgbColor@W14GlowEffect@@QBEPAUSRgbColor@@XZ",
+    "?GetSchemeColor@W14GlowEffect@@QBEPAUSchemeColor@@XZ",
+    "?GetRad@W14GlowEffect@@QBEJXZ",
+    "?GetSRgbColor@W14Color@@QBEPAUSRgbColor@@XZ",
+    "?GetSchemeColor@W14Color@@QBEPAUSchemeColor@@XZ",
+    "?GetBevelT@W14Props3dEffect@@QBEPAUBevel@@XZ",
+    "?GetBevelB@W14Props3dEffect@@QBEPAUBevel@@XZ",
+    "?GetExtrusionColor@W14Props3dEffect@@QBEPAVW14Color@@XZ",
+    "?GetContourColor@W14Props3dEffect@@QBEPAVW14Color@@XZ",
+    "?GetExtrustionH@W14Props3dEffect@@QBEJXZ",
+    "?GetContourW@W14Props3dEffect@@QBEJXZ",
+    "?GetPresetMatrial@W14Props3dEffect@@QBE?AW4PresetMaterial@@XZ",
+    "?GetSRgbColor@W14ShadowEffect@@QBEPAUSRgbColor@@XZ",
+    "?GetSchemeColor@W14ShadowEffect@@QBEPAUSchemeColor@@XZ",
+    "?GetBlurRad@W14ShadowEffect@@QBEJXZ",
+    "?GetDistance@W14ShadowEffect@@QBEJXZ",
+    "?GetDirection@W14ShadowEffect@@QBENXZ",
+    "?GetSx@W14ShadowEffect@@QBENXZ",
+    "?GetSy@W14ShadowEffect@@QBENXZ",
+    "?GetKx@W14ShadowEffect@@QBENXZ",
+    "?GetKy@W14ShadowEffect@@QBENXZ",
+    "?GetRectAlignment@W14ShadowEffect@@QBE?AW4RectAlignment@@XZ",
+    "?GetSRgbColor@SolidColorFillProperties@@QBEPAUSRgbColor@@XZ",
+    "?GetSchemeColor@SolidColorFillProperties@@QBEPAUSchemeColor@@XZ",
+    "?GetSRgbColor@GradientStop@@QBEPAUSRgbColor@@XZ",
+    "?GetSchemeColor@GradientStop@@QBEPAUSchemeColor@@XZ",
+    "?GetPos@GradientStop@@QBENXZ",
+    "?GetFillToRect@PathShadeProperties@@QBEPAURelativeRect@@XZ",
+    "?GetPathType@PathShadeProperties@@QBE?AW4PathShade@@XZ",
+    "?GetGradientStopList@GradientFillProperties@@QBEABV?$vector@V?$shared_ptr@VGradientStop@@@std@@V?$allocator@V?$shared_ptr@VGradientStop@@@std@@@2@@std@@XZ",
+    "?GetLineProperties@GradientFillProperties@@QBEPAULinearShadeProperties@@XZ",
+    "?GetPathShadeProperties@GradientFillProperties@@QBEPAVPathShadeProperties@@XZ",
+    "?GetSolidFill@W14FillTextEffect@@QBEPAVSolidColorFillProperties@@XZ",
+    "?GetGradFill@W14FillTextEffect@@QBEPAVGradientFillProperties@@XZ",
+    "?GetSolidFill@W14TextOutlineEffect@@QBEPAVSolidColorFillProperties@@XZ",
+    "?GetGradFill@W14TextOutlineEffect@@QBEPAVGradientFillProperties@@XZ",
+    "?GetPresetLineDash@W14TextOutlineEffect@@QBEPAUPresetLineDashProperties@@XZ",
+    "?GetRound@W14TextOutlineEffect@@QBE_NXZ",
+    "?GetMiter@W14TextOutlineEffect@@QBEPAULineJoinMiterProperties@@XZ",
+    "?GetLineWidth@W14TextOutlineEffect@@QBEHXZ",
+    "?GetLineCap@W14TextOutlineEffect@@QBE?AW4LineCap@@XZ",
+    "?GetCompoundLine@W14TextOutlineEffect@@QBE?AW4CompoundLine@@XZ",
+    "?GetPenAlign@W14TextOutlineEffect@@QBE?AW4PenAlignment@@XZ",
+    "?GetPrstCameraType@W14Camera@@QBE?AW4W14PresetCameraType@@XZ",
+    "?GetLatitude@SphereCoods@@QBEJXZ",
+    "?GetLongitude@SphereCoods@@QBEJXZ",
+    "?GetRevolution@SphereCoods@@QBEJXZ",
+    "?GetRigRotated@W14LightRig@@QBEPAVSphereCoods@@XZ",
+    "?GetRigType@W14LightRig@@QBE?AW4W14LightRigType@@XZ",
+    "?GetRigDirection@W14LightRig@@QBE?AW4W14LightRigDirection@@XZ",
+    "?GetCamera@W14Scene3DEffect@@QBEPAVW14Camera@@XZ",
+    "?GetLightRig@W14Scene3DEffect@@QBEPAVW14LightRig@@XZ",
+    "??0Masker@RunPr@@QAE@XZ",
+    "?MakeRunPr@Run@@QAEPAURunPr@@XZ",
+    "?GetMathRunPr@WmlMathRun@@QBEPAUMathRunPr@@XZ",
+    "?isNull@?$KsoAtomWrapper@VFillData@drawing@@@@QBE_NXZ",
+    "??0Fill@drawing@@QAE@W4FillType@1@@Z",
+    "?isNull@?$KsoAtomWrapper@VScene3DData@drawing@@@@QBE_NXZ",
+    "?isNull@?$KsoAtomWrapper@VShape3DData@drawing@@@@QBE_NXZ",
+    "?isNull@?$KsoAtomWrapper@VOutlineData@drawing@@@@QBE_NXZ",
+    "?GetDrawing@AlternativeContentDrawing@@QBEPAUWmlDrawing@@XZ",
+    "?IsDML@AlternativeContentDrawing@@QBEHXZ",
+    "?DetachString@TextContentItem@@QAEPA_WXZ",
+    "?GetTextString@TextContentItem@@QAEPA_WXZ",
+    "?GetRunPr@Run@@QBEPAURunPr@@XZ",
+    "?GetParentRun@Run@@QBEPAV1@XZ",
+    "?GetSpacePreserve@WordMainPart@@QAGHXZ",
+    "?GetRubyPr@WmlRuby@@QBEPBUWmlRubyPr@@XZ",
+    "?GetRT@WmlRuby@@QBEPBVWmlContents@@XZ",
+    "?GetRubyBase@WmlRuby@@QBEPBVWmlContents@@XZ",
+    "?GetFldSimplePr@FldSimple@@QBEPBUFldSimplePr@@XZ",
+    "?Count@FldSimple@@QBEIXZ",
+    "?GetAt@FldSimple@@QBEPBUWmlContentItem@@I@Z",
+    "?Count@WmlMath@@QBEIXZ",
+    "?GetAt@WmlMath@@QBEPBUWmlContentItem@@I@Z",
+    "?GetMathParaPr@WmlMathPara@@QBEPBUMathParaPr@@XZ",
+    "?GetAt@WmlMathPara@@QBEPBUWmlContentItem@@I@Z",
+    "?Count@WmlMathPara@@QBEIXZ",
+    "?GetFirstRow@WmlTable@@QBEPBUWmlContentItem@@XZ",
+    "?GetFirstContent@WmlTableCell@@QBEPBUWmlContentItem@@XZ",
+    "?DetachParagraphPr@WmlContentItem@@QAEPAUParagraphPr@@XZ",
+    "?GetContents@WmlTableCell@@QBEPBVWmlContents@@XZ"
+   ]
+  },
+  {
+   "dll": "krt.dll",
+   "symbols": [
+    "?commonPerfix@kcc@krt@@YA?AVQString@kso_qt@@XZ",
+    "?devicePixelRatio@krt@@YANXZ",
+    "?logicalDpiX@krt@@YANXZ",
+    "?isThaiFeatureOpen@product@krt@@YA_NXZ",
+    "?kCachedTr@krt@@YAPB_WPBD00H@Z",
+    "?intValue@kcmc@krt@@YAHPBD0PA_N@Z",
+    "?support@kcmc@krt@@YA_NPBD@Z",
+    "_AddCanTermThreadPoolMgr@4",
+    "?isVldTurnedOn@krt@@YA_NXZ",
+    "?value@kcc@krt@@YA?AVQVariant@kso_qt@@ABVQString@4@ABV34@ABUReadOptions@12@@Z",
+    "?getAppEnv@krt@@YA?AVQVariant@kso_qt@@ABVQString@3@@Z",
+    "?displayLCID@i18n@krt@@YAI_N@Z",
+    "?getBoolInfo@auth@krt@@YA_NABVQString@kso_qt@@@Z",
+    "?logicalDpiY@krt@@YANXZ"
+   ]
+  },
+  {
+   "dll": "tbb12.dll",
+   "symbols": [
+    "?assertion_failure@r1@detail@tbb@@YAXPBDH00@Z",
+    "?throw_exception@r1@detail@tbb@@YAXW4exception_id@d0@23@@Z",
+    "?create@r1@detail@tbb@@YAXAAVglobal_control@d1@23@@Z",
+    "?destroy@r1@detail@tbb@@YAXAAVglobal_control@d1@23@@Z",
+    "?global_control_active_value@r1@detail@tbb@@YAIH@Z",
+    "?allocate@r1@detail@tbb@@YAPAXAAPAVsmall_object_pool@d1@23@I@Z",
+    "?deallocate@r1@detail@tbb@@YAXAAVsmall_object_pool@d1@23@PAXIABUexecution_data@523@@Z",
+    "?deallocate@r1@detail@tbb@@YAXAAVsmall_object_pool@d1@23@PAXI@Z",
+    "?wait@r1@detail@tbb@@YAXAAVwait_context@d1@23@AAVtask_group_context@523@@Z",
+    "?get_thread_reference_vertex@r1@detail@tbb@@YAPAVwait_tree_vertex_interface@d1@23@PAV4523@@Z",
+    "?notify_waiters@r1@detail@tbb@@YAXI@Z",
+    "?numa_default_concurrency@r1@detail@tbb@@YAHH@Z",
+    "?execute@r1@detail@tbb@@YAXAAVtask_arena_base@d1@23@AAVdelegate_base@523@@Z",
+    "?initialize@r1@detail@tbb@@YAXAAVtask_group_context@d1@23@@Z",
+    "?destroy@r1@detail@tbb@@YAXAAVtask_group_context@d1@23@@Z",
+    "?reset@r1@detail@tbb@@YAXAAVtask_group_context@d1@23@@Z",
+    "?cancel_group_execution@r1@detail@tbb@@YA_NAAVtask_group_context@d1@23@@Z",
+    "?is_group_execution_cancelled@r1@detail@tbb@@YA_NAAVtask_group_context@d1@23@@Z",
+    "?initialize@r1@detail@tbb@@YAXAAVtask_arena_base@d1@23@@Z",
+    "?terminate@r1@detail@tbb@@YAXAAVtask_arena_base@d1@23@@Z",
+    "?enqueue@r1@detail@tbb@@YAXAAVtask@d1@23@AAVtask_group_context@523@PAVtask_arena_base@523@@Z"
+   ]
+  },
+  {
+   "dll": "Qt5CoreKso.dll",
+   "symbols": [
+    "?at@QString@kso_qt@@QBE?BVQChar@2@H@Z",
+    "?insert@QString@kso_qt@@QAEAAV12@HVQChar@2@@Z",
+    "??0QFileInfo@kso_qt@@QAE@ABVQString@1@@Z",
+    "??1QFileInfo@kso_qt@@QAE@XZ",
+    "?suffix@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "??BQByteArray@kso_qt@@QBEPBDXZ",
+    "??Mkso_qt@@YA_NABVQString@0@0@Z",
+    "?remove@QFile@kso_qt@@SA_NABVQString@2@@Z",
+    "??0QFileInfo@kso_qt@@QAE@ABVQDir@1@ABVQString@1@@Z",
+    "?absoluteFilePath@QFileInfo@kso_qt@@QBE?AVQString@2@XZ",
+    "??0QDir@kso_qt@@QAE@ABVQString@1@@Z",
+    "??1QDir@kso_qt@@QAE@XZ",
+    "?tempPath@QDir@kso_qt@@SA?AVQString@2@XZ",
+    "??0QTemporaryFile@kso_qt@@QAE@ABVQString@1@@Z",
+    "??1QTemporaryFile@kso_qt@@UAE@XZ",
+    "?setAutoRemove@QTemporaryFile@kso_qt@@QAEX_N@Z",
+    "?open@QTemporaryFile@kso_qt@@QAE_NXZ",
+    "??0QString@kso_qt@@QAE@XZ",
+    "??0QString@kso_qt@@QAE@ABV01@@Z",
+    "??1QString@kso_qt@@QAE@XZ",
+    "??4QString@kso_qt@@QAEAAV01@ABV01@@Z",
+    "??0QString@kso_qt@@QAE@$$QAV01@@Z",
+    "??4QString@kso_qt@@QAEAAV01@$$QAV01@@Z",
+    "?utf16@QString@kso_qt@@QBEPBGXZ",
+    "?fromUtf16@QString@kso_qt@@SA?AV12@PBGH@Z",
+    "?fromAscii_helper@QString@kso_qt@@CAPAU?$QTypedArrayData@G@2@PBDH@Z",
+    "??0QString@kso_qt@@QAE@VQLatin1String@1@@Z",
+    "?left@QString@kso_qt@@QBE?AV12@H@Z",
+    "?fromLocal8Bit@QString@kso_qt@@SA?AV12@PBDH@Z",
+    "?fileName@QTemporaryFile@kso_qt@@UBE?AVQString@2@XZ",
+    "??8kso_qt@@YA_NABVQString@0@0@Z",
+    "?qHash@kso_qt@@YAIABVQString@1@I@Z",
+    "?allocateNode@QHashData@kso_qt@@QAEPAXH@Z",
+    "?detach_helper@QHashData@kso_qt@@QAEPAU12@P6AXPAUNode@12@PAX@ZP6AX0@ZHH@Z",
+    "?rehash@QHashData@kso_qt@@QAEXH@Z",
+    "?free_helper@QHashData@kso_qt@@QAEXP6AXPAUNode@12@@Z@Z",
+    "??1QVariant@kso_qt@@QAE@XZ",
+    "??0QVariant@kso_qt@@QAE@_N@Z",
+    "?toBool@QVariant@kso_qt@@QBE_NXZ",
+    "?shared_null@QHashData@kso_qt@@2U12@B",
+    "?toUInt@QString@kso_qt@@QBEIPA_NH@Z",
+    "?toFloat@QString@kso_qt@@QBEMPA_N@Z",
+    "?toInt@QString@kso_qt@@QBEHPA_NH@Z",
+    "?unicode@QCharRef@kso_qt@@QAEAAGXZ",
+    "??0QByteArray@kso_qt@@QAE@XZ",
+    "??1QByteArray@kso_qt@@QAE@XZ",
+    "??0QByteArray@kso_qt@@QAE@$$QAV01@@Z",
+    "??4QByteArray@kso_qt@@QAEAAV01@$$QAV01@@Z",
+    "?resize@QByteArray@kso_qt@@QAEXH@Z",
+    "?data@QByteArray@kso_qt@@QAEPADXZ",
+    "?fromUtf8@QString@kso_qt@@SA?AV12@PBDH@Z",
+    "?codecForName@QTextCodec@kso_qt@@SAPAV12@PBD@Z",
+    "?toUnicode@QTextCodec@kso_qt@@QBE?AVQString@2@PBDHPAUConverterState@12@@Z",
+    "?number@QString@kso_qt@@SA?AV12@NDH@Z",
+    "??1QDateTime@kso_qt@@QAE@XZ",
+    "?toMSecsSinceEpoch@QDateTime@kso_qt@@QBE_JXZ",
+    "?currentDateTimeUtc@QDateTime@kso_qt@@SA?AV12@XZ",
+    "?indexIn@QRegExp@kso_qt@@QBEHABVQString@2@HW4CaretMode@12@@Z",
+    "?qBadAlloc@kso_qt@@YAXXZ",
+    "?allocate@QArrayData@kso_qt@@SAPAU12@IIIV?$QFlags@W4AllocationOption@QArrayData@kso_qt@@@2@@Z",
+    "?reallocateUnaligned@QArrayData@kso_qt@@SAPAU12@PAU12@IIV?$QFlags@W4AllocationOption@QArrayData@kso_qt@@@2@@Z",
+    "?reallocateAligned@QArrayData@kso_qt@@SAPAU12@PAU12@IIIV?$QFlags@W4AllocationOption@QArrayData@kso_qt@@@2@@Z",
+    "?deallocate@QArrayData@kso_qt@@SAXPAU12@II@Z",
+    "?sharedNull@QArrayData@kso_qt@@SAPAU12@XZ",
+    "?alignmentThreshold@QArrayData@kso_qt@@SAIXZ",
+    "??0QChar@kso_qt@@QAE@UQLatin1Char@1@@Z",
+    "?arg@QString@kso_qt@@QBE?AV12@HHHVQChar@2@@Z",
+    "?toLower@QString@kso_qt@@QHAE?AV12@XZ",
+    "?freeNode@QHashData@kso_qt@@QAEXPAX@Z",
+    "?hasShrunk@QHashData@kso_qt@@QAEXXZ",
+    "?toString@QUuid@kso_qt@@QBE?AVQString@2@XZ",
+    "?createUuid@QUuid@kso_qt@@SA?AV12@XZ",
+    "?replace@QString@kso_qt@@QAEAAV12@ABVQRegExp@2@ABV12@@Z",
+    "??0QRegExp@kso_qt@@QAE@ABVQString@1@W4CaseSensitivity@Qt@1@W4PatternSyntax@01@@Z",
+    "??1QRegExp@kso_qt@@QAE@XZ",
+    "??0QChar@kso_qt@@QAE@_W@Z",
+    "?isSpace@QChar@kso_qt@@QBE_NXZ",
+    "?isLower@QChar@kso_qt@@QBE_NXZ",
+    "?indexOf@QString@kso_qt@@QBEHVQChar@2@HW4CaseSensitivity@Qt@2@@Z",
+    "?mid@QString@kso_qt@@QBE?AV12@HH@Z",
+    "?number@QString@kso_qt@@SA?AV12@JH@Z",
+    "?number@QString@kso_qt@@SA?AV12@KH@Z",
+    "?nextNode@QMapNodeBase@kso_qt@@QBEPBU12@XZ",
+    "?setColor@QMapNodeBase@kso_qt@@QAEXW4Color@12@@Z",
+    "?setParent@QMapNodeBase@kso_qt@@QAEXPAU12@@Z",
+    "?recalcMostLeftNode@QMapDataBase@kso_qt@@QAEXXZ",
+    "?indexOf@QString@kso_qt@@QBEHAAVQRegExp@2@H@Z",
+    "?freeTree@QMapDataBase@kso_qt@@QAEXPAUQMapNodeBase@2@H@Z",
+    "?createData@QMapDataBase@kso_qt@@SAPAU12@XZ",
+    "?freeData@QMapDataBase@kso_qt@@SAXPAU12@@Z",
+    "??0QVariant@kso_qt@@QAE@XZ",
+    "??0QRectF@kso_qt@@QAE@XZ",
+    "??0QRectF@kso_qt@@QAE@NNNN@Z",
+    "?left@QRectF@kso_qt@@QBENXZ",
+    "?top@QRectF@kso_qt@@QBENXZ",
+    "?right@QRectF@kso_qt@@QBENXZ",
+    "?bottom@QRectF@kso_qt@@QBENXZ",
+    "?topLeft@QRectF@kso_qt@@QBE?AVQPointF@2@XZ",
+    "?moveLeft@QRectF@kso_qt@@QAEXN@Z",
+    "?moveTop@QRectF@kso_qt@@QAEXN@Z",
+    "?translated@QRectF@kso_qt@@QBE?AV12@NN@Z",
+    "?moveTo@QRectF@kso_qt@@QAEXNN@Z",
+    "?size@QRectF@kso_qt@@QBE?AVQSizeF@2@XZ",
+    "?width@QRectF@kso_qt@@QBENXZ",
+    "?height@QRectF@kso_qt@@QBENXZ",
+    "?setWidth@QRectF@kso_qt@@QAEXN@Z",
+    "?setHeight@QRectF@kso_qt@@QAEXN@Z",
+    "??_5QRectF@kso_qt@@QAEAAV01@ABV01@@Z",
+    "?shared_null@QMapDataBase@kso_qt@@2U12@B",
+    "??0QByteArray@kso_qt@@QAE@PBDH@Z",
+    "?constData@QByteArray@kso_qt@@QBEPBDXZ",
+    "??0QChar@kso_qt@@QAE@G@Z",
+    "?resize@QString@kso_qt@@QAEXH@Z",
+    "?data@QString@kso_qt@@QAEPAVQChar@2@XZ",
+    "?detach@QListData@kso_qt@@QAEPAUData@12@H@Z",
+    "?detach_grow@QListData@kso_qt@@QAEPAUData@12@PAHH@Z",
+    "?dispose@QListData@kso_qt@@QAEXXZ",
+    "?dispose@QListData@kso_qt@@SAXPAUData@12@@Z",
+    "?append@QListData@kso_qt@@QAEPAPAXXZ",
+    "?append@QListData@kso_qt@@QAEPAPAXABU12@@Z",
+    "?size@QListData@kso_qt@@QBEHXZ",
+    "?isEmpty@QListData@kso_qt@@QBE_NXZ",
+    "?at@QListData@kso_qt@@QBEPAPAXH@Z",
+    "?begin@QListData@kso_qt@@QBEPAPAXXZ",
+    "?end@QListData@kso_qt@@QBEPAPAXXZ",
+    "?shared_null@QListData@kso_qt@@2UData@12@B",
+    "?append@QString@kso_qt@@QAEAAV12@ABV12@@Z",
+    "?toUShort@QString@kso_qt@@QBEGPA_NH@Z",
+    "?number@QString@kso_qt@@SA?AV12@IH@Z",
+    "?fromBase64@QByteArray@kso_qt@@SA?AV12@ABV12@@Z",
+    "?toUtf8@QString@kso_qt@@QGBE?AVQByteArray@2@XZ",
+    "?replace@QString@kso_qt@@QAEAAV12@ABV12@0W4CaseSensitivity@Qt@2@@Z",
+    "??0QRect@kso_qt@@QAE@XZ",
+    "?width@QRect@kso_qt@@QBEHXZ",
+    "?height@QRect@kso_qt@@QBEHXZ",
+    "?setWidth@QRect@kso_qt@@QAEXH@Z",
+    "?setHeight@QRect@kso_qt@@QAEXH@Z",
+    "??0QRect@kso_qt@@QAE@HHHH@Z",
+    "?left@QRect@kso_qt@@QBEHXZ",
+    "?top@QRect@kso_qt@@QBEHXZ",
+    "?x@QRect@kso_qt@@QBEHXZ",
+    "?y@QRect@kso_qt@@QBEHXZ",
+    "?moveLeft@QRect@kso_qt@@QAEXH@Z",
+    "?moveTop@QRect@kso_qt@@QAEXH@Z",
+    "?setRect@QRect@kso_qt@@QAEXHHHH@Z",
+    "?toPoint@QPointF@kso_qt@@QBE?AVQPoint@2@XZ",
+    "?right@QRect@kso_qt@@QBEHXZ",
+    "?bottom@QRect@kso_qt@@QBEHXZ",
+    "?moveTo@QRect@kso_qt@@QAEXHH@Z",
+    "?toRect@QRectF@kso_qt@@QBE?AVQRect@2@XZ",
+    "?remove@QString@kso_qt@@QAEAAV12@VQChar@2@W4CaseSensitivity@Qt@2@@Z",
+    "?toDouble@QString@kso_qt@@QBENPA_N@Z",
+    "?year@QDate@kso_qt@@QBEHXZ",
+    "?month@QDate@kso_qt@@QBEHXZ",
+    "?day@QDate@kso_qt@@QBEHXZ",
+    "?hour@QTime@kso_qt@@QBEHXZ",
+    "?minute@QTime@kso_qt@@QBEHXZ",
+    "?second@QTime@kso_qt@@QBEHXZ",
+    "?date@QDateTime@kso_qt@@QBE?AVQDate@2@XZ",
+    "?time@QDateTime@kso_qt@@QBE?AVQTime@2@XZ",
+    "?fromString@QDateTime@kso_qt@@SA?AV12@ABVQString@2@W4DateFormat@Qt@2@@Z",
+    "??0QSizeF@kso_qt@@QAE@NN@Z",
+    "?toLocal8Bit@QString@kso_qt@@QHAE?AVQByteArray@2@XZ",
+    "??0QChar@kso_qt@@QAE@H@Z",
+    "?toLocal8Bit@QString@kso_qt@@QGBE?AVQByteArray@2@XZ",
+    "??BQCharRef@kso_qt@@QBE?AVQChar@1@XZ",
+    "??0QChar@kso_qt@@QAE@D@Z",
+    "?section@QString@kso_qt@@QBE?AV12@VQChar@2@HHV?$QFlags@W4SectionFlag@QString@kso_qt@@@2@@Z",
+    "??8QString@kso_qt@@QBE_NPBD@Z",
+    "?split@QString@kso_qt@@QBE?AVQStringList@2@ABV12@W4SplitBehavior@12@W4CaseSensitivity@Qt@2@@Z",
+    "?append@QString@kso_qt@@QAEAAV12@PBD@Z",
+    "?applicationPid@QCoreApplication@kso_qt@@SA_JXZ",
+    "?number@QString@kso_qt@@SA?AV12@HH@Z",
+    "?createNode@QMapDataBase@kso_qt@@QAEPAUQMapNodeBase@2@HHPAU32@_N@Z"
+   ]
+  },
+  {
+   "dll": "KERNEL32.dll",
+   "symbols": [
+    "TerminateThread",
+    "SetThreadPriority",
+    "ResetEvent",
+    "SetEvent",
+    "RaiseException",
+    "CloseHandle",
+    "IsDebuggerPresent",
+    "CreateEventA",
+    "WaitForMultipleObjects",
+    "WaitForSingleObject",
+    "GetExitCodeThread",
+    "GetCurrentThreadId",
+    "SuspendThread",
+    "ResumeThread",
+    "GetModuleHandleW",
+    "GetProcAddress",
+    "LoadLibraryW",
+    "FileTimeToLocalFileTime",
+    "FileTimeToSystemTime",
+    "MultiByteToWideChar",
+    "QueryPerformanceCounter",
+    "GetLastError",
+    "GetSystemInfo",
+    "VirtualProtect",
+    "VirtualQuery",
+    "FreeLibrary",
+    "LoadLibraryExA",
+    "EnterCriticalSection",
+    "LeaveCriticalSection",
+    "InitializeCriticalSectionAndSpinCount",
+    "DeleteCriticalSection",
+    "WaitForSingleObjectEx",
+    "CreateEventW",
+    "UnhandledExceptionFilter",
+    "SetUnhandledExceptionFilter",
+    "GetCurrentProcess",
+    "TerminateProcess",
+    "IsProcessorFeaturePresent",
+    "GetCurrentProcessId",
+    "GetSystemTimeAsFileTime",
+    "GetUserDefaultUILanguage",
+    "GetModuleFileNameW",
+    "CreateProcessW",
+    "GetExitCodeProcess",
+    "Sleep",
+    "CreateMutexW",
+    "ReleaseMutex",
+    "GetShortPathNameA",
+    "SystemTimeToFileTime",
+    "GlobalFree",
+    "GlobalLock",
+    "GlobalUnlock",
+    "GlobalSize",
+    "GlobalAlloc",
+    "LocalFileTimeToFileTime",
+    "InitializeSListHead"
+   ]
+  },
+  {
+   "dll": "MSVCP140.dll",
+   "symbols": [
+    "??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAE@XZ",
+    "??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAE@XZ",
+    "?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ",
+    "??1?$basic_ios@DU?$char_traits@D@std@@@std@@UAE@XZ",
+    "??0?$basic_ios@DU?$char_traits@D@std@@@std@@IAE@XZ",
+    "??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QAE@PAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z",
+    "??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UAE@XZ",
+    "?write@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV12@PBD_J@Z",
+    "?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ",
+    "?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ",
+    "?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEXABVlocale@2@@Z",
+    "?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEPAV12@PAD_J@Z",
+    "?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JXZ",
+    "?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ",
+    "?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ",
+    "?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPAD_J@Z",
+    "?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPBD_J@Z",
+    "_Mtx_init_in_situ",
+    "?uncaught_exception@std@@YA_NXZ",
+    "?_Xlength_error@std@@YAXPBD@Z",
+    "?_Xout_of_range@std@@YAXPBD@Z",
+    "?uncaught_exceptions@std@@YAHXZ",
+    "_Query_perf_counter",
+    "_Query_perf_frequency",
+    "?_Xbad_alloc@std@@YAXXZ",
+    "?_Throw_C_error@std@@YAXH@Z",
+    "_Cnd_signal",
+    "_Cnd_wait",
+    "_Cnd_destroy_in_situ",
+    "_Cnd_init_in_situ",
+    "_Mtx_unlock",
+    "_Mtx_trylock",
+    "_Mtx_lock",
+    "_Mtx_destroy_in_situ",
+    "_Thrd_yield"
+   ]
+  },
+  {
+   "dll": "VCRUNTIME140.dll",
+   "symbols": [
+    "__CxxFrameHandler3",
+    "_CxxThrowException",
+    "__std_exception_destroy",
+    "memcpy",
+    "__std_exception_copy",
+    "memset",
+    "__std_terminate",
+    "_purecall",
+    "__RTDynamicCast",
+    "memchr",
+    "wcsstr",
+    "wcschr",
+    "__current_exception",
+    "__current_exception_context",
+    "_except_handler4_common",
+    "__std_type_info_destroy_list",
+    "wcsrchr",
+    "strstr",
+    "memmove"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "symbols": [
+    "_beginthreadex",
+    "_seh_filter_dll",
+    "_invalid_parameter_noinfo",
+    "_invalid_parameter_noinfo_noreturn",
+    "_configure_narrow_argv",
+    "_initialize_narrow_environment",
+    "_initialize_onexit_table",
+    "_register_onexit_function",
+    "_execute_onexit_table",
+    "_set_new_handler",
+    "_initterm_e",
+    "_initterm",
+    "terminate",
+    "_cexit",
+    "_errno",
+    "_crt_atexit"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "symbols": [
+    "wcsncat_s",
+    "_wcsicmp",
+    "_wcsnicmp",
+    "tolower",
+    "_strnicmp",
+    "wcsncmp",
+    "wcstok_s",
+    "_wcsupr",
+    "wcscpy_s",
+    "wcsnlen",
+    "towlower",
+    "toupper",
+    "wcsncpy_s",
+    "wcscat_s"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "symbols": [
+    "ceil",
+    "roundf",
+    "round",
+    "_CIfmod",
+    "floor"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-time-l1-1-0.dll",
+   "symbols": [
+    "clock"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "symbols": [
+    "_callnewh",
+    "_aligned_free",
+    "realloc",
+    "malloc",
+    "free"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+   "symbols": [
+    "srand",
+    "rand"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "symbols": [
+    "_wtoi",
+    "wcstoul",
+    "wcstod",
+    "wcstol"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "symbols": [
+    "__stdio_common_vswscanf"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "symbols": [
+    "_findfirst64i32",
+    "_wsplitpath",
+    "_findnext64i32",
+    "_findclose"
+   ]
+  }
+ ]
+}

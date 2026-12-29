@@ -1,0 +1,18 @@
+PASS  watermark dialog applies model + live paper overlay  — {"model":{"text":"内部资料 · 机密","color":"C0C0C0","opacity":0.4,"font_size_pt":48,"diagonal":true},"domText":"内部资料 · 机密","transform":"rotate(-45deg)","opacity":"0.4","color":"rgb(192, 192, 192)","savedModel":{"text":"内部资料 · 机密","color":"C0C0C0","opacity":0.4,"font_size_pt":48,"diagonal":true},"caption":"A4 · 纵向 · 水印 · 100%"}
+PASS  columns dialog sets w:cols model and live CSS multi-column  — {"model":2,"space":480,"sep":true,"domCount":"2","domGap":"32px","domRule":"solid","caption":"A4 · 纵向 · 2 栏 · 水印 · 100%"}
+PASS  footnote dialog inserts structured reference + body  — {"ref":{"type":"footnote_reference","id":2},"body":"这是通过 GUI 录入的脚注正文，保存在 footnotes.xml。"}
+PASS  clicking footnote marker edits real body  — 脚注正文已通过单击编号编辑。
+PASS  endnote dialog inserts endnote reference + body  — {"inlines":["run","footnote_reference","endnote_reference"],"endnotes":[{"id":2,"blocks":[{"type":"paragraph","style_id":null,"format":{"alignment":"left","first_line":0,"indent_left":0,"indent_right":0,"keep_next":false,"line":null,"line_rule":null,"numbering":null,"outline_level":null,"page_break_before":false,"shading":null,"spacing_after":0,"spacing_before":0,"widow_control":true},"inlines":[{"type":"run","text":"这是通过 GUI 录入的尾注正文，保存在 endnotes.xml。","format":{"all_caps":false,"bold":false,"color":"000000","font_ascii":"Calibri","font_east_asia":"宋体","font_hansi":"Calibri","highlight":null,"italic":false,"size_half_points":18,"small_caps":false,"strike":false,"underline":false,"vert_align":"baseline"},"style_id":null}]}]}]}
+PASS  select text for comment
+PASS  comment dialog anchors selected text and stores author/body  — {"author":"审稿人","anchor":"批注","ref":"1"}
+PASS  track changes wraps typed text as w:ins model change  — {"dom":" 这是修订模式新增的文字。","kind":"insertion","author":"小码酱"}
+PASS  chart dialog inserts structured Chart + live SVG  — {"title":"GUI 销售图表","kind":"column","categories":["一月","二月","三月"],"s0":{"name":"2026","values":[10,20,15]}}
+PASS  clicking chart opens editor and updates chart data  — GUI 销售图表（已编辑）
+PASS  OLE dialog embeds binary + metadata in model  — {"name":"嵌入式工作簿.xlsx","prog":"Excel.Sheet.12","bytes":33}
+PASS  image command creates file chooser input
+PASS  image upload inserts media asset + inline picture with dimensions  — {"natural":{"w":640,"h":360},"name":"landscape.png","bytes":30743,"ct":"image/png"}
+PASS  save rich GUI document  — 66571 bytes
+PASS  sample list includes rich_features.docx  — ["rust_features.docx","rich_features.docx","wps_reference.docx","edit_ops.docx","gui_formatting_demo.docx","gui_linked_demo.docx","wps_reference_rewritten.docx"]
+PASS  engine-authored rich DOCX renders all rich object types in GUI  — {"images":1,"charts":3,"ole":1,"fn":1,"en":1,"cm":1,"ins":1,"dels":1,"watermark":"机密 · 内部资料","columns":"2","stats":{"images":1,"charts":3,"ole":1,"revisions":2,"comments":1}}
+PASS  no uncaught JS exceptions in rich-object GUI flow
+SUMMARY: 17/17 passed

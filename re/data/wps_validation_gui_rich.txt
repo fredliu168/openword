@@ -1,0 +1,11 @@
+﻿wps.com version=12.0 name=Microsoft Word
+document=F:\project\wps2\samples\gui_rich_demo.docx
+paragraphs=4 tables=0 hyperlinks=0 words=37
+header=
+footer=
+p1 style=正文 text=富对象 GUI 录入：图片、图表、OLE、批注、修订、脚注正文。 这是修订模式新增的文字。
+p2 style=正文 text=
+p3 style=正文 text=/
+p4 style=正文 text=/
+pdf=F:\project\wps2\samples\gui_rich_demo_wps.pdf bytes=310107
+status=ok

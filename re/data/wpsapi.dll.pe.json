@@ -1,0 +1,359 @@
+{
+ "path": "F:\\Program Files\\WPS Office\\12.1.0.30321\\office6\\wpsapi.dll",
+ "size": 8270840,
+ "sha256": "c793de204264852534bc9ec933aa8e14123927fedb6c8562b4658e8780e68aeb",
+ "machine": "0x14c",
+ "magic": "0x10b",
+ "timestamp": 1796373147,
+ "image_base": "0x10000000",
+ "entry_rva": "0x4c5dca",
+ "entry_va": "0x104c5dca",
+ "subsystem": 3,
+ "dll": true,
+ "sections": [
+  {
+   "name": ".text",
+   "vaddr": 4096,
+   "vsize": 5118524,
+   "rsize": 5118976,
+   "rptr": 1024,
+   "chars": 1610612768,
+   "entropy": 6.428
+  },
+  {
+   "name": ".rdata",
+   "vaddr": 5124096,
+   "vsize": 1432254,
+   "rsize": 1432576,
+   "rptr": 5120000,
+   "chars": 1073741888,
+   "entropy": 5.395
+  },
+  {
+   "name": ".data",
+   "vaddr": 6557696,
+   "vsize": 208500,
+   "rsize": 205824,
+   "rptr": 6552576,
+   "chars": 3221225536,
+   "entropy": 5.242
+  },
+  {
+   "name": ".rsrc",
+   "vaddr": 6766592,
+   "vsize": 944936,
+   "rsize": 945152,
+   "rptr": 6758400,
+   "chars": 1073741888,
+   "entropy": 4.849
+  },
+  {
+   "name": ".reloc",
+   "vaddr": 7712768,
+   "vsize": 546084,
+   "rsize": 546304,
+   "rptr": 7703552,
+   "chars": 1107296320,
+   "entropy": 6.603
+  }
+ ],
+ "exports": [
+  {
+   "ordinal": 0,
+   "name": "KSGetApiGlobalEntry",
+   "rva": 42832
+  }
+ ],
+ "imports": [
+  {
+   "dll": "kbase.dll",
+   "symbols": [
+    "_XFastDeallocate",
+    "_Xu2_vxprintf",
+    "_XFastAllocate",
+    "_XCoCreateInstance",
+    "_XIsFileExist"
+   ]
+  },
+  {
+   "dll": "kso.dll",
+   "symbols": [
+    "_kso_GetMsoTypeLibGUID",
+    "_kso_GetDirInfo",
+    "_kso_CreateRegistry",
+    "_kso_QueryFeatureState",
+    "_kso_GetFilePath",
+    "_Xloadlibrary",
+    "_Xgetprocaddr",
+    "_XPathType",
+    "?CheckDocPermission@@YA_NPAUIKDocument@@H_N@Z",
+    "?LeaveOp@KExceptExitOpChecker@@QAEXW4ExceptExitOp@@PB_W_N@Z",
+    "?EnterOp@KExceptExitOpChecker@@QAEXW4ExceptExitOp@@PB_W1K@Z",
+    "?getInstance@KExceptExitOpChecker@@SAAAV1@XZ",
+    "_Xfreelibrary"
+   ]
+  },
+  {
+   "dll": "krt.dll",
+   "symbols": [
+    "??1KAPIINVOKEDSettings@krt@@UAE@XZ",
+    "?support@kcmc@krt@@YA_NPBD@Z",
+    "?VBEInstalled@kde@krt@@YA_NXZ",
+    "?GetVBELaunchLanguageId@kde@krt@@YAJXZ",
+    "?isOfficialVersion@product@krt@@YA_NXZ",
+    "?value@kcc@krt@@YA?AVQVariant@kso_qt@@ABVQString@4@ABV34@ABUReadOptions@12@@Z",
+    "?prehook@auth@krt@@YA_NABVQString@kso_qt@@_NPAX@Z",
+    "??0KAPIINVOKEDSettings@krt@@QAE@ABVQString@kso_qt@@@Z",
+    "?isThaiFeatureOpen@product@krt@@YA_NXZ",
+    "?commonPerfix@kcc@krt@@YA?AVQString@kso_qt@@XZ"
+   ]
+  },
+  {
+   "dll": "ksoapi.dll",
+   "symbols": [
+    "?KsoApiEnum2String@@YAJPB_WJPAPA_W@Z",
+    "?KsoGetCoreObject@@YAJPAUIDispatch@@PAPAUIKCoreObject@@@Z",
+    "?KsoApiCreateMacroAcceptor@@YAJPAUIKApplication@@PAPAUIKMacroAcceptor@@@Z",
+    "?KsoCreateObject@@YAJABU_GUID@@PAUIKApplication@@PAPAUIDispatch@@@Z",
+    "?KsoMacroLog@@YAXPAUIKCoreObject@@PBDH1PAD@Z",
+    "?KsoApiCreateMacroItem@@YAJPAPAUIKMacroItem@@@Z",
+    "?KsoIsApiLogEnable@@YAHXZ",
+    "?KsoIsApiMacroLogError@@YAHXZ",
+    "?KsoApiGetObject@@YAJPAUIKCoreObject@@PAPAUIDispatch@@@Z",
+    "?KsoApiCreateObject@@YAJPAUIKCoreObject@@PAPAUIDispatch@@@Z",
+    "?KsoApiLog@@YAXHPBDH0H0PB_WHAAPAD@Z"
+   ]
+  },
+  {
+   "dll": "Qt5CoreKso.dll",
+   "symbols": [
+    "?setValue@QSettings@kso_qt@@QAEXABVQString@2@ABVQVariant@2@@Z",
+    "?fromAscii_helper@QString@kso_qt@@CAPAU?$QTypedArrayData@G@2@PBDH@Z",
+    "?setColor@QMapNodeBase@kso_qt@@QAEXW4Color@12@@Z",
+    "?setParent@QMapNodeBase@kso_qt@@QAEXPAU12@@Z",
+    "?recalcMostLeftNode@QMapDataBase@kso_qt@@QAEXXZ",
+    "?createNode@QMapDataBase@kso_qt@@QAEPAUQMapNodeBase@2@HHPAU32@_N@Z",
+    "?freeTree@QMapDataBase@kso_qt@@QAEXPAUQMapNodeBase@2@H@Z",
+    "?createData@QMapDataBase@kso_qt@@SAPAU12@XZ",
+    "?freeData@QMapDataBase@kso_qt@@SAXPAU12@@Z",
+    "?shared_null@QMapDataBase@kso_qt@@2U12@B",
+    "?toInt@QString@kso_qt@@QBEHPA_NH@Z",
+    "??0QString@kso_qt@@QAE@ABV01@@Z",
+    "??0QString@kso_qt@@QAE@XZ",
+    "?fromUtf8@QString@kso_qt@@SA?AV12@PBDH@Z",
+    "??0QVariant@kso_qt@@QAE@XZ",
+    "?toInt@QVariant@kso_qt@@QBEHPA_N@Z",
+    "??1QByteArray@kso_qt@@QAE@XZ",
+    "?fromBase64@QByteArray@kso_qt@@SA?AV12@ABV12@@Z",
+    "?toLower@QString@kso_qt@@QGBE?AV12@XZ",
+    "?split@QString@kso_qt@@QBE?AVQStringList@2@ABV12@W4SplitBehavior@12@W4CaseSensitivity@Qt@2@@Z",
+    "?utf16@QString@kso_qt@@QBEPBGXZ",
+    "?toLocal8Bit@QString@kso_qt@@QGBE?AVQByteArray@2@XZ",
+    "?fromLocal8Bit@QString@kso_qt@@SA?AV12@ABVQByteArray@2@@Z",
+    "??Mkso_qt@@YA_NABVQString@0@0@Z",
+    "?append@QString@kso_qt@@QAEAAV12@PBD@Z",
+    "?dispose@QListData@kso_qt@@SAXPAUData@12@@Z",
+    "?size@QListData@kso_qt@@QBEHXZ",
+    "?at@QListData@kso_qt@@QBEPAPAXH@Z",
+    "??0QJsonValue@kso_qt@@QAE@N@Z",
+    "??0QJsonValue@kso_qt@@QAE@H@Z",
+    "??0QJsonValue@kso_qt@@QAE@ABVQString@1@@Z",
+    "??0QJsonValue@kso_qt@@QAE@ABVQJsonArray@1@@Z",
+    "??0QJsonValue@kso_qt@@QAE@ABVQJsonObject@1@@Z",
+    "??1QJsonValue@kso_qt@@QAE@XZ",
+    "?beginGroup@QSettings@kso_qt@@QAEXABVQString@2@@Z",
+    "?toDouble@QJsonValue@kso_qt@@QBENN@Z",
+    "?toString@QJsonValue@kso_qt@@QBE?AVQString@2@XZ",
+    "?toArray@QJsonValue@kso_qt@@QBE?AVQJsonArray@2@XZ",
+    "?toObject@QJsonValue@kso_qt@@QBE?AVQJsonObject@2@XZ",
+    "??0QJsonArray@kso_qt@@QAE@XZ",
+    "??1QJsonArray@kso_qt@@QAE@XZ",
+    "?size@QJsonArray@kso_qt@@QBEHXZ",
+    "?at@QJsonArray@kso_qt@@QBE?AVQJsonValue@2@H@Z",
+    "?append@QJsonArray@kso_qt@@QAEXABVQJsonValue@2@@Z",
+    "??0QJsonDocument@kso_qt@@QAE@ABVQJsonObject@1@@Z",
+    "??1QJsonDocument@kso_qt@@QAE@XZ",
+    "?fromJson@QJsonDocument@kso_qt@@SA?AV12@ABVQByteArray@2@PAUQJsonParseError@2@@Z",
+    "?toJson@QJsonDocument@kso_qt@@QBE?AVQByteArray@2@XZ",
+    "?object@QJsonDocument@kso_qt@@QBE?AVQJsonObject@2@XZ",
+    "??0QJsonObject@kso_qt@@QAE@XZ",
+    "??1QJsonObject@kso_qt@@QAE@XZ",
+    "?value@QJsonObject@kso_qt@@QBE?AVQJsonValue@2@ABVQString@2@@Z",
+    "?contains@QJsonObject@kso_qt@@QBE_NABVQString@2@@Z",
+    "?insert@QJsonObject@kso_qt@@QAE?AViterator@12@ABVQString@2@ABVQJsonValue@2@@Z",
+    "??4QString@kso_qt@@QAEAAV01@ABV01@@Z",
+    "?constData@QString@kso_qt@@QBEPBVQChar@2@XZ",
+    "?toUInt@QString@kso_qt@@QBEIPA_NH@Z",
+    "??8kso_qt@@YA_NABVQString@0@0@Z",
+    "?qHash@kso_qt@@YAIABVQString@1@I@Z",
+    "?detach@QListData@kso_qt@@QAEPAUData@12@H@Z",
+    "?dispose@QListData@kso_qt@@QAEXXZ",
+    "?erase@QListData@kso_qt@@QAEPAPAXPAPAX@Z",
+    "?begin@QListData@kso_qt@@QBEPAPAXXZ",
+    "?end@QListData@kso_qt@@QBEPAPAXXZ",
+    "?QStringList_join@QtPrivate@kso_qt@@YA?AVQString@2@PBVQStringList@2@PBVQChar@2@H@Z",
+    "?allocateNode@QHashData@kso_qt@@QAEPAXH@Z",
+    "?detach_helper@QHashData@kso_qt@@QAEPAU12@P6AXPAUNode@12@PAX@ZP6AX0@ZHH@Z",
+    "?rehash@QHashData@kso_qt@@QAEXH@Z",
+    "?free_helper@QHashData@kso_qt@@QAEXP6AXPAUNode@12@@Z@Z",
+    "?shared_null@QHashData@kso_qt@@2U12@B",
+    "??0QVariant@kso_qt@@QAE@PBD@Z",
+    "??1QVariant@kso_qt@@QAE@XZ",
+    "?number@QString@kso_qt@@SA?AV12@KH@Z",
+    "??0QString@kso_qt@@QAE@VQLatin1String@1@@Z",
+    "??4QString@kso_qt@@QAEAAV01@PBD@Z",
+    "?fromUtf16@QString@kso_qt@@SA?AV12@PBGH@Z",
+    "??4QString@kso_qt@@QAEAAV01@$$QAV01@@Z",
+    "?toInt@QJsonValue@kso_qt@@QBEHH@Z",
+    "??1QString@kso_qt@@QAE@XZ",
+    "?append@QString@kso_qt@@QAEAAV12@ABV12@@Z"
+   ]
+  },
+  {
+   "dll": "KERNEL32.dll",
+   "symbols": [
+    "InitializeSListHead",
+    "GetSystemTimeAsFileTime",
+    "GetCurrentThreadId",
+    "QueryPerformanceCounter",
+    "TerminateProcess",
+    "GetCurrentProcess",
+    "IsProcessorFeaturePresent",
+    "SetUnhandledExceptionFilter",
+    "UnhandledExceptionFilter",
+    "IsDebuggerPresent",
+    "CreateEventW",
+    "WaitForSingleObjectEx",
+    "ResetEvent",
+    "SetEvent",
+    "InitializeCriticalSectionAndSpinCount",
+    "CloseHandle",
+    "VirtualQuery",
+    "VirtualProtect",
+    "GetSystemInfo",
+    "RaiseException",
+    "GetModuleFileNameW",
+    "FreeLibrary",
+    "DeleteCriticalSection",
+    "LeaveCriticalSection",
+    "EnterCriticalSection",
+    "InitializeCriticalSection",
+    "GetLastError",
+    "GetShortPathNameW",
+    "LoadResource",
+    "GetLocaleInfoW",
+    "GetCurrentProcessId",
+    "GetModuleHandleW",
+    "LoadLibraryExW",
+    "GetProcAddress",
+    "GetModuleHandleA",
+    "GetSystemDirectoryW",
+    "GetThreadLocale",
+    "IsDBCSLeadByte",
+    "WideCharToMultiByte",
+    "MultiByteToWideChar",
+    "FindResourceA",
+    "lstrlenA",
+    "lstrcmpiA",
+    "SizeofResource",
+    "LoadLibraryExA"
+   ]
+  },
+  {
+   "dll": "MSVCP140.dll",
+   "symbols": [
+    "?_Xout_of_range@std@@YAXPBD@Z",
+    "?_Xlength_error@std@@YAXPBD@Z"
+   ]
+  },
+  {
+   "dll": "VCRUNTIME140.dll",
+   "symbols": [
+    "__std_type_info_destroy_list",
+    "_except_handler4_common",
+    "__current_exception_context",
+    "__current_exception",
+    "wcsstr",
+    "__std_type_info_compare",
+    "wcsrchr",
+    "__RTDynamicCast",
+    "memset",
+    "memmove",
+    "memcpy",
+    "__CxxFrameHandler3",
+    "_CxxThrowException",
+    "__std_exception_destroy",
+    "__std_exception_copy",
+    "__std_terminate",
+    "_purecall"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "symbols": [
+    "_execute_onexit_table",
+    "_initialize_narrow_environment",
+    "_initterm",
+    "_initterm_e",
+    "_register_onexit_function",
+    "_cexit",
+    "_crt_atexit",
+    "_configure_narrow_argv",
+    "_seh_filter_dll",
+    "_initialize_onexit_table",
+    "_errno",
+    "_invalid_parameter_noinfo",
+    "_invalid_parameter_noinfo_noreturn",
+    "terminate"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "symbols": [
+    "realloc",
+    "free",
+    "malloc",
+    "_callnewh"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "symbols": [
+    "wcscpy_s",
+    "_wcsicmp",
+    "strncpy_s",
+    "wcsncat_s",
+    "wcsncpy_s",
+    "wcscat_s",
+    "_stricmp"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "symbols": [
+    "_wsplitpath_s"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "symbols": [
+    "__stdio_common_vswprintf",
+    "_wfopen_s",
+    "fclose",
+    "__stdio_common_vfwprintf_s"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "symbols": [
+    "wcstod"
+   ]
+  },
+  {
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "symbols": [
+    "ceil"
+   ]
+  }
+ ]
+}

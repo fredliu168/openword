@@ -1,0 +1,16 @@
+﻿wps.com version=12.0 name=Microsoft Word
+document=F:\project\wps2\samples\wps_reference_rewritten.docx
+paragraphs=21 tables=1 hyperlinks=0 words=91
+table1 rows=2 columns=3
+table1.sample=项目 | WPS 模块 | 作用 | DOCX 导入 | wpsio.dll | KTxDocumentImporter
+header=WPS 参考样本页眉
+footer=页脚：仅用于互操作测试
+p1 style=标题 text=WPS Writer 参考样本
+p2 style=正文 text=普通文本 加粗 与 斜体 以及 红色下划线；结束。
+p3 style=标题 1 text=一、逆向概览
+p4 style=正文 text=居中对齐的正文：WPS 使用 OOXML 处理 DOCX。
+p5 style=正文 text=第一项
+p6 style=正文 text=第二项
+p7 style=正文 text=
+p8 style=标题 2 text=二、功能清单
+status=ok

@@ -1,0 +1,38 @@
+[package]
+name = "wps-word-rs"
+version = "0.3.0"
+edition = "2021"
+description = "Clean-room Rust reimplementation of core WPS Writer (Word) document functionality reconstructed from WPS Office 12.1.0.30321 evidence"
+license = "MIT"
+
+[lib]
+name = "wps_word"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wps-word"
+path = "src/main.rs"
+
+# Offline-vendored dependencies (copied from the local cargo registry cache).
+[dependencies]
+roxmltree = { path = "vendor/roxmltree-0.20.0" }
+serde = { path = "vendor/serde-1.0.229", features = ["derive"] }
+serde_json = { path = "vendor/serde_json-1.0.154" }
+
+[patch.crates-io]
+serde = { path = "vendor/serde-1.0.229" }
+serde_core = { path = "vendor/serde_core-1.0.229" }
+serde_derive = { path = "vendor/serde_derive-1.0.229" }
+serde_json = { path = "vendor/serde_json-1.0.154" }
+itoa = { path = "vendor/itoa-1.0.19" }
+zmij = { path = "vendor/zmij-1.0.23" }
+memchr = { path = "vendor/memchr-2.8.3" }
+proc-macro2 = { path = "vendor/proc-macro2-1.0.107" }
+quote = { path = "vendor/quote-1.0.47" }
+unicode-ident = { path = "vendor/unicode-ident-1.0.27" }
+roxmltree = { path = "vendor/roxmltree-0.20.0" }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true

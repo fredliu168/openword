@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WPS Writer · Rust 重制版</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231868f2'/%3E%3Cpath d='M12 19l8 26 8-17 8 17 8-26' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<!-- Icon sprite: hand-drawn minimal line icons, all inherit currentColor. -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M4 4h13l3 3v13H4z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a5 5 0 0 1 0 10h-2"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="m15 7 5 5-5 5"/><path d="M20 12H10a5 5 0 0 0 0 10h2"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 18H4V9h16v9h-3"/><rect x="7" y="14" width="10" height="7"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M3 7h7l2 2h9v10H3z"/><path d="M3 11h19l-2 8H3"/></symbol>
+  <symbol id="i-new" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M12 11v6M9 14h6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-paste" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="16" rx="1.5"/><path d="M9 5V3h6v2M9 10h6M9 14h6M9 18h4"/></symbol>
+  <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M8.5 8.2 20 19M8.5 15.8 20 5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V4H4v12h4"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24"><path d="m14 4 6 6-8 8-6-6zM6 12l-2 7 7-2"/><path d="m11 9 4 4"/></symbol>
+  <symbol id="i-eraser" viewBox="0 0 24 24"><path d="m9 20-5-5L15 4l6 6-9 10z"/><path d="m9 10 6 6M9 20h11"/></symbol>
+  <symbol id="i-bullets" viewBox="0 0 24 24"><circle cx="5" cy="7" r="1.3" fill="currentColor" stroke="none"/><circle cx="5" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="5" cy="17" r="1.3" fill="currentColor" stroke="none"/><path d="M9 7h11M9 12h11M9 17h11"/></symbol>
+  <symbol id="i-numbering" viewBox="0 0 24 24"><path d="M10 7h10M10 12h10M10 17h10M4 5l2-1v4M4 10h2l-2 3h2M4 16h2l-2 3h3"/></symbol>
+  <symbol id="i-multilevel" viewBox="0 0 24 24"><path d="M4 6h16M8 11h12M12 16h8M12 20h8"/><circle cx="4" cy="11" r="1.4" fill="currentColor" stroke="none"/><circle cx="8" cy="16" r="1.4" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-indent" viewBox="0 0 24 24"><path d="M4 6h16M10 10h10M10 14h10M4 18h16M4 10l4 2-4 2z"/></symbol>
+  <symbol id="i-outdent" viewBox="0 0 24 24"><path d="M4 6h16M10 10h10M10 14h10M4 18h16M8 10 4 12l4 2z"/></symbol>
+  <symbol id="i-align-left" viewBox="0 0 24 24"><path d="M4 5h16M4 10h11M4 15h16M4 20h9"/></symbol>
+  <symbol id="i-align-center" viewBox="0 0 24 24"><path d="M4 5h16M6.5 10h11M4 15h16M7.5 20h9"/></symbol>
+  <symbol id="i-align-right" viewBox="0 0 24 24"><path d="M4 5h16M9 10h11M4 15h16M11 20h9"/></symbol>
+  <symbol id="i-align-justify" viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h16M4 20h16"/></symbol>
+  <symbol id="i-line-spacing" viewBox="0 0 24 24"><path d="M8 5h12M8 12h12M8 19h12M4 7V3m0 0L2.5 4.5M4 3l1.5 1.5M4 17v4m0 0-1.5-1.5M4 21l1.5-1.5M3 12h2"/></symbol>
+  <symbol id="i-shading" viewBox="0 0 24 24"><path d="m12 4 7 8-5 5-7-7z"/><path d="M5 19h14"/><path d="M9 8H4v6h4"/></symbol>
+  <symbol id="i-borders" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16"/><path d="M4 10h16M4 15h16M10 4v16M15 4v16"/></symbol>
+  <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"/><circle cx="8" cy="9" r="1.6"/><path d="m4 18 5-5 4 4 2-2 5 4"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-header" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 8h16" stroke-width="2.4"/><path d="M7 12h10M7 16h7"/></symbol>
+  <symbol id="i-footer" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 16h16" stroke-width="2.4"/><path d="M7 7h10M7 11h7"/></symbol>
+  <symbol id="i-pagenum" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 15h6M12 9v10M9 12l3-3 3 3"/></symbol>
+  <symbol id="i-symbol" viewBox="0 0 24 24"><path d="M5 6h7v13M5 19h7M12 6h7M12 10c4 0 5 2 5 5s-2 4-4 4-3-1-3-3"/></symbol>
+  <symbol id="i-pagebreak" viewBox="0 0 24 24"><path d="M5 3h10l4 4v4H5zM5 15h14v6H5z"/><path d="M3 12h4m10 0h4" stroke-dasharray="2 2"/></symbol>
+  <symbol id="i-toc" viewBox="0 0 24 24"><path d="M4 6h3M10 6h10M7 11h3M13 11h7M7 16h3M13 16h7M10 20h10"/></symbol>
+  <symbol id="i-abc" viewBox="0 0 24 24"><path d="m3 17 3.5-10L10 17M4.2 14h4.6M13 8l2 3 2-3M15 11v6M19 11l2 3-2 3M19 11l-2 3 2 3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M9 4v16"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="m3 16 13-13 5 5L8 21z"/><path d="m7 12 2 2m2-6 2 2m2-6 2 2m-9 11 2 2"/></symbol>
+  <symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M8 12h8"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="16" rx="1"/><path d="M4 21c4-2 12-2 16 0M19 6a8 8 0 0 0-13-2M6 1v4h4"/></symbol>
+  <symbol id="i-margins" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><rect x="8" y="7" width="8" height="10" stroke-dasharray="2 1.5"/></symbol>
+  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4 2.3c-1 .6-1.5 1.2-1.5 2.2M12 17h.01" stroke-width="2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 11a3.5 3.5 0 0 1 0 7z"/><path d="m9 13 2 2 4-4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  <symbol id="i-replace" viewBox="0 0 24 24"><path d="M4 8h12l-3-3M20 16H8l3 3M4 8a7 7 0 0 1 12-3M20 16a7 7 0 0 1-12 3"/></symbol>
+  <symbol id="i-select" viewBox="0 0 24 24"><path d="M5 3h3M11 3h3M17 3h2v3M5 7v3M5 12v3M5 17v4h3M12 20h3M17 20h2v-3M19 12v-2M11 8l7 4-3 1 2 5-2 1-2-5-3 2z"/></symbol>
+  <symbol id="i-wordart" viewBox="0 0 24 24"><path d="M4 16c3-10 6-12 8-6s5 6 8-4" stroke-width="2.4"/><path d="M3 20h18"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><rect x="7" y="12" width="3" height="5"/><rect x="12" y="8" width="3" height="9"/><rect x="17" y="5" width="3" height="12"/></symbol>
+  <symbol id="i-shape" viewBox="0 0 24 24"><rect x="3" y="6" width="9" height="9"/><circle cx="15.5" cy="14.5" r="5"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-read" viewBox="0 0 24 24"><path d="M3 5c4-2 7-1 9 2 2-3 5-4 9-2v15c-4-2-7-1-9 1-2-2-5-3-9-1z"/><path d="M12 7v14"/></symbol>
+  <symbol id="i-columns" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><path d="M12 4v16"/><path d="M6 8h3M6 11h3M15 8h3M15 11h3"/></symbol>
+  <symbol id="i-watermark" viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-quit" viewBox="0 0 24 24"><path d="M10 4H4v16h6M15 8l4 4-4 4M19 12H9"/></symbol>
+</svg>
+
+<div id="app">
+  <header class="titlebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span>W</span></div>
+      <div class="brand-copy"><strong>WPS Writer</strong><span>RUST EDITION</span></div>
+    </div>
+    <div class="quick-access" role="toolbar" aria-label="快速访问">
+      <button class="qa-btn" data-cmd="new" title="新建 (Ctrl+N)"><svg><use href="#i-new"/></svg></button>
+      <button class="qa-btn" data-cmd="open" title="打开 (Ctrl+O)"><svg><use href="#i-open"/></svg></button>
+      <button class="qa-btn" data-cmd="save" title="保存 (Ctrl+S)"><svg><use href="#i-save"/></svg></button>
+      <span class="qa-sep"></span>
+      <button class="qa-btn" data-cmd="undo" id="btnUndo" title="撤销 (Ctrl+Z)"><svg><use href="#i-undo"/></svg></button>
+      <button class="qa-btn" data-cmd="redo" id="btnRedo" title="重做 (Ctrl+Y)"><svg><use href="#i-redo"/></svg></button>
+      <span class="qa-sep"></span>
+      <button class="qa-btn" data-cmd="print" title="打印 / 导出 PDF (Ctrl+P)"><svg><use href="#i-print"/></svg></button>
+    </div>
+    <div class="doc-title-wrap">
+      <span class="doc-title" id="docTitle">正在载入…</span>
+      <span class="dirty-dot" id="dirtyDot" title="有未保存的更改"></span>
+      <span class="save-state" id="saveState">本地模式</span>
+    </div>
+    <div class="titlebar-right">
+      <button class="search-pill" id="titleSearchBtn" title="查找与替换 (Ctrl+F)">
+        <svg><use href="#i-search"/></svg><span>搜索文档内容与工具</span><kbd>Ctrl+F</kbd>
+      </button>
+      <div class="local-chip" title="所有保存都写入本机工作区的 saved 目录"><svg><use href="#i-cloud"/></svg><span>本地</span></div>
+      <div class="avatar" title="小码酱">码</div>
+      <button class="qa-btn" data-cmd="about" title="关于"><svg><use href="#i-help"/></svg></button>
+    </div>
+  </header>
+
+  <nav class="ribbon-tabs" role="tablist" aria-label="功能区选项卡">
+    <div class="tabs-left">
+      <button class="tab-btn active" data-tab="home" role="tab">开始</button>
+      <button class="tab-btn" data-tab="insert" role="tab">插入</button>
+      <button class="tab-btn" data-tab="layout" role="tab">页面布局</button>
+      <button class="tab-btn" data-tab="references" role="tab">引用</button>
+      <button class="tab-btn" data-tab="review" role="tab">审阅</button>
+      <button class="tab-btn" data-tab="view" role="tab">视图</button>
+      <button class="tab-btn" data-tab="help" role="tab">帮助</button>
+    </div>
+    <div class="tabs-right">
+      <span class="ribbon-tip" id="ribbonTip">纯 Rust 文档内核 · 所见即所得编辑</span>
+      <button class="icon-btn ghost" id="ribbonCollapse" title="折叠 / 展开功能区"><svg><use href="#i-chevron"/></svg></button>
+    </div>
+  </nav>
+
+  <section class="ribbon" id="ribbon">
+    <!-- ============ 开始 ============ -->
+    <div class="tab-panel active" data-panel="home">
+      <div class="group group-clip">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="paste" title="粘贴纯文本 (Ctrl+V)"><svg><use href="#i-paste"/></svg><span>粘贴</span></button>
+          <div class="stack">
+            <button class="small-btn" data-cmd="cut"><svg><use href="#i-cut"/></svg><span>剪切</span></button>
+            <button class="small-btn" data-cmd="copy"><svg><use href="#i-copy"/></svg><span>复制</span></button>
+            <button class="small-btn" data-cmd="formatPainter" id="btnPainter"><svg><use href="#i-brush"/></svg><span>格式刷</span></button>
+          </div>
+        </div>
+        <div class="group-label">剪贴板</div>
+      </div>
+
+      <div class="group group-font">
+        <div class="group-body font-body">
+          <div class="font-row">
+            <div class="combo-wrap"><select id="fontFamily" title="字体" aria-label="字体"></select></div>
+            <div class="combo-wrap size"><select id="fontSize" title="字号" aria-label="字号"></select></div>
+            <button class="icon-btn" data-cmd="growFont" title="增大字号"><span class="glyph-btn">A<sup>+</sup></span></button>
+            <button class="icon-btn" data-cmd="shrinkFont" title="减小字号"><span class="glyph-btn">A<sup>−</sup></span></button>
+            <button class="icon-btn" data-cmd="changeCase" title="更改大小写（切换全大写）"><span class="glyph-btn small">Aa</span></button>
+            <button class="icon-btn" data-cmd="clearFormat" title="清除格式"><svg><use href="#i-eraser"/></svg></button>
+          </div>
+          <div class="font-row">
+            <button class="fmt-btn glyph" data-fmt="bold" title="加粗 (Ctrl+B)"><b>B</b></button>
+            <button class="fmt-btn glyph" data-fmt="italic" title="斜体 (Ctrl+I)"><i>I</i></button>
+            <button class="fmt-btn glyph" data-fmt="underline" title="下划线 (Ctrl+U)"><u>U</u></button>
+            <button class="fmt-btn glyph" data-fmt="strike" title="删除线"><s>S</s></button>
+            <span class="mini-sep"></span>
+            <button class="fmt-btn glyph" data-fmt="subscript" title="下标"><span>x<sub>2</sub></span></button>
+            <button class="fmt-btn glyph" data-fmt="superscript" title="上标"><span>x<sup>2</sup></span></button>
+            <span class="mini-sep"></span>
+            <button class="fmt-btn color-btn" data-palette="fontColor" title="字体颜色"><span class="glyph-a">A</span><i class="color-bar" id="fontColorBar"></i></button>
+            <button class="fmt-btn color-btn" data-palette="highlight" title="突出显示 / 底纹"><span class="glyph-hl">ab</span><i class="color-bar hl-bar" id="highlightBar"></i></button>
+            <button class="fmt-btn" data-cmd="formatDialog" title="高级字体设置"><small>更多</small></button>
+          </div>
+        </div>
+        <div class="group-label">字体</div>
+      </div>
+
+      <div class="group group-para">
+        <div class="group-body para-body">
+          <div class="para-row">
+            <button class="icon-btn" data-listcmd="bullet" title="项目符号"><svg><use href="#i-bullets"/></svg></button>
+            <button class="icon-btn" data-listcmd="decimal" title="编号（阿拉伯数字）"><svg><use href="#i-numbering"/></svg></button>
+            <button class="icon-btn" data-listcmd="chineseCounting" title="中文编号 / 多级（一、二、三……）"><svg><use href="#i-multilevel"/></svg></button>
+            <button class="icon-btn" data-levelcmd="outdent" title="减少缩进量"><svg><use href="#i-outdent"/></svg></button>
+            <button class="icon-btn" data-levelcmd="indent" title="增加缩进量"><svg><use href="#i-indent"/></svg></button>
+            <span class="mini-sep"></span>
+            <button class="icon-btn" data-aligncmd="left" title="左对齐"><svg><use href="#i-align-left"/></svg></button>
+            <button class="icon-btn" data-aligncmd="center" title="居中"><svg><use href="#i-align-center"/></svg></button>
+            <button class="icon-btn" data-aligncmd="right" title="右对齐"><svg><use href="#i-align-right"/></svg></button>
+            <button class="icon-btn" data-aligncmd="justify" title="两端对齐"><svg><use href="#i-align-justify"/></svg></button>
+          </div>
+          <div class="para-row">
+            <div class="combo-wrap spacing"><select id="lineSpacing" title="行距与段落间距">
+              <option value="">行距</option><option value="1">单倍行距</option><option value="1.15">1.15 倍行距</option><option value="1.5">1.5 倍行距</option><option value="2">2.0 倍行距</option><option value="2.5">2.5 倍行距</option><option value="before">段前 12pt</option><option value="after">段后 12pt</option>
+            </select></div>
+            <button class="icon-btn" data-palette="paraShading" title="段落底纹"><svg><use href="#i-shading"/></svg></button>
+            <button class="icon-btn" data-cmd="toggleBorders" title="段落边框 / 底端线"><svg><use href="#i-borders"/></svg></button>
+            <button class="icon-btn" data-cmd="paraDialog" title="段落设置"><svg><use href="#i-line-spacing"/></svg></button>
+          </div>
+        </div>
+        <div class="group-label">段落</div>
+      </div>
+
+      <div class="group group-styles">
+        <div class="group-body">
+          <div class="style-gallery" id="styleGallery" aria-label="样式库"></div>
+        </div>
+        <div class="group-label">样式</div>
+      </div>
+
+      <div class="group group-edit">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="find" title="查找 (Ctrl+F)"><svg><use href="#i-search"/></svg><span>查找</span></button>
+          <button class="big-btn" data-cmd="replace" title="替换 (Ctrl+H)"><svg><use href="#i-replace"/></svg><span>替换</span></button>
+          <button class="big-btn" data-cmd="selectAll" title="全选 (Ctrl+A)"><svg><use href="#i-select"/></svg><span>全选</span></button>
+        </div>
+        <div class="group-label">编辑</div>
+      </div>
+    </div>
+
+    <!-- ============ 插入 ============ -->
+    <div class="tab-panel" data-panel="insert">
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn accent" data-cmd="insertTable" title="插入表格"><svg><use href="#i-table"/></svg><span>表格</span></button>
+          <div class="stack">
+            <button class="small-btn" data-cmd="insertTable" data-quick="3x3"><span>快速表格 3×3</span></button>
+            <button class="small-btn" data-cmd="insertTable" data-quick="header"><span>带表头表格</span></button>
+            <button class="small-btn" data-cmd="tableOps"><span>表格工具…</span></button>
+          </div>
+        </div><div class="group-label">表格</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="insertLink" title="插入超链接"><svg><use href="#i-link"/></svg><span>超链接</span></button>
+          <button class="big-btn" data-unsupported="书签" title="书签"><svg><use href="#i-bookmark"/></svg><span>书签</span></button>
+          <button class="big-btn" data-unsupported="交叉引用" title="交叉引用"><svg><use href="#i-toc"/></svg><span>交叉引用</span></button>
+        </div><div class="group-label">链接</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <div class="stack wide">
+            <button class="small-btn" data-cmd="insertHeader"><svg><use href="#i-header"/></svg><span>页眉</span></button>
+            <button class="small-btn" data-cmd="insertFooter"><svg><use href="#i-footer"/></svg><span>页脚</span></button>
+          </div>
+          <div class="stack wide">
+            <button class="small-btn" data-cmd="insertPageNumber"><svg><use href="#i-pagenum"/></svg><span>页码</span></button>
+            <button class="small-btn" data-cmd="insertPageBreak"><svg><use href="#i-pagebreak"/></svg><span>分页符</span></button>
+          </div>
+        </div><div class="group-label">页眉和页脚</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="insertImage" title="插入图片（PNG/JPG/GIF/WebP/SVG）"><svg><use href="#i-image"/></svg><span>图片</span></button>
+          <button class="big-btn" data-cmd="insertOle" title="插入 OLE 嵌入对象"><span class="glyph-btn">OLE</span><span>对象</span></button>
+          <button class="big-btn" data-cmd="insertChart" title="插入结构化图表（柱/条/折线/饼/散点/面积）"><svg><use href="#i-chart"/></svg><span>图表</span></button>
+          <button class="big-btn" data-unsupported="文本框" title="文本框"><svg><use href="#i-wordart"/></svg><span>文本框</span></button>
+        </div><div class="group-label">插图与文本</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="insertSymbol" title="插入符号"><svg><use href="#i-symbol"/></svg><span>符号</span></button>
+          <button class="big-btn" data-cmd="insertHorizontalRule" title="插入分隔线"><svg><use href="#i-minus"/></svg><span>分隔线</span></button>
+        </div><div class="group-label">符号</div>
+      </div>
+    </div>
+
+    <!-- ============ 页面布局 ============ -->
+    <div class="tab-panel" data-panel="layout">
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-orient="portrait" id="btnPortrait" title="纵向"><svg><use href="#i-rotate"/></svg><span>纵向</span></button>
+          <button class="big-btn" data-orient="landscape" id="btnLandscape" title="横向"><svg style="transform:rotate(90deg)"><use href="#i-rotate"/></svg><span>横向</span></button>
+          <div class="stack wide">
+            <label class="inline-label">纸张大小
+              <select id="paperSize"><option value="A4">A4 · 210×297 mm</option><option value="A3">A3 · 297×420 mm</option><option value="A5">A5 · 148×210 mm</option><option value="B5">B5 · 176×250 mm</option><option value="Letter">Letter · 8.5×11 in</option></select>
+            </label>
+            <label class="inline-label">页边距
+              <select id="marginPreset"><option value="normal">普通 · 上下 1in / 左右 1.25in</option><option value="narrow">窄 · 各 0.5in</option><option value="moderate">适中 · 上下 1in / 左右 0.75in</option><option value="wide">宽 · 上下 1in / 左右 2in</option></select>
+            </label>
+          </div>
+        </div><div class="group-label">页面设置</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="paraDialog" title="段落布局"><svg><use href="#i-columns"/></svg><span>段落</span></button>
+          <button class="big-btn" data-orient="toggle" title="交换纸张方向"><svg><use href="#i-paper"/></svg><span>交换方向</span></button>
+        </div><div class="group-label">页面布局</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="columnsDialog" title="设置分栏数量、间距与分隔线"><svg><use href="#i-columns"/></svg><span>分栏</span></button>
+          <button class="big-btn" data-cmd="watermarkDialog" title="设置文字水印"><svg><use href="#i-watermark"/></svg><span>水印</span></button>
+          <button class="big-btn" data-unsupported="页面颜色" title="页面颜色"><svg><use href="#i-shading"/></svg><span>页面颜色</span></button>
+        </div><div class="group-label">页面背景</div>
+      </div>
+    </div>
+
+    <!-- ============ 引用 ============ -->
+    <div class="tab-panel" data-panel="references">
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn accent" data-cmd="insertTOC" title="根据标题大纲插入目录"><svg><use href="#i-toc"/></svg><span>目录</span></button>
+        </div><div class="group-label">目录</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="insertFootnote" title="在光标处插入脚注引用"><span class="glyph-footer">1</span><span>插入脚注</span></button>
+          <button class="big-btn" data-cmd="insertEndnote" title="插入尾注引用与正文"><span class="glyph-footer">i</span><span>插入尾注</span></button>
+        </div><div class="group-label">脚注和尾注</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-unsupported="题注" title="题注"><span class="glyph-btn">图 1</span><span>题注</span></button>
+          <button class="big-btn" data-unsupported="引文与书目" title="引文与书目"><span class="glyph-btn">“ ”</span><span>引文</span></button>
+        </div><div class="group-label">引文与题注</div>
+      </div>
+    </div>
+
+    <!-- ============ 审阅 ============ -->
+    <div class="tab-panel" data-panel="review">
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="toggleSpell" id="btnSpell" title="切换拼写检查"><svg><use href="#i-abc"/></svg><span>拼写检查</span></button>
+          <button class="big-btn" data-cmd="wordCount" title="打开字数统计"><span class="glyph-btn">123</span><span>字数统计</span></button>
+        </div><div class="group-label">校对</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="toggleProtect" id="btnProtect" title="只读保护 / 解除"><svg><use href="#i-lock"/></svg><span>限制编辑</span></button>
+          <button class="big-btn" data-cmd="insertComment" title="在所选文本处添加批注"><svg><use href="#i-comment"/></svg><span>批注</span></button>
+          <button class="big-btn" data-cmd="toggleTrackChanges" id="btnTrack" title="修订模式：开启后新键入的文字将记录为插入修订"><span class="glyph-btn" style="font-size:12px">修订</span><span>修订</span></button>
+        </div><div class="group-label">保护与批注</div>
+      </div>
+    </div>
+
+    <!-- ============ 视图 ============ -->
+    <div class="tab-panel" data-panel="view">
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="toggleNav" id="btnNav" title="显示/隐藏导航窗格"><svg><use href="#i-sidebar"/></svg><span>导航窗格</span></button>
+          <button class="big-btn" data-cmd="toggleRuler" id="btnRuler" title="显示/隐藏标尺"><svg><use href="#i-ruler"/></svg><span>标尺</span></button>
+          <button class="big-btn" data-cmd="toggleGrid" id="btnGrid" title="切换画布底纹"><span class="glyph-btn">▦</span><span>网格线</span></button>
+        </div><div class="group-label">显示</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="zoom100" title="缩放至 100%"><span class="glyph-btn">1:1</span><span>100%</span></button>
+          <button class="big-btn" data-cmd="zoomFit" title="适合页宽"><svg><use href="#i-paper"/></svg><span>页宽</span></button>
+          <button class="big-btn" data-cmd="readMode" id="btnRead" title="沉浸阅读"><svg><use href="#i-read"/></svg><span>阅读模式</span></button>
+          <button class="big-btn" data-cmd="focusMode" title="专注模式"><svg><use href="#i-focus"/></svg><span>专注</span></button>
+          <button class="big-btn" data-cmd="fullscreen" title="全屏"><svg><use href="#i-eye"/></svg><span>全屏</span></button>
+        </div><div class="group-label">视图与显示比例</div>
+      </div>
+    </div>
+
+    <!-- ============ 帮助 ============ -->
+    <div class="tab-panel" data-panel="help">
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-export="docx" title="下载 DOCX（浏览器下载）"><span class="glyph-btn">DOC</span><span>下载 DOCX</span></button>
+          <button class="big-btn" data-export="html" title="导出 HTML"><span class="glyph-btn">HTML</span><span>导出 HTML</span></button>
+          <button class="big-btn" data-export="md" title="导出 Markdown"><span class="glyph-btn">MD</span><span>Markdown</span></button>
+          <button class="big-btn" data-export="txt" title="导出纯文本"><span class="glyph-btn">TXT</span><span>纯文本</span></button>
+          <button class="big-btn" data-export="json" title="导出文档模型 JSON"><span class="glyph-btn">{ }</span><span>模型 JSON</span></button>
+        </div><div class="group-label">导出</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="shortcuts" title="快捷键速查"><svg><use href="#i-help"/></svg><span>快捷键</span></button>
+          <button class="big-btn" data-cmd="about" title="关于"><span class="brand-mark mini"><span>W</span></span><span>关于</span></button>
+        </div><div class="group-label">帮助</div>
+      </div>
+      <div class="group">
+        <div class="group-body">
+          <button class="big-btn" data-cmd="open" title="打开文档"><svg><use href="#i-open"/></svg><span>打开文档</span></button>
+          <button class="big-btn" data-cmd="saveAs" title="另存为"><svg><use href="#i-save"/></svg><span>另存为</span></button>
+          <button class="big-btn danger" data-cmd="quit" title="关闭本地服务并退出"><svg><use href="#i-quit"/></svg><span>退出客户端</span></button>
+        </div><div class="group-label">客户端</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="body-shell">
+    <aside class="nav-pane" id="navPane">
+      <div class="nav-head"><span>导航</span><button class="icon-btn tiny" id="navClose" title="关闭导航"><svg><use href="#i-close"/></svg></button></div>
+      <div class="nav-tabs"><button class="active" data-navtab="outline">大纲</button><button data-navtab="pages">页面</button><button data-navtab="stats">统计</button></div>
+      <div class="nav-body" id="navBody"></div>
+      <div class="nav-foot">单击条目可快速定位文档位置</div>
+    </aside>
+
+    <div class="workspace" id="workspace">
+      <div class="canvas-scroll" id="canvasScroll">
+        <div class="paper-stage" id="paperStage">
+          <div class="ruler-row">
+            <div class="v-ruler-gutter"></div>
+            <div class="h-ruler" id="hRuler"><i class="rh-indent-left" id="rhLeft"></i><i class="rh-indent-first" id="rhFirst"></i><i class="rh-indent-right" id="rhRight"></i></div>
+          </div>
+          <div class="paper-row">
+            <div class="v-ruler" id="vRuler"></div>
+            <div class="paper" id="paper">
+              <div class="watermark-layer" id="watermarkLayer" aria-hidden="true"></div>
+              <div class="hf-block page-header" id="pageHeader" contenteditable="true" spellcheck="false" data-placeholder="单击此处添加页眉"></div>
+              <div class="editor doc-page" id="editor" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="文档编辑区"></div>
+              <div class="hf-block page-footer" id="pageFooter" contenteditable="true" spellcheck="false" data-placeholder="单击此处添加页脚"></div>
+            </div>
+          </div>
+          <div class="paper-caption" id="paperCaption">A4 · 纵向 · 100%</div>
+        </div>
+      </div>
+
+      <div class="find-panel" id="findPanel" hidden>
+        <div class="find-head"><strong>查找和替换</strong><button class="icon-btn tiny" id="findClose" title="关闭"><svg><use href="#i-close"/></svg></button></div>
+        <div class="find-row"><label>查找</label><input id="findInput" type="text" placeholder="输入要查找的内容" autocomplete="off"><span class="find-count" id="findCount"></span></div>
+        <div class="find-row"><label>替换为</label><input id="replaceInput" type="text" placeholder="输入替换文字" autocomplete="off"></div>
+        <div class="find-actions">
+          <button class="btn ghost" id="findPrev">上一个</button><button class="btn primary" id="findNext">查找下一个</button><button class="btn" id="replaceOne">替换</button><button class="btn" id="replaceAll">全部替换</button>
+        </div>
+      </div>
+
+      <div class="mini-toolbar" id="miniToolbar" hidden>
+        <button data-fmt="bold" title="加粗"><b>B</b></button><button data-fmt="italic" title="斜体"><i>I</i></button><button data-fmt="underline" title="下划线"><u>U</u></button><button data-fmt="strike" title="删除线"><s>S</s></button><span></span><button data-palette="fontColor" title="字体颜色"><span class="glyph-a small">A</span></button><button data-palette="highlight" title="突出显示"><span class="glyph-hl small">ab</span></button>
+      </div>
+
+      <div class="palette-pop" id="palettePop" hidden></div>
+      <div class="table-pop" id="tablePop" hidden>
+        <div class="table-pop-title">插入表格 <span id="tablePopSize">3 × 3</span></div>
+        <div class="table-grid" id="tableGrid"></div>
+        <div class="table-pop-foot"><button class="btn small primary" id="tableInsertCustom">自定义尺寸…</button></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="statusbar">
+    <div class="status-left">
+      <span class="status-item" id="statusPage">页面: 1 / 1</span>
+      <span class="status-divider"></span>
+      <button class="status-btn" data-cmd="wordCount" id="statusWords">字数: 0</button>
+      <span class="status-divider"></span>
+      <span class="status-item" id="statusLang">中文(中国)</span>
+    </div>
+    <div class="status-center" id="statusHint">本地模式 · 文档始终由 Rust 引擎读写</div>
+    <div class="status-right">
+      <button class="status-icon" data-cmd="readMode" title="阅读模式"><svg><use href="#i-read"/></svg></button>
+      <button class="status-icon" data-cmd="focusMode" title="专注模式"><svg><use href="#i-focus"/></svg></button>
+      <span class="status-divider"></span>
+      <button class="status-icon" data-cmd="zoomOut" title="缩小"><svg><use href="#i-minus"/></svg></button>
+      <input type="range" id="zoomRange" min="60" max="200" step="5" value="100" title="缩放">
+      <button class="status-icon" data-cmd="zoomIn" title="放大"><svg><use href="#i-plus"/></svg></button>
+      <button class="zoom-label" id="zoomLabel" data-cmd="zoom100" title="重置为 100%">100%</button>
+    </div>
+  </footer>
+</div>
+
+<input type="file" id="fileInput" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+<div id="toastRoot" class="toast-root" aria-live="polite"></div>
+<div id="modalRoot" class="modal-root" hidden><div class="modal-backdrop" data-close-modal></div><div class="modal-card" id="modalCard" role="dialog" aria-modal="true"></div></div>
+<div id="loadingVeil" class="loading-veil"><div class="loading-mark"><span>W</span></div><div class="loading-text">正在启动 Rust Writer…</div></div>
+<script src="/app.js"></script>
+</body>
+</html>

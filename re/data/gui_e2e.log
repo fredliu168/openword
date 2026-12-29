@@ -1,0 +1,23 @@
+PASS  new document via toolbar  — 未命名文档.docx
+PASS  typed text enters contenteditable
+PASS  Enter creates second paragraph  — ["WPS Writer Rust GUI 编辑器测试","第二段：可加粗、换字体、调字号并保存为 DOCX。"]
+PASS  select text through DOM Range
+PASS  Bold button formats selected word  — {"sel":"Rust","weight":"700","boldRun":{"type":"run","text":"Rust","format":{"bold":true,"italic":false,"underline":false,"strike":false,"font_ascii":"Calibri","font_hansi":"Calibri","font_east_asia":"宋体","size_half_points":21,"color":"000000","highlight":null,"vert_align":"baseline","all_caps":false,"small_caps":false},"style_id":null}}
+PASS  font family + size change serialized into run format  — {"joined":"WPS Writer Rust GUI 编辑器测试","runs":[{"t":"WPS Writer ","b":false,"s":21,"f":"Calibri"},{"t":"Rust","b":true,"s":36,"f":"微软雅黑"},{"t":" GUI 编辑器测试","b":false,"s":21,"f":"Calibri"}]}
+PASS  font colour palette opens
+PASS  palette applies red font colour  — [{"t":"WPS Writer ","c":"000000","s":21},{"t":"Rust","c":"C00000","s":36},{"t":" GUI 编辑器测试","c":"000000","s":21}]
+PASS  center alignment applies to paragraph  — {"a":"center","css":"center"}
+PASS  bullet list toggle reflects marker + model  — {"kind":"bullet","marker":"•","model":{"level":0,"kind":"bullet"}}
+PASS  hyperlink modal inserts external link into model  — {"h":{"type":"hyperlink","runs":[{"type":"run","text":"Rust 官网","format":{"bold":false,"italic":false,"underline":true,"strike":false,"font_ascii":"Calibri","font_hansi":"Calibri","font_east_asia":"宋体","size_half_points":21,"color":"0563C1","highlight":null,"vert_align":"baseline","all_caps":false,"small_caps":false},"style_id":null}],"url":"https://www.rust-lang.org/","anchor":null,"tooltip":null},"hasAnchor":true}
+PASS  insert table (2×3 header) serializes rows, cells, shading  — {"dom":true,"rows":2,"cols":3,"shaded":"4472C4","bodyCells":3}
+PASS  typing into header cell inherits bold white-blue style  — {"text":"表头 A1","bold":true,"color":"FFFFFF"}
+PASS  typing inside table cell serializes into cell blocks  — "单元格 B2"
+PASS  save edited document as gui_e2e_test.docx  — 27206 bytes
+PASS  custom undo/redo history restores edits  — undo="" redo="单元格 B2"
+PASS  replace all updates document text  — WPS Writer Rust GUI 编辑器测试|•第二段：可加粗、换字体、调字号并保存为 OOXML。Rust 官网|
+PASS  landscape orientation swaps page dimensions  — {"w":16838,"h":11906,"land":true,"cssW":"1122.53px"}
+PASS  portrait orientation restores A4  — {"w":11906,"h":16838,"land":false}
+PASS  modal wordCount  — 字数统计
+PASS  modal shortcuts  — 快捷键速查
+PASS  modal about  — 关于 WPS Writer · Rust 重制版
+PASS  no uncaught JS exceptions

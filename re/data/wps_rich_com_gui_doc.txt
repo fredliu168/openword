@@ -1,0 +1,10 @@
+﻿document=F:\project\wps2\samples\gui_rich_demo.docx
+paragraphs=4
+inline_shapes=3
+comments=1
+revisions=1
+footnotes=1
+endnotes=1
+text_columns=2
+header_shapes=1
+status=ok

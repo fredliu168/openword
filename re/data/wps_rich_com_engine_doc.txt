@@ -1,0 +1,10 @@
+﻿document=F:\project\wps2\samples\rich_features.docx
+paragraphs=16
+inline_shapes=5
+comments=1
+revisions=2
+footnotes=1
+endnotes=1
+text_columns=2
+header_shapes=1
+status=ok
